@@ -15,6 +15,7 @@ const base = import.meta.env.BASE_URL;
   data-status={product.status}
   data-type={product.productType}
   data-dev={product.developerType}
+  data-date={product.releaseDate}
   data-search={[product.name, product.developer, product.summary, ...(product.tags || [])].join(' ').toLowerCase()}
 >
   <div class="card-cover">

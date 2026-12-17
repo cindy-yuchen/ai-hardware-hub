@@ -1230,48 +1230,6 @@
     "lastTracked": "2026-12-17"
   },
   {
-    "slug": "inmo-go2",
-    "name": "INMO GO2",
-    "developer": "影目科技",
-    "developerType": "venture",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2024-11-01",
-    "price": "¥2999",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "轻量 AI 翻译眼镜，支持实时同传与语音提词。",
-    "description": "轻量 AI 翻译眼镜，支持实时同传与语音提词。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "舆论对INMO GO2整体偏正面，主要聚焦其“全球首款同传翻译眼镜”的定位与3299元起的定价，认为影目在AI+AR眼镜赛道具备先发优势。2025年融资、销量与生态三线领跑的报道进一步强化了市场信心，但“全球首款”等宣传口径及实际翻译体验仍有待用户验证，构成潜在争议点。整体趋势显示影目正借AI眼镜爆发元年加速扩张，产品口碑与生态落地将是后续舆论关注重点。"
-    },
-    "lastTracked": "2026-12-17"
-  },
-  {
-    "slug": "plaud-notepin-c59cba",
-    "name": "Plaud NotePin",
-    "developer": "Plaud",
-    "developerType": "venture",
-    "productType": "pendant",
-    "status": "released",
-    "releaseDate": "2024-08-01",
-    "price": "$169",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "可佩戴的 AI 录音胸针，支持转写与 AI 摘要。",
-    "description": "可佩戴的 AI 录音胸针，支持转写与 AI 摘要。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "Plaud NotePin S 凭借可佩戴形态和 AI 语音记录功能获得媒体关注，并入选《时代》2026 年度最佳发明，显著提升了品牌声誉与产品认可度。当前舆论以正面评价为主，主要聚焦其便携性与 AI 记录能力，尚未出现明显争议；后续关注点在于实际使用体验、隐私合规与续航表现能否支撑其获奖口碑。"
-    },
-    "lastTracked": "2026-12-17"
-  },
-  {
     "slug": "plaud-note",
     "name": "Plaud Note",
     "developer": "Plaud",
@@ -1293,27 +1251,6 @@
     "lastTracked": "2026-12-17"
   },
   {
-    "slug": "limitless-pendant-6b4ad9",
-    "name": "Limitless Pendant",
-    "developer": "Limitless",
-    "developerType": "venture",
-    "productType": "pendant",
-    "status": "released",
-    "releaseDate": "2024-10-01",
-    "price": "$199",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "全天候记录对话的 AI 吊坠，可回溯并总结个人生活信息。",
-    "description": "全天候记录对话的 AI 吊坠，可回溯并总结个人生活信息。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "舆论主要聚焦于 Meta 收购 Limitless 后的产品走向，对 AI 吊坠能否在 Meta 体系内落地持观望态度。正面声音认为大厂资源有助于加速研发与测试，但也存在对隐私、常驻录音类硬件伦理风险以及产品独立性的担忧。整体趋势是关注点从创业公司创新转向 Meta 的 AI 硬件战略执行。"
-    },
-    "lastTracked": "2026-12-17"
-  },
-  {
     "slug": "friend",
     "name": "Friend",
     "developer": "Friend",
@@ -1329,26 +1266,6 @@
     "description": "可佩戴的 AI 伴侣吊坠，主打情感陪伴与语音聊天。",
     "tags": [],
     "insight": null
-  },
-  {
-    "slug": "rabbit-r1-248d81",
-    "name": "Rabbit R1",
-    "developer": "Rabbit",
-    "developerType": "venture",
-    "productType": "wearable",
-    "status": "released",
-    "releaseDate": "2024-04-01",
-    "price": "$199",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "掌上 AI 终端，通过大动作模型执行语音指令与应用操作。",
-    "description": "掌上 AI 终端，通过大动作模型执行语音指令与应用操作。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "舆论对 Rabbit 的态度明显回暖：OpenClaw 更新被视为 R1 迄今最关键升级，此前批评过 Rabbit 的知名 YouTube 网红也改口，并传出第二款 AI 硬件即将发布。不过，Rabbit 同时推出不依赖 R1 硬件的 AI 智能体，也引发外界对其硬件路线是否被弱化的讨论；整体趋势是评价从质疑转向谨慎乐观。"
-    }
   },
   {
     "slug": "oura-ring-4",
@@ -2590,23 +2507,6 @@
     }
   },
   {
-    "slug": "timekettle-w4-pro-bda298",
-    "name": "Timekettle W4 Pro",
-    "developer": "Timekettle",
-    "developerType": "venture",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "2024-09-01",
-    "price": "$449",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "开放式AI翻译耳机，支持电话与会议实时翻译。",
-    "description": "开放式AI翻译耳机，支持电话与会议实时翻译。",
-    "tags": [],
-    "insight": null
-  },
-  {
     "slug": "timekettle-m3",
     "name": "Timekettle M3",
     "developer": "Timekettle",
@@ -3214,23 +3114,6 @@
     "insight": null
   },
   {
-    "slug": "ropet-65a30f",
-    "name": "Ropet",
-    "developer": "Ropet",
-    "developerType": "venture",
-    "productType": "robot",
-    "status": "released",
-    "releaseDate": "2024-01-01",
-    "price": "$299",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "毛绒桌面陪伴机器人，具备情绪识别与拟真互动。",
-    "description": "毛绒桌面陪伴机器人，具备情绪识别与拟真互动。",
-    "tags": [],
-    "insight": null
-  },
-  {
     "slug": "booboo",
     "name": "BooBoo",
     "developer": "Skytech",
@@ -3496,26 +3379,6 @@
     "insight": null
   },
   {
-    "slug": "bubblepal-933545",
-    "name": "BubblePal",
-    "developer": "Haivivi",
-    "developerType": "venture",
-    "productType": "toy",
-    "status": "released",
-    "releaseDate": "",
-    "price": "¥399",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "挂在毛绒玩具上的AI对话挂件，让普通玩偶变成会聊天的伙伴。",
-    "description": "挂在毛绒玩具上的AI对话挂件，让普通玩偶变成会聊天的伙伴。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "媒体普遍认可 BubblePal 的无屏幕情感陪伴定位与互动创新，将其视为 AI 玩具热潮的代表产品，但对其儿童隐私、伦理风险及情感依赖的担忧持续存在。部分报道将其概念类比《M3GAN》，引发对 AI 陪伴玩具安全边界的讨论。整体舆论在“温暖陪伴”与“犹疑顾虑”之间摇摆，趋势上更关注监管与家长信任问题。"
-    }
-  },
-  {
     "slug": "folotoy-ai-magic-box",
     "name": "FoloToy AI Magic Box",
     "developer": "FoloToy",
@@ -3748,23 +3611,6 @@
       "sentiment": "争议",
       "summary": "OpenAI首款硬件设备发布延期、转向企业端用途的消息引发关注，同时分析师预计明年二季度量产、或成IPO差异化卖点，供应链概念股随之大涨。舆论对延期原因（或与苹果有关）和产品定位存在分歧，整体呈现期待与不确定性并存的争议态势。"
     }
-  },
-  {
-    "slug": "amazon-echo-frames-47d50a",
-    "name": "Amazon Echo Frames",
-    "developer": "Amazon",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2026-12-15",
-    "price": "未公布",
-    "cover": "",
-    "website": "https://www.amazon.com/echo-frames",
-    "crowdfunding": "",
-    "summary": "亚马逊推出的智能音频眼镜，内置 Alexa 语音助手，可佩戴进行语音交互。",
-    "description": "Echo Frames 是亚马逊的智能眼镜产品，镜框内置扬声器与麦克风，支持 Alexa 语音助手进行语音查询、提醒和音频播放。该新闻为促销报道，称其当前有 30% 折扣。",
-    "tags": [],
-    "insight": null
   },
   {
     "slug": "xreal-air-2---air-2-ultra",
@@ -4035,23 +3881,6 @@
     "crowdfunding": "",
     "summary": "Rokid Glasses 的海外版本，支持 AI 翻译与导航。",
     "description": "Rokid Glasses 的海外版本，支持 AI 翻译与导航。",
-    "tags": [],
-    "insight": null
-  },
-  {
-    "slug": "v3-e5d123",
-    "name": "雷鸟 V3",
-    "developer": "雷鸟创新",
-    "developerType": "venture",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2025-01-01",
-    "price": "¥1799",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "带摄像头的 AI 拍摄眼镜，接入阿里通义大模型。",
-    "description": "带摄像头的 AI 拍摄眼镜，接入阿里通义大模型。",
     "tags": [],
     "insight": null
   },
@@ -4719,23 +4548,6 @@
     "insight": null
   },
   {
-    "slug": "rewind-pendant-3fd492",
-    "name": "Rewind Pendant",
-    "developer": "Rewind",
-    "developerType": "venture",
-    "productType": "pendant",
-    "status": "concept",
-    "releaseDate": "2023-01-01",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "记录日常对话并生成可检索记忆的AI挂件，后团队转向Limitless。",
-    "description": "记录日常对话并生成可检索记忆的AI挂件，后团队转向Limitless。",
-    "tags": [],
-    "insight": null
-  },
-  {
     "slug": "index",
     "name": "Index",
     "developer": "Wearable Devices",
@@ -4821,23 +4633,6 @@
     "insight": null
   },
   {
-    "slug": "booboo-6b4555",
-    "name": "BooBoo",
-    "developer": "BooBoo",
-    "developerType": "indie",
-    "productType": "robot",
-    "status": "released",
-    "releaseDate": "2024-01-01",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "桌面AI宠物机器人，主打表情互动与语音陪伴。",
-    "description": "桌面AI宠物机器人，主打表情互动与语音陪伴。",
-    "tags": [],
-    "insight": null
-  },
-  {
     "slug": "aibo--ers-1000",
     "name": "Aibo (ERS-1000)",
     "developer": "Sony",
@@ -4868,23 +4663,6 @@
     "crowdfunding": "",
     "summary": "模块化编程机器人，可拼装成多种形态并互动。",
     "description": "模块化编程机器人，可拼装成多种形态并互动。",
-    "tags": [],
-    "insight": null
-  },
-  {
-    "slug": "romi-e4cd44",
-    "name": "Romi",
-    "developer": "Romi",
-    "developerType": "indie",
-    "productType": "robot",
-    "status": "released",
-    "releaseDate": "2024-01-01",
-    "price": "$199",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "桌面AI陪伴机器人，支持语音对话与表情互动。",
-    "description": "桌面AI陪伴机器人，支持语音对话与表情互动。",
     "tags": [],
     "insight": null
   },
@@ -4970,23 +4748,6 @@
     "crowdfunding": "",
     "summary": "Loona 的宠物版桌面AI机器人，主打陪伴互动。",
     "description": "Loona 的宠物版桌面AI机器人，主打陪伴互动。",
-    "tags": [],
-    "insight": null
-  },
-  {
-    "slug": "aibi-pocket-pet-9dbddf",
-    "name": "Aibi Pocket Pet",
-    "developer": "Energize Lab",
-    "developerType": "indie",
-    "productType": "robot",
-    "status": "released",
-    "releaseDate": "2024-01-01",
-    "price": "$199",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "口袋大小的AI宠物机器人，可语音互动与表情反馈。",
-    "description": "口袋大小的AI宠物机器人，可语音互动与表情反馈。",
     "tags": [],
     "insight": null
   },
@@ -5123,23 +4884,6 @@
     "crowdfunding": "",
     "summary": "接入AI大模型的儿童点读笔，支持语音问答与绘本伴读。",
     "description": "接入AI大模型的儿童点读笔，支持语音问答与绘本伴读。",
-    "tags": [],
-    "insight": null
-  },
-  {
-    "slug": "ai-548652",
-    "name": "阿尔法蛋 AI 词典笔",
-    "developer": "淘云科技",
-    "developerType": "consumer",
-    "productType": "wearable",
-    "status": "released",
-    "releaseDate": "2023-01-01",
-    "price": "¥999",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "面向学生的AI词典笔，支持扫描翻译与语音答疑。",
-    "description": "面向学生的AI词典笔，支持扫描翻译与语音答疑。",
     "tags": [],
     "insight": null
   },
@@ -8149,23 +7893,6 @@
     "crowdfunding": "",
     "summary": "升级版智能戒指，支持 AI 睡眠与健康分析。",
     "description": "升级版智能戒指，支持 AI 睡眠与健康分析。",
-    "tags": [],
-    "insight": null
-  },
-  {
-    "slug": "amazon-echo-frames-47d50a",
-    "name": "Amazon Echo Frames",
-    "developer": "Amazon",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2026-12-15",
-    "price": "未公布",
-    "cover": "",
-    "website": "https://www.amazon.com/echo-frames",
-    "crowdfunding": "",
-    "summary": "亚马逊推出的智能音频眼镜，内置 Alexa 语音助手，可进行语音交互与音频播放。",
-    "description": "Echo Frames 是亚马逊的智能眼镜产品，镜框内置扬声器与麦克风，支持 Alexa 语音助手进行语音查询、提醒和音频播放。该产品属于可穿戴 AI 助手形态，目前正在打折促销（约 30% 折扣）。",
     "tags": [],
     "insight": null
   },

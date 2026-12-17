@@ -271,9 +271,8 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
                 continue
 
             name = data.get("name", "")
-            model = data.get("model") or name
             developer = data.get("developer", "")
-            key = (normalize(developer), normalize(model))
+            key = normalize(name)
             if key in seen_models:
                 print(f"  [跳过] 已收录：{name}（{seen_models[key]}）")
                 continue
@@ -485,7 +484,7 @@ def backfill_products(products, seen_models, product_slugs, dry_run):
                 # 过滤无品牌/泛称（developer 是"未知/未披露"等）
                 if any(w in developer.lower() for w in ("未知", "未披露", "unknown", "未提及")):
                     continue
-                key = (normalize(developer), normalize(name))
+                key = normalize(name)
                 if key in seen_models:
                     # 已存在：补发布日期（如果空）
                     existing_slug = seen_models[key]
@@ -533,7 +532,7 @@ def main():
         news = json.load(f)
 
     product_slugs = {p["slug"] for p in products}
-    seen_models = {(normalize(p.get("developer", "")), normalize(p.get("name", ""))): p["slug"] for p in products}
+    seen_models = {normalize(p.get("name", "")): p["slug"] for p in products}
 
     if "--backfill" in sys.argv:
         print("=" * 50)

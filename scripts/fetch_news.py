@@ -52,15 +52,13 @@ KEYWORDS = [
 ]
 
 SYSTEM_PROMPT = (
-    "你是 AI 硬件资讯编辑。判断新闻是否与「消费级 AI 硬件」相关。"
-    "消费级 AI 硬件指：AI/智能眼镜、AI 耳机、智能戒指、AI 录音笔/转录设备、AI 翻译设备、"
-    "AI 挂件/徽章/随身助手、AI 陪伴机器人/桌面宠物、AI 玩具/教育机器人、"
-    "AI 手表/手环等可穿戴、AI 家居/音箱。"
-    "明确排除：汽车/自动驾驶/Robotaxi、纯软件/AI 模型、传统手机/PC/平板、服务器/数据中心、"
-    "云服务、芯片（消费级 AI 硬件专用芯片除外）。"
+    "你是 AI 硬件资讯编辑。下面会给出一份「已收录产品列表」和一条新闻。"
+    "判断这条新闻是否与列表中某个产品直接相关（该产品的发布、更新、评测、融资、收购、采访、舆论等动态）。"
     "只输出 JSON（不要 markdown 代码块、不要解释），字段："
-    '{"relevant": true 或 false, "title_zh": "中文标题", "summary_zh": "一句话中文摘要", '
-    '"type": "发布|评测|融资|收购|采访|舆论|更新", "product": "关联产品 slug，无则空字符串"}'
+    '{"relevant": true 或 false, "product": "关联的产品 slug（都不相关则为空字符串）", '
+    '"title_zh": "中文标题", "summary_zh": "一句话中文摘要", '
+    '"type": "发布|评测|融资|收购|采访|舆论|更新"}'
+    "如果新闻与列表中任何产品都不相关，relevant 为 false。"
 )
 
 
@@ -101,6 +99,13 @@ def main():
         existing = json.load(f)
     existing_urls = {n.get("url", "") for n in existing}
 
+    # 读产品列表，构建给 DeepSeek 判断用的产品清单
+    products_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "data", "products.json")
+    with open(products_path, encoding="utf-8") as f:
+        products = json.load(f)
+    product_list = "\n".join(f"- {p['slug']} | {p['name']} | {p['developer']}" for p in products)
+    valid_slugs = {p["slug"] for p in products}
+
     candidates = []
     for source_name, url in RSS_SOURCES:
         try:
@@ -132,12 +137,15 @@ def main():
     new_items = []
     for c in candidates[:20]:  # 每次最多处理 20 条，控制成本
         try:
-            user = f"来源：{c['source']}\n原标题：{c['title']}\n摘要：{c['summary']}"
+            user = (
+                f"已收录产品列表：\n{product_list}\n\n"
+                f"新闻来源：{c['source']}\n原标题：{c['title']}\n摘要：{c['summary']}"
+            )
             data = parse_json(call_deepseek([
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": user},
             ]))
-            if not data.get("relevant"):
+            if not data.get("relevant") or data.get("product") not in valid_slugs:
                 continue
             new_items.append({
                 "id": "n-" + hashlib.md5(c["link"].encode()).hexdigest()[:10],

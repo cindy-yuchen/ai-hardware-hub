@@ -313,12 +313,15 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
 
 def track_products(products, news, product_slugs, dry_run):
     existing_urls = {n.get("url", "") for n in news}
-    product_list = "\n".join(f"- {p['slug']} | {p['name']} | {p['developer']}" for p in products)
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    # 每次跟踪最久没跟踪的 60 个产品（轮换，控制调用次数）
+    candidates = sorted(products, key=lambda x: x.get("lastTracked", ""))[:60]
 
     new_news = []
     status_changes = []
 
-    for p in products:
+    for p in candidates:
+        p["lastTracked"] = today
         # 构造搜索词：品牌 + 产品名
         query = f"{p.get('developer', '')} {p['name']}".strip()
         if is_chinese(query):
@@ -332,7 +335,7 @@ def track_products(products, news, product_slugs, dry_run):
             continue
 
         count = 0
-        for entry in feed.entries[:5]:
+        for entry in feed.entries[:3]:
             link = entry.get("link", "")
             if not link or link in existing_urls:
                 continue
@@ -478,6 +481,9 @@ def backfill_products(products, seen_models, product_slugs, dry_run):
                 developer = (item.get("developer") or "").strip()
                 if not name or not developer:
                     continue
+                # 过滤无品牌/泛称（developer 是"未知/未披露"等）
+                if any(w in developer.lower() for w in ("未知", "未披露", "unknown", "未提及")):
+                    continue
                 key = (normalize(developer), normalize(name))
                 if key in seen_models:
                     # 已存在：补发布日期（如果空）
@@ -528,9 +534,12 @@ def main():
     product_slugs = {p["slug"] for p in products}
     seen_models = {(normalize(p.get("developer", "")), normalize(p.get("name", ""))): p["slug"] for p in products}
 
-    print("=" * 50)
-    print("轨道 E：历史产品补全")
-    backfill_new = backfill_products(products, seen_models, product_slugs, dry_run)
+    if "--backfill" in sys.argv:
+        print("=" * 50)
+        print("轨道 E：历史产品补全")
+        backfill_new = backfill_products(products, seen_models, product_slugs, dry_run)
+    else:
+        backfill_new = []
 
     print("=" * 50)
     print("轨道 A：发现新产品")

@@ -131,6 +131,13 @@ PRICE_SYSTEM = (
     '{"price": "价格（含货币符号，如 $299、¥1199；找不到则空字符串）"}'
 )
 
+WEBSITE_SYSTEM = (
+    "你是 AI 硬件产品专家。给出一批产品，输出每个产品的官网或商品购买链接。\n"
+    "只输出 JSON 数组（不要 markdown），每个元素：\n"
+    '{"name":"产品名","website":"官网 URL（只输出你确定存在的，如 https://www.example.com；不确定则空字符串）"}\n'
+    "只输出真实存在的官网域名，不要编造。"
+)
+
 BACKFILL_SYSTEM = (
     "你是 AI 硬件产品库专家。列出你已知的消费级 AI 硬件产品（2023 年至今）。\n"
     "只输出 JSON 数组（不要 markdown 代码块、不要解释），每个元素：\n"
@@ -500,6 +507,37 @@ def track_prices(products, dry_run):
     return count
 
 
+# ---------------- 轨道 F：官网补全 ----------------
+
+def track_websites(products, dry_run):
+    """为缺官网的产品批量补官网链接"""
+    empty = [p for p in products if not p.get("website") or not p["website"].startswith("http")]
+    if not empty:
+        return 0
+    count = 0
+    for i in range(0, len(empty), 20):
+        batch = empty[i:i + 20]
+        names = [f'{p["name"]}（{p["developer"]}）' for p in batch]
+        try:
+            content = call_deepseek([
+                {"role": "system", "content": WEBSITE_SYSTEM},
+                {"role": "user", "content": "请输出这些产品的官网链接：\n" + "\n".join(names)},
+            ], temperature=0)
+            items = parse_json_array(content)
+            by_name = {}
+            for it in items:
+                by_name[(it.get("name") or "").strip()] = (it.get("website") or "").strip()
+            for p in batch:
+                url = by_name.get(p["name"].strip(), "")
+                if url.startswith("http") and len(url) > 12:
+                    p["website"] = url
+                    count += 1
+        except Exception as e:
+            print(f"  [warn] 官网补全批次失败: {e}")
+    print(f"  [官网] 共补 {count} 个")
+    return count
+
+
 # ---------------- 轨道 E：历史产品补全 ----------------
 
 def backfill_products(products, seen_models, product_slugs, dry_run):
@@ -604,7 +642,11 @@ def main():
     price_count = track_prices(products, dry_run)
 
     print("=" * 50)
-    print(f"汇总：补全 {len(backfill_new)}，新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}，价格 {price_count}")
+    print("轨道 F：官网补全")
+    website_count = track_websites(products, dry_run)
+
+    print("=" * 50)
+    print(f"汇总：补全 {len(backfill_new)}，新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}，价格 {price_count}，官网 {website_count}")
 
     if dry_run:
         print("[dry-run] 未写入")

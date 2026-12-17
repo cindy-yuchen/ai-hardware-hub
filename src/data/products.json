@@ -1432,7 +1432,7 @@
     "developer": "科大讯飞",
     "developerType": "platform",
     "productType": "recorder",
-    "status": "released",
+    "status": "concept",
     "releaseDate": "2025-06-01",
     "price": "¥999",
     "cover": "",
@@ -2092,26 +2092,6 @@
     "insight": {
       "sentiment": "偏正面",
       "summary": "近期舆论几乎全部围绕 Pixel Buds Pro 2 的定价与折扣展开，多家媒体集中报道最高 134 美元的降价以及黑色星期五低价延续至 12 月，消费者对性价比的关注度明显上升。整体评价偏向正面，主要争议点在于原价是否偏高、折扣是否值得等待，而非产品性能本身。趋势上，促销信息主导了讨论热度，产品口碑讨论相对被价格话题稀释。"
-    }
-  },
-  {
-    "slug": "openai",
-    "name": "OpenAI 与硬件合作耳机（传闻）",
-    "developer": "OpenAI",
-    "developerType": "platform",
-    "productType": "earbuds",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "OpenAI 与硬件厂商合作的 AI 耳机概念产品（未正式发布）。",
-    "description": "OpenAI 与硬件厂商合作的 AI 耳机概念产品（未正式发布）。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "舆论对OpenAI首款AI硬件的传闻整体呈观望与争议并存：一方面，苹果背景团队设计、果链厂商制造的供应链信息提升了外界对其硬件落地能力的期待；另一方面，产品尚未发布即遭苹果起诉，且无屏幕、可移动、可对话的形态引发对其定位与实用性的质疑。整体看，市场关注度高但信任度尚未建立，后续走向取决于诉讼进展与产品实际体验。"
     }
   },
   {
@@ -2985,23 +2965,6 @@
     }
   },
   {
-    "slug": "ai-389004",
-    "name": "字节AI随身设备",
-    "developer": "字节跳动",
-    "developerType": "platform",
-    "productType": "pendant",
-    "status": "concept",
-    "releaseDate": "2024-01-01",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "字节跳动探索中的AI随身助手硬件概念产品。",
-    "description": "字节跳动探索中的AI随身助手硬件概念产品。",
-    "tags": [],
-    "insight": null
-  },
-  {
     "slug": "soundhound-chat-ai",
     "name": "SoundHound Chat AI 随身设备",
     "developer": "SoundHound",
@@ -3569,26 +3532,6 @@
     "insight": {
       "sentiment": "偏负面",
       "summary": "近期舆论对 Miko 3 的评价以负面为主：参议员公开指控厂商泄露数千条儿童回复内容，引发对儿童隐私与数据安全的严重质疑；此前评测也指出该产品本质上是披着机器人外衣的小平板，硬件与交互创新不足。整体来看，隐私合规风险与产品同质化问题叠加，短期内品牌信任度承压，后续走向取决于厂商的整改与回应。"
-    }
-  },
-  {
-    "slug": "openai-278acb",
-    "name": "OpenAI 首款硬件设备",
-    "developer": "OpenAI",
-    "developerType": "platform",
-    "productType": "other",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "OpenAI 正在筹备其首款消费级硬件设备，具体形态尚未公布。",
-    "description": "据 The Information 报道，OpenAI 正准备发布其首款硬件产品，报道披露了发布时间、设计、App 集成等新细节。该设备尚未正式亮相，具体形态与名称未公布，属于概念/未发布阶段。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "OpenAI首款硬件设备发布延期、转向企业端用途的消息引发关注，同时分析师预计明年二季度量产、或成IPO差异化卖点，供应链概念股随之大涨。舆论对延期原因（或与苹果有关）和产品定位存在分歧，整体呈现期待与不确定性并存的争议态势。"
     }
   },
   {

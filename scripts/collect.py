@@ -22,7 +22,7 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from urllib.parse import quote
 
 import feedparser
@@ -33,6 +33,7 @@ MODEL = "deepseek-chat"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PRODUCTS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "products.json")
 NEWS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "news.json")
+META_PATH = os.path.join(BASE_DIR, "..", "src", "data", "meta.json")
 
 # ---------------- 数据源 ----------------
 
@@ -578,6 +579,12 @@ def main():
     merged_news.sort(key=lambda x: x.get("date", ""), reverse=True)
     with open(NEWS_PATH, "w", encoding="utf-8") as f:
         json.dump(merged_news, f, ensure_ascii=False, indent=2)
+
+    # 写回 meta（最新更新时间，北京时间）
+    beijing = timezone(timedelta(hours=8))
+    meta = {"lastUpdated": datetime.now(beijing).strftime("%Y-%m-%d %H:%M")}
+    with open(META_PATH, "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False)
 
     print(f"已写入：产品 {len(products)} 个，新闻 {len(news) + len(new_news)} 条")
 

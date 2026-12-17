@@ -4,6 +4,7 @@ import NewsItem from '../components/NewsItem.astro';
 import ProductCard from '../components/ProductCard.astro';
 import products from '../data/products.json';
 import news from '../data/news.json';
+import meta from '../data/meta.json';
 
 const sortedNews = [...news].sort((a, b) => (a.date < b.date ? 1 : -1));
 // 首页「最新动态」渲染最近 30 天（最宽窗口），前端可切 3/7/30 天；若近 30 天无新闻则回退最新 8 条
@@ -25,6 +26,7 @@ const base = import.meta.env.BASE_URL;
         <div class="stat"><b>{releasedCount}</b><span>已发布</span></div>
         <div class="stat"><b>{conceptCount}</b><span>概念</span></div>
         <div class="stat"><b>{news.length}</b><span>动态新闻</span></div>
+        <div class="stat"><b class="stat-time">{meta.lastUpdated}</b><span>最新更新</span></div>
       </div>
     </div>
   </section>

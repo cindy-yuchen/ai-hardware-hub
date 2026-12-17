@@ -102,7 +102,7 @@ DISCOVER_SYSTEM = (
     '{"relevant": true/false, "name": "产品名", "model": "型号/版本（无明显型号则填产品名）", '
     '"developer": "开发者/公司", "developer_type": "platform|consumer|venture|indie", '
     '"product_type": "glasses|earbuds|recorder|translator|ring|pendant|robot|toy|other", '
-    '"status": "released|concept", "price": "价格（如 $199、¥1199，未提及则填空）", '
+    '"status": "released|concept", "release_date": "产品发布时间（如 2024、2024-06，新闻未提及则空）", "price": "价格（如 $199、¥1199，未提及则填空）", '
     '"summary": "一句话产品简介", "description": "2-3 句产品介绍（背景、形态、亮点）", '
     '"website": "官网 URL 或空"}\n'
     "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞/Meta)，"
@@ -289,7 +289,7 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
                 "developerType": data.get("developer_type", "indie"),
                 "productType": data.get("product_type", "other"),
                 "status": status,
-                "releaseDate": c["date"] if status == "released" else "",
+                "releaseDate": norm_release_date(data.get("release_date", "")),
                 "price": price,
                 "cover": "",
                 "website": data.get("website", ""),

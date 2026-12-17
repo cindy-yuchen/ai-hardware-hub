@@ -19,12 +19,31 @@ const isActive = (path: string) => (path === '/' ? rel === '' || rel === '/' : r
         <a href={`${base}category/${t}/`} class:list={[{ active: isActive(`/category/${t}`) }]}>{PRODUCT_TYPE_SHORT[t]}</a>
       ))}
     </nav>
-    <form class="header-search" action={`${base}search/`} method="get" role="search">
-      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
-      <input type="search" name="q" placeholder="搜索产品…" aria-label="搜索产品" />
-    </form>
+    <div class="search-wrap">
+      <button class="search-toggle" type="button" aria-label="搜索">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+      <form class="header-search" action={`${base}search/`} method="get" role="search" hidden>
+        <input type="search" name="q" placeholder="搜索产品…" aria-label="搜索产品" />
+      </form>
+    </div>
   </div>
 </header>
+
+<script>
+  const toggle = document.querySelector('.search-toggle');
+  const form = document.querySelector('.header-search');
+  if (toggle && form) {
+    const input = form.querySelector('input');
+    toggle.addEventListener('click', () => {
+      form.hidden = false;
+      input.focus();
+    });
+    input.addEventListener('blur', () => {
+      if (!input.value) form.hidden = true;
+    });
+  }
+</script>

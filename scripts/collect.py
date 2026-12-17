@@ -71,7 +71,7 @@ SYSTEM_PROMPT = (
     "同一产品可能被多篇报道提及、称呼不同（如「AI 眼镜」与「智能眼镜」），应识别为同一产品。\n"
     "3. 只输出 JSON（不要 markdown 代码块、不要解释），格式：\n"
     '{"relevant": true/false, "existing_slug": "已有产品 slug（新产品或无关则为空字符串）", '
-    '"new_product": {"slug":"英文短slug","name":"产品名","developer":"开发者/公司",'
+    '"new_product": {"slug":"英文短slug","name":"产品名","model":"型号/版本（如 Ear Note、Plaud One、Vilo Ring；无明显型号则填产品名）","developer":"开发者/公司",'
     '"developer_type":"platform|consumer|venture|indie","product_type":"glasses|earbuds|recorder|translator|ring|pendant|robot|toy|other",'
     '"status":"released|concept","summary":"一句话产品简介","website":"官网或空"} 或 null, '
     '"title_zh": "新闻中文标题", "summary_zh": "一句话中文摘要", '
@@ -115,6 +115,11 @@ def is_ai_hardware(title, summary):
     return any(k in text for k in AI_TERMS) and any(k in text for k in HARDWARE_TERMS)
 
 
+def normalize(s):
+    """规范化字符串用于去重：小写、去掉空格和标点，保留中英文和数字"""
+    return re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]+", "", (s or "").lower())
+
+
 def main():
     dry_run = "--dry-run" in sys.argv
     with open(PRODUCTS_PATH, encoding="utf-8") as f:
@@ -125,6 +130,7 @@ def main():
     existing_urls = {n.get("url", "") for n in news}
     product_slugs = {p["slug"] for p in products}
     product_list = "\n".join(f"- {p['slug']} | {p['name']} | {p['developer']}" for p in products)
+    seen_models = {(normalize(p.get("developer", "")), normalize(p.get("name", ""))): p["slug"] for p in products}
 
     candidates = []
     for source_name, url in RSS_SOURCES:
@@ -174,33 +180,40 @@ def main():
             news_slug = data.get("existing_slug", "") or ""
             np_ = data.get("new_product")
 
-            # 新产品 → 入库
+            # 新产品 → 用「品牌 + 型号」去重后入库
             if np_ and np_.get("name"):
-                slug = (np_.get("slug") or "").strip().lower() or hashlib.md5(np_["name"].encode()).hexdigest()[:8]
-                slug = re.sub(r"[^a-z0-9-]", "-", slug).strip("-")
-                if not slug or slug in product_slugs:
-                    slug = f"{slug}-{hashlib.md5(np_['name'].encode()).hexdigest()[:4]}"
-                product = {
-                    "slug": slug,
-                    "name": np_.get("name", c["title"]),
-                    "developer": np_.get("developer", ""),
-                    "developerType": np_.get("developer_type", "indie"),
-                    "productType": np_.get("product_type", "other"),
-                    "status": np_.get("status", "released"),
-                    "releaseDate": c["date"] if np_.get("status") == "released" else "",
-                    "price": "未公布",
-                    "cover": "",
-                    "website": np_.get("website", ""),
-                    "crowdfunding": "",
-                    "summary": np_.get("summary", ""),
-                    "description": np_.get("summary", ""),
-                    "tags": [],
-                }
-                new_products.append(product)
-                product_slugs.add(slug)
-                product_list += f"\n- {slug} | {product['name']} | {product['developer']}"
-                news_slug = slug
-                print(f"  [新产品] {product['name']}（{product['productType']} / {product['developerType']}）")
+                model = np_.get("model") or np_.get("name")
+                key = (normalize(np_.get("developer", "")), normalize(model))
+                if key in seen_models:
+                    news_slug = seen_models[key]
+                    print(f"  [合并] {np_['name']} → {news_slug}")
+                else:
+                    slug = (np_.get("slug") or "").strip().lower() or hashlib.md5(np_["name"].encode()).hexdigest()[:8]
+                    slug = re.sub(r"[^a-z0-9-]", "-", slug).strip("-")
+                    if not slug or slug in product_slugs:
+                        slug = f"{slug}-{hashlib.md5(np_['name'].encode()).hexdigest()[:4]}"
+                    product = {
+                        "slug": slug,
+                        "name": np_.get("name", c["title"]),
+                        "developer": np_.get("developer", ""),
+                        "developerType": np_.get("developer_type", "indie"),
+                        "productType": np_.get("product_type", "other"),
+                        "status": np_.get("status", "released"),
+                        "releaseDate": c["date"] if np_.get("status") == "released" else "",
+                        "price": "未公布",
+                        "cover": "",
+                        "website": np_.get("website", ""),
+                        "crowdfunding": "",
+                        "summary": np_.get("summary", ""),
+                        "description": np_.get("summary", ""),
+                        "tags": [],
+                    }
+                    new_products.append(product)
+                    product_slugs.add(slug)
+                    seen_models[key] = slug
+                    product_list += f"\n- {slug} | {product['name']} | {product['developer']}"
+                    news_slug = slug
+                    print(f"  [新产品] {product['name']}（{product['productType']} / {product['developerType']}）")
 
             # 已有产品 → 新闻 + 状态检测
             if news_slug and news_slug in product_slugs:

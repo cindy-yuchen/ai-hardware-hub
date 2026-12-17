@@ -1,0 +1,35 @@
+---
+import Header from '../components/Header.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = 'AI 硬件产品库与新闻时间线' } = Astro.props;
+const pageTitle = title ? `${title} · AI Hardware Hub` : 'AI Hardware Hub';
+const base = import.meta.env.BASE_URL;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <title>{pageTitle}</title>
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+  </head>
+  <body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <span>AI Hardware Hub · 收录在售与概念的 AI 硬件</span>
+        <span>数据通过 GitHub 自动化更新 · 内容翻译由 AI 辅助完成</span>
+      </div>
+    </footer>
+  </body>
+</html>

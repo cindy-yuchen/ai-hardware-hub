@@ -1,0 +1,38 @@
+---
+import { PRODUCT_TYPE_LABEL, DEVELOPER_TYPE_LABEL, TYPE_EMOJI } from '../data/meta';
+
+interface Props {
+  product: any;
+}
+const { product } = Astro.props;
+const emoji = TYPE_EMOJI[product.productType] ?? '🤖';
+const base = import.meta.env.BASE_URL;
+---
+
+<a
+  href={`${base}products/${product.slug}/`}
+  class="card"
+  data-status={product.status}
+  data-type={product.productType}
+  data-dev={product.developerType}
+  data-search={[product.name, product.developer, product.summary, ...(product.tags || [])].join(' ').toLowerCase()}
+>
+  <div class="card-cover">
+    {product.cover ? <img src={product.cover} alt={product.name} loading="lazy" /> : <span>{emoji}</span>}
+    <span class="status-ribbon">
+      {product.status === 'released'
+        ? <span class="tag tag-released">已发布</span>
+        : <span class="tag tag-concept">概念</span>}
+    </span>
+  </div>
+  <div class="card-body">
+    <div class="card-dev">{product.developer}</div>
+    <h3 class="card-name">{product.name}</h3>
+    <p class="card-summary">{product.summary}</p>
+    <div class="card-meta">
+      <span class="price">{product.price || '价格未公布'}</span>
+      <span class="type-chip">{PRODUCT_TYPE_LABEL[product.productType]}</span>
+      <span class="type-chip">{DEVELOPER_TYPE_LABEL[product.developerType]}</span>
+    </div>
+  </div>
+</a>

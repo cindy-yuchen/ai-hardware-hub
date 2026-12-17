@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import products from '../../data/products.json';
+
+const sorted = [...products].sort((a, b) => (a.releaseDate < b.releaseDate ? 1 : -1));
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title="全部产品">
+  <div class="container">
+    <div class="crumbs"><a href={base}>首页</a> / 全部产品</div>
+    <div class="section-head"><h2>全部产品（{products.length}）</h2></div>
+    <ProductGrid products={sorted} />
+  </div>
+</Base>

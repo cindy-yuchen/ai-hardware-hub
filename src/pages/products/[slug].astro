@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsItem from '../../components/NewsItem.astro';
+import products from '../../data/products.json';
+import news from '../../data/news.json';
+import { PRODUCT_TYPE_LABEL, DEVELOPER_TYPE_LABEL, TYPE_EMOJI } from '../../data/meta';
+
+export function getStaticPaths() {
+  return products.map((p) => ({ params: { slug: p.slug }, props: { product: p } }));
+}
+
+const { product } = Astro.props;
+const emoji = TYPE_EMOJI[product.productType] ?? '🤖';
+const relatedNews = news
+  .filter((n) => n.product === product.slug)
+  .sort((a, b) => (a.date < b.date ? 1 : -1));
+const paragraphs = (product.description || '').split('\n').filter((s: string) => s.trim());
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title={product.name}>
+  <div class="container detail">
+    <div class="crumbs">
+      <a href={base}>首页</a> / <a href={`${base}products/`}>全部产品</a> / {product.name}
+    </div>
+
+    <div class="detail-top">
+      <div class="detail-cover">
+        {product.cover ? <img src={product.cover} alt={product.name} /> : <span>{emoji}</span>}
+      </div>
+      <div class="detail-info">
+        <div class="tags-row">
+          {product.status === 'released'
+            ? <span class="tag tag-released">已发布</span>
+            : <span class="tag tag-concept">概念</span>}
+          <span class="tag tag-news">{PRODUCT_TYPE_LABEL[product.productType]}</span>
+          <span class="tag tag-news">{DEVELOPER_TYPE_LABEL[product.developerType]}</span>
+        </div>
+        <h1>{product.name}</h1>
+        <p class="dev">{product.developer}</p>
+        <dl class="kv">
+          <dt>状态</dt>
+          <dd>{product.status === 'released' ? '已发布' : '概念'}</dd>
+          <dt>发布时间</dt>
+          <dd>{product.releaseDate || '未公布'}</dd>
+          <dt>价格</dt>
+          <dd>{product.price || '未公布'}</dd>
+          <dt>官网</dt>
+          <dd>
+            {product.website
+              ? <a href={product.website} target="_blank" rel="noopener noreferrer">{product.website}</a>
+              : '—'}
+          </dd>
+          {product.crowdfunding && (
+            <>
+              <dt>众筹</dt>
+              <dd>
+                <a href={product.crowdfunding} target="_blank" rel="noopener noreferrer">众筹页面 ↗</a>
+              </dd>
+            </>
+          )}
+        </dl>
+      </div>
+    </div>
+
+    <div class="section-head"><h2>产品介绍</h2></div>
+    <div class="detail-desc">
+      {paragraphs.map((p: string) => <p>{p}</p>)}
+      {product.tags && product.tags.length > 0 && (
+        <div class="tags-row" style="margin-top:16px">
+          {product.tags.map((t: string) => <span class="type-chip">{t}</span>)}
+        </div>
+      )}
+    </div>
+
+    <div class="section-head"><h2>动态新闻（{relatedNews.length}）</h2></div>
+    {relatedNews.length > 0
+      ? <div class="news-list">{relatedNews.map((n) => <NewsItem news={n} />)}</div>
+      : <div class="empty">暂无相关动态，采集管道上线后将自动更新</div>}
+  </div>
+</Base>

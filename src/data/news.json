@@ -1,0 +1,182 @@
+[
+  {
+    "id": "n-016",
+    "title": "AI 硬件离「真香」还有多远？媒体复盘落地难题",
+    "date": "2026-12-17",
+    "source": "北京晚报",
+    "url": "https://bjrbdzb.bjd.com.cn/bjwb/mobile/2026/20261217/20261217_013/content_20261217_013_1.htm",
+    "product": "",
+    "type": "舆论",
+    "summary": "媒体梳理 AI 硬件现状：眼镜、戒指等品类成交额同比增长超 100%，但交互延迟、续航不足、戒指偏粗厚等体验问题仍是「真香」的最大阻碍。"
+  },
+  {
+    "id": "n-017",
+    "title": "年度盘点：刷了 720 款 AI 硬件，见证从「炫技」到「清减」",
+    "date": "2026-12-16",
+    "source": "虎嗅",
+    "url": "https://www.sohu.com/a/1115276842_115207",
+    "product": "",
+    "type": "舆论",
+    "summary": "虎嗅发布 2026 年度 AI 硬件产品力榜，从 720 款中选出 24 款上榜，趋势从「做加法炫技」转向「做减法实用」，聚焦记录、翻译、陪伴、健康四大场景。"
+  },
+  {
+    "id": "n-018",
+    "title": "AI 硬件会记忆了，别只是高级录音笔",
+    "date": "2026-12-15",
+    "source": "搜狐科技",
+    "url": "http://news.sohu.com/a/1053072322_115207",
+    "product": "",
+    "type": "舆论",
+    "summary": "讨论 AI 录音/记忆类硬件从「手动录音」进化为 Always-on 无感记录，打造个人「第二大脑」，Plaud、讯飞等证明「录音 + AI 转写」是离商业闭环最近的路径。"
+  },
+  {
+    "id": "n-001",
+    "title": "Humane AI Pin 评测翻车：贵、慢、烫，成了 AI 硬件泡沫的样本",
+    "date": "2024-04-12",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "product": "humane-ai-pin",
+    "type": "评测",
+    "summary": "The Verge 给出负面评价，认为 $699 + 订阅的定价与糟糕的实际体验严重不匹配，激光投影难用、响应缓慢、机身发热，成为 AI 硬件被高估的标志性案例。"
+  },
+  {
+    "id": "n-002",
+    "title": "惠普以约 1.16 亿美元收购 Humane，AI Pin 宣告停售",
+    "date": "2025-02-18",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/category/artificial-intelligence/",
+    "product": "humane-ai-pin",
+    "type": "收购",
+    "summary": "Humane 宣布被惠普收购，核心团队与 CosmOS 系统并入惠普，AI Pin 停止销售、服务逐步关闭。从万众期待到黯然收场，仅用了一年多，被广泛讨论为 AI 硬件热潮的转折点。"
+  },
+  {
+    "id": "n-003",
+    "title": "Rabbit R1 在 CES 2024 发布：一台不想取代手机、只想帮你办事的 AI 设备",
+    "date": "2024-01-09",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "product": "rabbit-r1",
+    "type": "发布",
+    "summary": "Rabbit 在 CES 2024 发布 R1，$199 的定价与 Teenage Engineering 的橙色设计引发关注，宣称用 LAM 大动作模型替用户操作 App，预售快速破万台。"
+  },
+  {
+    "id": "n-004",
+    "title": "Rabbit R1 遭质疑：所谓 AI 操作实为录屏脚本，功能兑现不足",
+    "date": "2024-05-15",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "product": "rabbit-r1",
+    "type": "舆论",
+    "summary": "多位评测者指出 R1 的核心功能并非真正的大模型自主操作，而是预设的录屏脚本；Rabbit 团队承认部分功能为自动化脚本，承诺持续改进，口碑出现明显反转。"
+  },
+  {
+    "id": "n-005",
+    "title": "Rewind 团队发布 Limitless Pendant：一枚让你「不再忘记」的 AI 挂件",
+    "date": "2024-08-01",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/category/artificial-intelligence/",
+    "product": "limitless-pendant",
+    "type": "发布",
+    "summary": "做 Rewind 记忆应用的团队发布可全天佩戴的 AI 录音挂件 Limitless Pendant，主打自动记录对话、转写与追问，$99 起售并配套订阅，将「AI 记忆」落地为硬件。"
+  },
+  {
+    "id": "n-006",
+    "title": "Plaud NotePin 众筹上线：更小的 AI 录音笔，夹在衣领上的会议助手",
+    "date": "2024-09-01",
+    "source": "Kickstarter",
+    "url": "https://www.kickstarter.com/projects/plaud/plaud-note",
+    "product": "plaud-notepin",
+    "type": "发布",
+    "summary": "Plaud 在 Kickstarter 上线 NotePin 众筹，主打 59 种语言转写与 AI 摘要，延续 Plaud Note 的火爆，短时间内众筹金额迅速攀升，成为录音转写赛道的走量产品。"
+  },
+  {
+    "id": "n-007",
+    "title": "时空壶 X1 获 CES 2024 创新奖：40 种语言的 AI 同声传译",
+    "date": "2024-01-09",
+    "source": "CES",
+    "url": "https://www.ces.tech",
+    "product": "timekettle-x1",
+    "type": "发布",
+    "summary": "深圳时空壶在 CES 2024 展示旗舰翻译设备 X1，支持 40 种语言、离线翻译与多人多语会议，摘得 CES 创新奖，成为 AI 翻译设备品类的标杆。"
+  },
+  {
+    "id": "n-008",
+    "title": "字节跳动发布 Ola Friend 耳机：把豆包大模型戴在耳朵上",
+    "date": "2024-10-10",
+    "source": "爱范儿",
+    "url": "https://www.ifanr.com",
+    "product": "ola-friend",
+    "type": "发布",
+    "summary": "字节豆包大模型团队发布首款 AI 耳机 Ola Friend，¥1199 起，接入豆包支持语音问答、实时翻译与陪聊，标志国产大厂正式下场 AI 随身硬件。"
+  },
+  {
+    "id": "n-009",
+    "title": "Meta Connect 2024：Ray-Ban 眼镜升级，Orion AR 眼镜原型首次亮相",
+    "date": "2024-09-25",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "product": "rayban-meta",
+    "type": "更新",
+    "summary": "Meta 更新 Ray-Ban 智能眼镜，续航、音质与 AI 能力增强；同场首次公开展示 Orion AR 眼镜原型，碳化硅镜片加神经腕带，被视为 AR 眼镜的里程碑。"
+  },
+  {
+    "id": "n-010",
+    "title": "Meta Orion：一台「不允许你买」的 AR 眼镜，为什么是行业里程碑",
+    "date": "2024-09-26",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "product": "meta-orion",
+    "type": "评测",
+    "summary": "媒体深度解析 Orion 原型的碳化硅镜片、神经腕带与宽视场角技术，认为它完成了度最高的 AR 眼镜形态，但制造成本过高，暂不对外销售。"
+  },
+  {
+    "id": "n-011",
+    "title": "Omi 在 CES 2025 发布：开源 AI 挂件，换「大脑」像换 App 一样简单",
+    "date": "2025-01-07",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "product": "omi",
+    "type": "发布",
+    "summary": "Based Hardware 在 CES 2025 发布 Omi 挂件升级版，软硬件开源、可自由接入任意大模型，$89 起售，代表 AI 硬件开源定制路线。"
+  },
+  {
+    "id": "n-012",
+    "title": "LOOI 众筹超预期：把手机变桌面机器人的低成本陪伴生意",
+    "date": "2024-05-01",
+    "source": "Kickstarter",
+    "url": "https://www.kickstarter.com/projects/tangiblefuture/looi",
+    "product": "looi",
+    "type": "发布",
+    "summary": "Tangible Future 的 LOOI 桌面机器人底座在 Kickstarter 众筹远超目标，复用手机屏幕与算力实现拟人陪伴，验证了 AI 陪伴机器人以低成本出圈的可能。"
+  },
+  {
+    "id": "n-013",
+    "title": "AI 硬件热潮复盘：Humane、Rabbit 之后，谁还在牌桌上",
+    "date": "2025-06-20",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/category/artificial-intelligence/",
+    "product": "",
+    "type": "舆论",
+    "summary": "行业媒体复盘 AI 硬件第一轮浪潮：Humane 停售、Rabbit 转型、Meta 眼镜逆势走量，指出「软件体验与真实需求」才是 AI 硬件能否跑通的关键。"
+  },
+  {
+    "id": "n-014",
+    "title": "AI 眼镜成新战场：小米、百度、闪极等密集入局",
+    "date": "2025-05-10",
+    "source": "36氪",
+    "url": "https://36kr.com",
+    "product": "",
+    "type": "舆论",
+    "summary": "国内多家厂商密集发布 AI 眼镜，从大厂到新锐纷纷押注「AI 眼镜 = 下一代入口」，行业进入混战期，供应链与渠道成为竞争关键。"
+  },
+  {
+    "id": "n-015",
+    "title": "AI 陪伴机器人升温：从 LOOI 到桌面宠物，情绪价值成新卖点",
+    "date": "2025-03-15",
+    "source": "爱范儿",
+    "url": "https://www.ifanr.com",
+    "product": "looi",
+    "type": "舆论",
+    "summary": "多款 AI 陪伴机器人走红，主打情绪价值与拟人互动，复用好屏幕与低成本方案快速起量，成为 AI 硬件里少数被消费者主动买单的品类。"
+  }
+]

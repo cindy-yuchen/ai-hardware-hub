@@ -1,0 +1,67 @@
+---
+import ProductCard from './ProductCard.astro';
+import { DEVELOPER_TYPE_LABEL } from '../data/meta';
+
+interface Props {
+  products: any[];
+}
+const { products } = Astro.props;
+const uid = `pg-${Math.floor(Math.random() * 1000000)}`;
+---
+
+<div class="product-grid" id={uid}>
+  <div class="filters">
+    <button class="filter-chip active" data-status="all">全部</button>
+    <button class="filter-chip" data-status="released">已发布</button>
+    <button class="filter-chip" data-status="concept">概念</button>
+    <span class="filter-sep"></span>
+    <button class="filter-chip active" data-dev="all">全部开发者</button>
+    {Object.entries(DEVELOPER_TYPE_LABEL).map(([key, label]) => (
+      <button class="filter-chip" data-dev={key}>{label}</button>
+    ))}
+  </div>
+
+  <div class="grid">
+    {products.map((p) => <ProductCard product={p} />)}
+  </div>
+  <div class="empty" hidden>没有匹配的产品</div>
+</div>
+
+<script define:vars={{ uid }}>
+  const root = document.getElementById(uid);
+  const statusChips = root.querySelectorAll('[data-status]');
+  const devChips = root.querySelectorAll('[data-dev]');
+  const cards = root.querySelectorAll('.card');
+  const empty = root.querySelector('.empty');
+  let status = 'all';
+  let dev = 'all';
+
+  function apply() {
+    let visible = 0;
+    cards.forEach((c) => {
+      const okStatus = status === 'all' || c.dataset.status === status;
+      const okDev = dev === 'all' || c.dataset.dev === dev;
+      const show = okStatus && okDev;
+      c.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    empty.hidden = visible !== 0;
+  }
+
+  statusChips.forEach((chip) =>
+    chip.addEventListener('click', () => {
+      statusChips.forEach((c) => c.classList.remove('active'));
+      chip.classList.add('active');
+      status = chip.dataset.status || 'all';
+      apply();
+    })
+  );
+  devChips.forEach((chip) =>
+    chip.addEventListener('click', () => {
+      devChips.forEach((c) => c.classList.remove('active'));
+      chip.classList.add('active');
+      dev = chip.dataset.dev || 'all';
+      apply();
+    })
+  );
+</script>

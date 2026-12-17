@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import products from '../../data/products.json';
+import { PRODUCT_TYPE_LABEL } from '../../data/meta';
+
+export function getStaticPaths() {
+  return Object.keys(PRODUCT_TYPE_LABEL).map((type) => ({ params: { type } }));
+}
+
+const type = Astro.params.type!;
+const label = PRODUCT_TYPE_LABEL[type] ?? type;
+const items = products
+  .filter((p) => p.productType === type)
+  .sort((a, b) => (a.releaseDate < b.releaseDate ? 1 : -1));
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title={label}>
+  <div class="container">
+    <div class="crumbs"><a href={base}>首页</a> / <a href={`${base}products/`}>全部产品</a> / {label}</div>
+    <div class="section-head"><h2>{label}（{items.length}）</h2></div>
+    {items.length > 0
+      ? <ProductGrid products={items} />
+      : <div class="empty">该分类暂无产品</div>}
+  </div>
+</Base>

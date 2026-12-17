@@ -1,0 +1,22 @@
+---
+interface Props {
+  news: any;
+}
+const { news } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<article class="news-item" data-date={news.date}>
+  <div class="news-date">{news.date}</div>
+  <div class="news-main">
+    <h3 class="news-title">
+      <a href={news.url} target="_blank" rel="noopener noreferrer">{news.title}</a>
+    </h3>
+    <p class="news-summary">{news.summary}</p>
+    <div class="news-meta">
+      <span class="tag tag-news">{news.type}</span>
+      <span class="news-source">{news.source}</span>
+      {news.product && <a href={`${base}products/${news.product}/`} style="color:var(--brand)">相关产品 ↗</a>}
+    </div>
+  </div>
+</article>

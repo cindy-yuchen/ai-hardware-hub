@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import products from '../data/products.json';
+import { PRODUCT_TYPE_LABEL, DEVELOPER_TYPE_LABEL, TYPE_EMOJI } from '../data/meta';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title="搜索">
+  <div class="container">
+    <div class="crumbs"><a href={base}>首页</a> / 搜索</div>
+    <div id="searchResult"></div>
+  </div>
+</Base>
+
+<script define:vars={{ products, typeLabel: PRODUCT_TYPE_LABEL, devLabel: DEVELOPER_TYPE_LABEL, emoji: TYPE_EMOJI, base }}>
+  const container = document.getElementById('searchResult');
+  const rawQ = new URLSearchParams(window.location.search).get('q') ?? '';
+
+  function esc(s) {
+    return String(s ?? '').replace(/[&<>"']/g, (c) =>
+      ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])
+    );
+  }
+
+  function card(p) {
+    return `
+      <a href="${base}products/${esc(p.slug)}/" class="card">
+        <div class="card-cover">
+          ${p.cover ? `<img src="${esc(p.cover)}" alt="${esc(p.name)}">` : `<span>${emoji[p.productType] || '🤖'}</span>`}
+          <span class="status-ribbon">${
+            p.status === 'released'
+              ? '<span class="tag tag-released">已发布</span>'
+              : '<span class="tag tag-concept">概念</span>'
+          }</span>
+        </div>
+        <div class="card-body">
+          <div class="card-dev">${esc(p.developer)}</div>
+          <h3 class="card-name">${esc(p.name)}</h3>
+          <p class="card-summary">${esc(p.summary)}</p>
+          <div class="card-meta">
+            <span class="price">${esc(p.price || '价格未公布')}</span>
+            <span class="type-chip">${esc(typeLabel[p.productType])}</span>
+            <span class="type-chip">${esc(devLabel[p.developerType])}</span>
+          </div>
+        </div>
+      </a>
+    `;
+  }
+
+  if (rawQ.trim()) {
+    const kw = rawQ.trim().toLowerCase();
+    const results = products.filter((p) =>
+      [p.name, p.developer, p.summary, ...(p.tags || [])].join(' ').toLowerCase().includes(kw)
+    );
+    container.innerHTML =
+      `<div class="section-head"><h2>关于「${esc(rawQ.trim())}」的搜索结果</h2></div>` +
+      (results.length
+        ? `<div class="grid">${results.map(card).join('')}</div>`
+        : `<div class="empty">没有相关的结果</div>`);
+  } else {
+    container.innerHTML = `<div class="empty">输入关键词后按回车搜索</div>`;
+  }
+</script>

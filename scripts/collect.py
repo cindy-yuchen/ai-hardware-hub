@@ -124,6 +124,12 @@ INSIGHT_SYSTEM = (
     '{"sentiment": "偏正面|偏负面|中性|争议", "summary": "2-3 句舆论总结，概括评价、争议点和趋势"}'
 )
 
+PRICE_SYSTEM = (
+    "你是 AI 硬件价格分析师。给定一个产品和几条相关新闻，提取该产品的售价。\n"
+    "只输出 JSON（不要 markdown 代码块），格式：\n"
+    '{"price": "价格（含货币符号，如 $299、¥1199；找不到则空字符串）"}'
+)
+
 
 # ---------------- 工具函数 ----------------
 
@@ -370,6 +376,48 @@ def generate_insights(products, news, dry_run):
     return count
 
 
+# ---------------- 轨道 D：价格补全 ----------------
+
+def track_prices(products, dry_run):
+    """为「已发布但价格未公布」的产品补价格"""
+    count = 0
+    for p in products:
+        if p.get("status") != "released":
+            continue
+        if p.get("price") and p["price"] != "未公布":
+            continue
+        if is_chinese(p["name"]):
+            query = f"{p['name']} 价格"
+            url = _gn(query, "zh-CN", "CN", "CN:zh-Hans")
+        else:
+            query = f"{p.get('developer', '')} {p['name']} price"
+            url = _gn(query)
+        try:
+            feed = feedparser.parse(url)
+        except Exception as e:
+            print(f"  [warn] 价格搜索失败 {p['name']}: {e}")
+            continue
+        entries = feed.entries[:3]
+        if not entries:
+            continue
+        news_text = "\n".join(
+            f"- {e.get('title', '')}：{(e.get('summary', '') or '')[:300]}" for e in entries
+        )
+        try:
+            data = parse_json(call_deepseek([
+                {"role": "system", "content": PRICE_SYSTEM},
+                {"role": "user", "content": f"产品：{p['name']}（{p['developer']}）\n相关新闻：\n{news_text}"},
+            ]))
+            price = (data.get("price") or "").strip()
+            if price and price != "未公布":
+                p["price"] = price
+                count += 1
+                print(f"  [价格] {p['name']} → {price}")
+        except Exception as e:
+            print(f"  [warn] 价格提取失败 {p['name']}: {e}")
+    return count
+
+
 # ---------------- 主流程 ----------------
 
 def main():
@@ -395,7 +443,11 @@ def main():
     insight_count = generate_insights(products, news, dry_run)
 
     print("=" * 50)
-    print(f"汇总：新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}")
+    print("轨道 D：价格补全")
+    price_count = track_prices(products, dry_run)
+
+    print("=" * 50)
+    print(f"汇总：新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}，价格 {price_count}")
 
     if dry_run:
         print("[dry-run] 未写入")
@@ -412,8 +464,8 @@ def main():
         with open(NEWS_PATH, "w", encoding="utf-8") as f:
             json.dump(merged_news, f, ensure_ascii=False, indent=2)
 
-    # insight 更新（即使没有新产品/新闻，洞察也可能变化）
-    if insight_count or status_changes:
+    # insight / 价格更新（即使没有新产品/新闻，也可能变化）
+    if insight_count or status_changes or price_count:
         with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
             json.dump(products, f, ensure_ascii=False, indent=2)
 

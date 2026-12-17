@@ -13,7 +13,12 @@
     "crowdfunding": "",
     "summary": "Meta 与雷朋合作推出的 AI 眼镜，接入 Meta AI，支持拍照录像、语音助手、实时翻译与听歌，是当前最畅销的 AI 眼镜之一。",
     "description": "Ray-Ban Meta 智能眼镜是 Meta 与眼镜巨头 EssilorLuxottica 合作的产品，在经典 Wayfarer 镜架里塞进了摄像头、扬声器和麦克风。它接入了 Meta AI 助手，用户可以用语音发起拍照、录像、拨打电话、听音乐，并逐步开放多模态能力（识别眼前物体、实时翻译）。\n\n第二代于 2024 年 9 月的 Meta Connect 上更新，续航、音质和 AI 能力都有提升。它是少数真正跑通「AI + 可穿戴」商业闭环的产品，出货量远超同期其它 AI 硬件，被普遍视为 AI 眼镜品类的标杆。",
-    "tags": ["AI 眼镜", "Meta AI", "多模态", "可穿戴"]
+    "tags": [
+      "AI 眼镜",
+      "Meta AI",
+      "多模态",
+      "可穿戴"
+    ]
   },
   {
     "slug": "humane-ai-pin",
@@ -29,7 +34,12 @@
     "crowdfunding": "",
     "summary": "由前苹果设计师创立的无屏可穿戴 AI 助手，靠语音与激光投影交互，曾是 AI 硬件热潮的标志性产品，但因体验与价格争议最终停售。",
     "description": "Humane AI Pin 由前苹果设计团队成员 Imran Chaudhri 与 Bethany Bongiorno 创立，主打「去屏幕化」的 AI 交互：一枚别在胸前的方形设备，通过语音与手掌激光投影完成交互，内置大模型回答提问、识别物体、实时翻译。\n\n产品于 2023 年 11 月发布、2024 年 4 月正式开售，定价 $699 加每月 $24 订阅。虽然概念激进、媒体关注度极高，但实际体验（响应慢、投影难用、发热）遭到大量负面评价，成为「AI 硬件泡沫」的争议样本。2025 年 2 月，Humane 的核心团队与技术被惠普（HP）以约 1.16 亿美元收购，AI Pin 随之停售。",
-    "tags": ["AI 助手", "可穿戴", "激光投影", "无屏"]
+    "tags": [
+      "AI 助手",
+      "可穿戴",
+      "激光投影",
+      "无屏"
+    ]
   },
   {
     "slug": "rabbit-r1",
@@ -45,7 +55,12 @@
     "crowdfunding": "",
     "summary": "由 Teenage Engineering 操刀设计的橙色 AI 随身设备，主打「大动作模型 LAM」替用户操作 App，CES 2024 发布后一度爆火。",
     "description": "Rabbit R1 是一款巴掌大的橙色 AI 随身设备，外观由瑞典设计工作室 Teenage Engineering 打造。它主打自研的「大动作模型（Large Action Model, LAM）」，宣称不是聊天机器人，而是能理解并代用户完成订餐、打车、查票等跨 App 操作。\n\nR1 在 CES 2024 发布后预售火爆，首批卖出数万台，被视为 AI 硬件风潮的起点之一。但后续评测暴露出功能兑现不足、部分能力实为「录屏脚本」而非真 AI 等问题，口碑出现反转。Rabbit 团队随后转向打磨系统体验，R1 也从「替代手机」的激进叙事回归为「AI 口袋助手」的务实定位。",
-    "tags": ["随身助手", "LAM", "CES 2024", "便携"]
+    "tags": [
+      "随身助手",
+      "LAM",
+      "CES 2024",
+      "便携"
+    ]
   },
   {
     "slug": "limitless-pendant",
@@ -61,7 +76,12 @@
     "crowdfunding": "",
     "summary": "全天候佩戴的 AI 录音挂件，自动记录并总结对话，主打「AI 记忆」，由 Rewind AI 团队打造。",
     "description": "Limitless Pendant 由做「Rewind」个人记忆应用的团队推出，是一枚可全天佩戴的 AI 录音挂件。它持续记录对话，云端转写并提炼要点，用户事后可以追问「昨天开会谁说了什么」。\n\n产品强调「你从未忘记任何事」的记忆增强愿景，硬件小巧、佩戴无感，配合订阅制提供无限转写与 AI 摘要。它在「AI 录音/转录」赛道里定位最高端、也最具产品化思路，常与 Plaud 等竞品并称。",
-    "tags": ["录音转写", "AI 记忆", "会议记录", "可穿戴"]
+    "tags": [
+      "录音转写",
+      "AI 记忆",
+      "会议记录",
+      "可穿戴"
+    ]
   },
   {
     "slug": "plaud-notepin",
@@ -77,7 +97,12 @@
     "crowdfunding": "https://www.kickstarter.com/projects/plaud/plaud-note",
     "summary": "Kickstarter 众筹爆款的便携 AI 录音转写设备，主打会议记录与摘要，可夹在衣领或腕带上全天佩戴。",
     "description": "Plaud NotePin 是 Plaud.AI 继 Plaud Note 之后推出的第二代便携录音设备，体积更小，可夹在衣领、别在胸前或绑在腕带。它把录音、云端转写与 AI 摘要打包成「开会神器」，支持 59 种语言，主打商务与会议场景。\n\nPlaud 是「AI 录音/转录」赛道靠众筹起家的代表，早期产品在 Kickstarter 上众筹金额可观，后续通过 TikTok 与达人营销迅速走量，成为该品类出货最猛的品牌之一。",
-    "tags": ["录音转写", "会议记录", "众筹", "便携"]
+    "tags": [
+      "录音转写",
+      "会议记录",
+      "众筹",
+      "便携"
+    ]
   },
   {
     "slug": "timekettle-x1",
@@ -93,7 +118,12 @@
     "crowdfunding": "",
     "summary": "AI 同声传译设备，支持 40 种语言、多语种双向翻译与多人会议，CES 2024 创新奖得主。",
     "description": "Timekettle X1 是深圳时空壶推出的旗舰 AI 翻译设备，采用「耳机 + 屏幕主机」的分体设计，支持 40 种语言、离线翻译和多人多语会议。它主打商务沟通场景，宣称能做到接近同声传译的体验。\n\n时空壶是翻译硬件赛道里少有的靠技术积累而非纯营销起家的中国团队，产品常年是海外众筹与亚马逊翻译设备的头部。X1 在 CES 2024 上获得创新奖，进一步巩固了其在 AI 翻译设备里的标杆地位。",
-    "tags": ["翻译", "同声传译", "CES 2024", "商务"]
+    "tags": [
+      "翻译",
+      "同声传译",
+      "CES 2024",
+      "商务"
+    ]
   },
   {
     "slug": "ola-friend",
@@ -109,7 +139,12 @@
     "crowdfunding": "",
     "summary": "字节豆包大模型团队推出的 AI 耳机，接入豆包，支持语音问答、实时翻译与陪聊，是国产大厂下场 AI 硬件的代表。",
     "description": "Ola Friend 是字节跳动豆包大模型团队打造的首款 AI 耳机，主打「戴在耳朵上的豆包」。它接入了豆包大模型，支持语音问答、实时翻译、英语陪练与情感陪伴聊天，形态上是一副轻量开放式的 TWS 耳机。\n\n它标志着国产大模型厂商开始把能力下沉到随身硬件，与 Meta 的 Ray-Ban、字节自身的生态形成对标。发布后凭借字节的渠道与豆包的用户基础，成为国内 AI 耳机品类最受关注的产品之一。",
-    "tags": ["AI 耳机", "豆包", "翻译", "大模型"]
+    "tags": [
+      "AI 耳机",
+      "豆包",
+      "翻译",
+      "大模型"
+    ]
   },
   {
     "slug": "meta-orion",
@@ -125,7 +160,12 @@
     "crowdfunding": "",
     "summary": "Meta 在 2024 Connect 大会上展示的 AR 眼镜原型，碳化硅镜片 + 神经腕带，被普遍视为 AR 眼镜的下一个里程碑。",
     "description": "Orion 是 Meta 投入多年研发的 AR 眼镜原型，于 2024 年 9 月 Meta Connect 大会上首次公开展示。它采用碳化硅镜片实现宽视场角，配合肌电神经腕带读取手势，被视为目前完成度最高的 AR 眼镜原型之一。\n\nOrion 尚不对外销售，制造成本极高，定位是技术验证与生态铺垫。Meta 计划在数年内在消费级产品上落地相关技术。它的意义在于：把「AI 眼镜」从信息显示推向真正的增强现实，是 AI + 可穿戴长期叙事的核心锚点。",
-    "tags": ["AR", "原型", "神经腕带", "概念"]
+    "tags": [
+      "AR",
+      "原型",
+      "神经腕带",
+      "概念"
+    ]
   },
   {
     "slug": "omi",
@@ -141,7 +181,12 @@
     "crowdfunding": "https://www.kickstarter.com/projects/basedhardware/omi",
     "summary": "开源 AI 可穿戴挂件，全天记录语音、外接大脑，硬件与软件完全开源，社区生态活跃。",
     "description": "Omi 是由 Based Hardware 团队打造的开源 AI 挂件，可挂在项链或贴在太阳穴附近，全天候监听并记录语音，再接入各类大模型做总结、提醒与问答。它最大的特点是软硬件完全开源，允许用户自定义「大脑」——即把 Omi 接到任何想用的模型或服务。\n\nOmi 通过 Kickstarter 众筹起量，并在 2025 年 CES 上发布升级版。它代表 AI 硬件里「开源 + 社区 + 可定制」的另一条路线，与 Humane、Rabbit 等封闭产品形成鲜明对比。",
-    "tags": ["开源", "可穿戴", "录音", "CES 2025"]
+    "tags": [
+      "开源",
+      "可穿戴",
+      "录音",
+      "CES 2025"
+    ]
   },
   {
     "slug": "looi",
@@ -157,7 +202,12 @@
     "crowdfunding": "https://www.kickstarter.com/projects/tangiblefuture/looi",
     "summary": "把手机「变」成有表情的桌面 AI 机器人的底座，主打情绪价值与陪伴，Kickstarter 众筹爆款。",
     "description": "LOOI 是一个桌面机器人底座，用户把手机放上去，LOOI 就通过磁吸与配套 App 让手机「活」起来——屏幕显示一双有情绪的大眼睛，配合底座动作实现摇头、移动、点头等拟人行为，再接入大模型聊天。\n\n它的巧妙之处在于复用手机这块现成的「屏幕 + 算力 + 传感器」，把成本压到很低。LOOI 在 Kickstarter 上众筹远超预期，成为「AI 陪伴机器人」里以低成本、高情绪价值出圈的代表，也验证了陪伴类 AI 硬件的市场潜力。",
-    "tags": ["陪伴机器人", "桌面宠物", "众筹", "情绪价值"]
+    "tags": [
+      "陪伴机器人",
+      "桌面宠物",
+      "众筹",
+      "情绪价值"
+    ]
   },
   {
     "slug": "ringconn-gen3",
@@ -173,7 +223,12 @@
     "crowdfunding": "",
     "summary": "全球出货第二的智能戒指，24 小时无感健康监测（心率、血氧、睡眠、体温），整枚仅 2–4 克。",
     "description": "RingConn 是专注于智能戒指的中国品牌，Gen 3 是其第三代产品，主打 24 小时无感健康监测，覆盖心率、血氧、睡眠与体温，整枚戒指仅 2–4 克，可长期佩戴。\n\n据行业报道，RingConn 在全球智能戒指市场出货量位居第二（仅次于 Oura），是国产智能戒指出海的主力之一。智能戒指正从「极客玩具」走向「健康监测刚需」，成为 AI 硬件里增长最快的穿戴品类。",
-    "tags": ["智能戒指", "健康监测", "穿戴", "出海"]
+    "tags": [
+      "智能戒指",
+      "健康监测",
+      "穿戴",
+      "出海"
+    ]
   },
   {
     "slug": "teeni-ai-mooni",
@@ -189,6 +244,203 @@
     "crowdfunding": "",
     "summary": "儿童 AI 成长陪伴产品，主打陪伴聊天、习惯养成与轻教育，获家长好评。",
     "description": "Teeni.AI Mooni 是听力熊推出的儿童 AI 成长陪伴产品，面向儿童提供陪伴聊天、习惯养成与轻教育内容，被家长评价为「有温度」的儿童 AI 伙伴。\n\n它代表了 AI 硬件在儿童陪伴/教育场景的落地：相比成人陪伴机器人，儿童场景更强调安全、内容把关与成长价值。Mooni 在电商与家长社群里口碑较好，是 AI 玩具/教育品类的代表产品。",
-    "tags": ["儿童陪伴", "教育", "AI 玩具", "成长"]
+    "tags": [
+      "儿童陪伴",
+      "教育",
+      "AI 玩具",
+      "成长"
+    ]
+  },
+  {
+    "slug": "clip-on-ai-display",
+    "name": "夹式 AI 显示模块（Clip-on AI Display）",
+    "developer": "未知",
+    "developerType": "indie",
+    "productType": "glasses",
+    "status": "released",
+    "releaseDate": "2026-12-16",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "一款可夹在普通处方眼镜上的 AI 显示配件，提供实时翻译等显示功能。",
+    "description": "一款可夹在普通处方眼镜上的 AI 显示配件，提供实时翻译等显示功能。",
+    "tags": []
+  },
+  {
+    "slug": "rokid-color",
+    "name": "Rokid Color 智能眼镜",
+    "developer": "Rokid",
+    "developerType": "consumer",
+    "productType": "glasses",
+    "status": "released",
+    "releaseDate": "2026-12-15",
+    "price": "未公布",
+    "cover": "",
+    "website": "https://www.rokid.com",
+    "crowdfunding": "",
+    "summary": "Rokid 推出的彩色显示智能眼镜，被视为 Meta Ray-Ban Display 的竞品。",
+    "description": "Rokid 推出的彩色显示智能眼镜，被视为 Meta Ray-Ban Display 的竞品。",
+    "tags": []
+  },
+  {
+    "slug": "google-ai-glasses",
+    "name": "Google AI 眼镜",
+    "developer": "Google",
+    "developerType": "platform",
+    "productType": "glasses",
+    "status": "released",
+    "releaseDate": "2026-12-10",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "Google 推出的 AI 智能眼镜，主打与 Meta 智能眼镜竞争，支持 Gemini 语音助手与实时视觉识别。",
+    "description": "Google 推出的 AI 智能眼镜，主打与 Meta 智能眼镜竞争，支持 Gemini 语音助手与实时视觉识别。",
+    "tags": []
+  },
+  {
+    "slug": "nothing-ear-note",
+    "name": "Nothing Ear Note",
+    "developer": "Nothing",
+    "developerType": "consumer",
+    "productType": "earbuds",
+    "status": "released",
+    "releaseDate": "2026-12-14",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "Nothing 推出的无线耳机，主打 AI 功能但 AI 体验表现平平。",
+    "description": "Nothing 推出的无线耳机，主打 AI 功能但 AI 体验表现平平。",
+    "tags": []
+  },
+  {
+    "slug": "moto-open-earbuds-camera",
+    "name": "Moto 开放式 AI 耳机（带摄像头）",
+    "developer": "Motorola",
+    "developerType": "consumer",
+    "productType": "earbuds",
+    "status": "concept",
+    "releaseDate": "",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "摩托罗拉下一代开放式耳机或将配备摄像头，用于 AI 助手视觉交互。",
+    "description": "摩托罗拉下一代开放式耳机或将配备摄像头，用于 AI 助手视觉交互。",
+    "tags": []
+  },
+  {
+    "slug": "anker-sleep-earbuds",
+    "name": "Anker 睡眠耳机",
+    "developer": "Anker",
+    "developerType": "consumer",
+    "productType": "earbuds",
+    "status": "released",
+    "releaseDate": "2026-12-14",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "Anker 推出的睡眠耳机，利用 AI 检测伴侣打鼾并主动降噪屏蔽。",
+    "description": "Anker 推出的睡眠耳机，利用 AI 检测伴侣打鼾并主动降噪屏蔽。",
+    "tags": []
+  },
+  {
+    "slug": "ai-recording-earbuds",
+    "name": "AI 录音耳机",
+    "developer": "未知",
+    "developerType": "indie",
+    "productType": "earbuds",
+    "status": "released",
+    "releaseDate": "2026-12-04",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "一款可录制任意对话的 AI 耳机新品。",
+    "description": "一款可录制任意对话的 AI 耳机新品。",
+    "tags": []
+  },
+  {
+    "slug": "plaud-one",
+    "name": "Plaud One",
+    "developer": "Plaud.AI",
+    "developerType": "venture",
+    "productType": "earbuds",
+    "status": "released",
+    "releaseDate": "2026-12-03",
+    "price": "未公布",
+    "cover": "",
+    "website": "https://www.plaud.ai",
+    "crowdfunding": "",
+    "summary": "Plaud.AI 推出的 AI 录音耳机，主打会议与日常语音记录转录。",
+    "description": "Plaud.AI 推出的 AI 录音耳机，主打会议与日常语音记录转录。",
+    "tags": []
+  },
+  {
+    "slug": "nothing-ai-recording-earbuds",
+    "name": "Nothing AI 录音耳机（含充电盒）",
+    "developer": "Nothing",
+    "developerType": "consumer",
+    "productType": "earbuds",
+    "status": "concept",
+    "releaseDate": "",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "Nothing 计划推出支持 AI 录音功能的耳机及配套充电盒。",
+    "description": "Nothing 计划推出支持 AI 录音功能的耳机及配套充电盒。",
+    "tags": []
+  },
+  {
+    "slug": "vilo-smart-ring",
+    "name": "Vilo 智能戒指",
+    "developer": "Vilo",
+    "developerType": "venture",
+    "productType": "ring",
+    "status": "released",
+    "releaseDate": "2026-12-15",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "AI 可穿戴公司 Vilo 推出的智能戒指，主打健康监测与 AI 健康洞察。",
+    "description": "AI 可穿戴公司 Vilo 推出的智能戒指，主打健康监测与 AI 健康洞察。",
+    "tags": []
+  },
+  {
+    "slug": "simple-smart-ring-gadget",
+    "name": "简易智能戒指配件",
+    "developer": "未知",
+    "developerType": "indie",
+    "productType": "ring",
+    "status": "concept",
+    "releaseDate": "",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "BGR 报道的一款简易智能戒指类小工具，被认为可能代表智能戒指的未来方向。",
+    "description": "BGR 报道的一款简易智能戒指类小工具，被认为可能代表智能戒指的未来方向。",
+    "tags": []
+  },
+  {
+    "slug": "bkwat-ai-ring",
+    "name": "Bkwat AI Ring",
+    "developer": "Bkwat",
+    "developerType": "indie",
+    "productType": "ring",
+    "status": "released",
+    "releaseDate": "2026-12-12",
+    "price": "未公布",
+    "cover": "",
+    "website": "",
+    "crowdfunding": "",
+    "summary": "Bkwat 推出的 4 克重 AI 智能戒指，支持录音转写且无需订阅费。",
+    "description": "Bkwat 推出的 4 克重 AI 智能戒指，支持录音转写且无需订阅费。",
+    "tags": []
   }
 ]

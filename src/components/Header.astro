@@ -34,9 +34,10 @@ const isActive = (path: string) => (path === '/' ? rel === '' || rel === '/' : r
 </header>
 
 <script>
-  const toggle = document.querySelector('.search-toggle');
-  const form = document.querySelector('.header-search');
-  if (toggle && form) {
+  function initSearch() {
+    const toggle = document.querySelector('.search-toggle');
+    const form = document.querySelector('.header-search');
+    if (!toggle || !form) return;
     const input = form.querySelector('input');
     toggle.addEventListener('click', () => {
       form.hidden = false;
@@ -45,5 +46,10 @@ const isActive = (path: string) => (path === '/' ? rel === '' || rel === '/' : r
     input.addEventListener('blur', () => {
       if (!input.value) form.hidden = true;
     });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSearch);
+  } else {
+    initSearch();
   }
 </script>

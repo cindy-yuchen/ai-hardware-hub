@@ -108,6 +108,7 @@ img { max-width: 100%; display: block; }
 .tag-released { background: var(--green-soft); color: var(--green); }
 .tag-concept { background: var(--violet-soft); color: var(--violet); }
 .tag-news { background: var(--brand-soft); color: var(--brand); }
+.tag-neg { background: #fdecec; color: #dc2626; }
 
 /* ---------- 产品卡片网格 ---------- */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
@@ -185,6 +186,8 @@ img { max-width: 100%; display: block; }
 .detail-desc p { margin: 0 0 14px; }
 .detail-desc a { color: var(--brand); }
 .detail-desc a:hover { text-decoration: underline; }
+.insight-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 8px; }
+.insight-text { font-size: 14.5px; color: var(--text); margin: 0; line-height: 1.7; }
 
 /* ---------- 面包屑 ---------- */
 .crumbs { font-size: 13px; color: var(--text-3); margin: 18px 0 6px; }

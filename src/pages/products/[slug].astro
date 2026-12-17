@@ -16,6 +16,12 @@ const relatedNews = news
   .sort((a, b) => (a.date < b.date ? 1 : -1));
 const paragraphs = (product.description || '').split('\n').filter((s: string) => s.trim());
 const base = import.meta.env.BASE_URL;
+const sentimentClass = (s: string) => {
+  if (s && s.includes("正面")) return "tag-released";
+  if (s && s.includes("负面")) return "tag-neg";
+  if (s && s.includes("争议")) return "tag-concept";
+  return "tag-news";
+};
 ---
 
 <Base title={product.name}>
@@ -72,6 +78,18 @@ const base = import.meta.env.BASE_URL;
         </div>
       )}
     </div>
+
+    {product.insight && product.insight.summary && (
+      <>
+        <div class="section-head"><h2>舆论洞察</h2></div>
+        <div class="insight-box">
+          <div class="tags-row" style="margin-bottom:10px">
+            <span class={`tag ${sentimentClass(product.insight.sentiment)}`}>{product.insight.sentiment || "中性"}</span>
+          </div>
+          <p class="insight-text">{product.insight.summary}</p>
+        </div>
+      </>
+    )}
 
     <div class="section-head"><h2>动态新闻（{relatedNews.length}）</h2></div>
     {relatedNews.length > 0

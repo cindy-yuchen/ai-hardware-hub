@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""统一采集：从媒体发现新产品 + 追踪已有产品动态。
+"""AI 硬件统一采集：发现新产品 + 跟踪已有产品 + 生成舆论洞察。
 
-流程：
-  抓 RSS → 关键词粗筛 → DeepSeek 逐条判断
-    ├─ 已有产品 → 生成新闻（关联 slug）+ 状态变更检测（概念→发布）
-    └─ 新产品   → 打标分类 → 加入 products.json + 生成首条新闻
+轨道 A（新产品发现，筛）：
+  抓核心媒体 RSS + Google News 宽关键词 + 众筹平台（Kickstarter/Indiegogo）
+  → 关键词粗筛 → DeepSeek 识别新产品并打标（含价格、介绍）
+
+轨道 B（已有产品跟踪，搜）：
+  对每个已收录产品，用 Google News 搜「产品名 + 品牌」→ DeepSeek 生成新闻 + 状态检测
+
+轨道 C（舆论洞察）：
+  对每个有新闻的产品，DeepSeek 总结其舆论动向，写入 product.insight
 
 用法：
   python scripts/collect.py            # 正常采集并写回
@@ -29,12 +34,10 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PRODUCTS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "products.json")
 NEWS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "news.json")
 
+# ---------------- 数据源 ----------------
 
-def _gn(query, hl="en-US", gl="US", ceid="US:en"):
-    return f"https://news.google.com/rss/search?q={quote(query)}&hl={hl}&gl={gl}&ceid={ceid}"
-
-
-RSS_SOURCES = [
+# 核心媒体 RSS（轨道 A：全量抓后筛）
+MEDIA_RSS = [
     ("The Verge", "https://www.theverge.com/rss/index.xml"),
     ("TechCrunch", "https://techcrunch.com/feed/"),
     ("Engadget", "https://www.engadget.com/rss.xml"),
@@ -42,15 +45,36 @@ RSS_SOURCES = [
     ("XDA", "https://www.xda-developers.com/feed/"),
     ("Wired", "https://www.wired.com/feed/rss"),
     ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index"),
-    ("Google News AI hardware", _gn("AI hardware")),
-    ("Google News smart glasses", _gn("AI smart glasses")),
-    ("Google News AI earbuds", _gn("AI earbuds")),
-    ("Google News AI ring", _gn("AI smart ring")),
-    ("Google News AI robot", _gn("AI companion robot")),
-    ("Google News AI 眼镜", _gn("AI 眼镜", "zh-CN", "CN", "CN:zh-Hans")),
-    ("Google News AI 耳机", _gn("AI 耳机", "zh-CN", "CN", "CN:zh-Hans")),
-    ("Google News 智能戒指", _gn("智能戒指", "zh-CN", "CN", "CN:zh-Hans")),
-    ("Google News 智能眼镜", _gn("智能眼镜", "zh-CN", "CN", "CN:zh-Hans")),
+    ("CNET", "https://www.cnet.com/rss/news/"),
+    ("Digital Trends", "https://www.digitaltrends.com/feed/"),
+    ("36氪", "https://36kr.com/feed"),
+    ("爱范儿", "https://www.ifanr.com/feed"),
+    ("量子位", "https://www.qbitai.com/feed"),
+    ("机器之心", "https://www.jiqizhixin.com/rss"),
+]
+
+# Google News 宽关键词（轨道 A：发现新产品）
+def _gn(query, hl="en-US", gl="US", ceid="US:en"):
+    return f"https://news.google.com/rss/search?q={quote(query)}&hl={hl}&gl={gl}&ceid={ceid}"
+
+DISCOVERY_QUERIES = [
+    ("AI hardware", "en-US", "US", "US:en"),
+    ("AI smart glasses", "en-US", "US", "US:en"),
+    ("AI earbuds", "en-US", "US", "US:en"),
+    ("AI smart ring", "en-US", "US", "US:en"),
+    ("AI companion robot", "en-US", "US", "US:en"),
+    ("AI wearable", "en-US", "US", "US:en"),
+    ("AI 眼镜", "zh-CN", "CN", "CN:zh-Hans"),
+    ("AI 耳机", "zh-CN", "CN", "CN:zh-Hans"),
+    ("智能戒指", "zh-CN", "CN", "CN:zh-Hans"),
+    ("AI 机器人", "zh-CN", "CN", "CN:zh-Hans"),
+    ("AI 硬件", "zh-CN", "CN", "CN:zh-Hans"),
+]
+
+# 众筹平台（轨道 A：概念/新产品）
+CROWDFUNDING_RSS = [
+    ("Kickstarter AI", "https://www.kickstarter.com/discover/advanced.rss?term=AI&sort=newest"),
+    ("Kickstarter Tech", "https://www.kickstarter.com/discover/advanced.rss?category_id=52&sort=newest"),
 ]
 
 AI_TERMS = ["ai", "artificial intelligence", "smart", "intelligent", "gpt", "llm", "大模型", "智能", "智慧"]
@@ -61,26 +85,52 @@ HARDWARE_TERMS = [
     "陪伴", "音箱", "手表", "手环", "玩具", "头显", "胸针",
 ]
 
-SYSTEM_PROMPT = (
-    "你是 AI 硬件资讯编辑。给定「已收录产品列表」和一条新闻，完成判断。\n"
-    "1. 判断新闻是否与「消费级 AI 硬件产品」相关：AI 眼镜、AI 耳机、智能戒指、"
-    "AI 录音笔/转录设备、AI 翻译设备、AI 挂件/随身助手、AI 陪伴机器人、AI 玩具/教育、"
-    "AI 手表/手环、AI 音箱等。明确排除：汽车/自动驾驶、纯软件/大模型、传统手机/PC/平板、芯片、服务器、"
-    "VR/MR 头显（如 Apple Vision Pro、Meta Quest）。\n"
-    "2. 如果相关，判断主角产品是「已有产品」（在列表里）还是「新产品」（列表里没有）。"
-    "同一产品可能被多篇报道提及、称呼不同（如「AI 眼镜」与「智能眼镜」），应识别为同一产品。\n"
-    "3. 只输出 JSON（不要 markdown 代码块、不要解释），格式：\n"
-    '{"relevant": true/false, "existing_slug": "已有产品 slug（新产品或无关则为空字符串）", '
-    '"new_product": {"slug":"英文短slug","name":"产品名","model":"型号/版本（如 Ear Note、Plaud One、Vilo Ring；无明显型号则填产品名）","developer":"开发者/公司",'
-    '"developer_type":"platform|consumer|venture|indie","product_type":"glasses|earbuds|recorder|translator|ring|pendant|robot|toy|other",'
-    '"status":"released|concept","summary":"一句话产品简介","website":"官网或空"} 或 null, '
-    '"title_zh": "新闻中文标题", "summary_zh": "一句话中文摘要", '
-    '"news_type": "发布|评测|融资|收购|采访|舆论|更新"}\n'
-    "developer_type 判断：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞)，"
+# ---------------- Prompt ----------------
+
+DISCOVER_SYSTEM = (
+    "你是 AI 硬件产品编辑。判断一条新闻是否介绍了一个「消费级 AI 硬件产品」，"
+    "并提取/打标产品信息。\n"
+    "消费级 AI 硬件指：AI 眼镜、AI 耳机、智能戒指、AI 录音笔/转录设备、AI 翻译设备、"
+    "AI 挂件/随身助手、AI 陪伴机器人、AI 玩具/教育、AI 手表/手环、AI 音箱等。\n"
+    "明确排除：汽车/自动驾驶、纯软件/大模型、传统手机/PC/平板、芯片、服务器、"
+    "VR/MR 头显（Apple Vision Pro、Meta Quest 等）。\n"
+    "只输出 JSON（不要 markdown 代码块、不要解释），格式：\n"
+    '{"relevant": true/false, "name": "产品名", "model": "型号/版本（无明显型号则填产品名）", '
+    '"developer": "开发者/公司", "developer_type": "platform|consumer|venture|indie", '
+    '"product_type": "glasses|earbuds|recorder|translator|ring|pendant|robot|toy|other", '
+    '"status": "released|concept", "price": "价格（如 $199、¥1199，未提及则填空）", '
+    '"summary": "一句话产品简介", "description": "2-3 句产品介绍（背景、形态、亮点）", '
+    '"website": "官网 URL 或空"}\n'
+    "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞)，"
     "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Meta/Anker/韶音/漫步者)，"
     "venture=AI明星创业公司(知名创始人/大额融资)，indie=独立新锐/众筹起家。\n"
     "status：released=已发布/在售，concept=概念/原型/众筹中。"
 )
+
+TRACK_SYSTEM = (
+    "你是 AI 硬件资讯编辑。给定一条新闻和一个产品（名称+品牌），判断新闻是否是该产品的动态。\n"
+    "只输出 JSON（不要 markdown 代码块），格式：\n"
+    '{"relevant": true/false, "title_zh": "中文标题", "summary_zh": "一句话中文摘要", '
+    '"type": "发布|评测|融资|收购|采访|舆论|更新"}\n'
+    "如果新闻与该产品无关，relevant 为 false。"
+)
+
+INSIGHT_SYSTEM = (
+    "你是 AI 硬件分析师。给定一个产品及其近期新闻，总结舆论动向。\n"
+    "只输出 JSON（不要 markdown 代码块），格式：\n"
+    '{"sentiment": "偏正面|偏负面|中性|争议", "summary": "2-3 句舆论总结，概括评价、争议点和趋势"}'
+)
+
+
+# ---------------- 工具函数 ----------------
+
+def normalize(s):
+    """规范化字符串用于去重：小写、去掉空格和标点，保留中英文和数字"""
+    return re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]+", "", (s or "").lower())
+
+
+def is_chinese(s):
+    return any("一" <= ch <= "鿿" for ch in (s or ""))
 
 
 def clean_date(entry):
@@ -88,6 +138,15 @@ def clean_date(entry):
     if t:
         return time.strftime("%Y-%m-%d", t)
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def entry_source(entry, fallback):
+    src = entry.get("source")
+    if src:
+        title = src.get("title") if isinstance(src, dict) else getattr(src, "title", None)
+        if title:
+            return title
+    return fallback
 
 
 def call_deepseek(messages):
@@ -115,10 +174,200 @@ def is_ai_hardware(title, summary):
     return any(k in text for k in AI_TERMS) and any(k in text for k in HARDWARE_TERMS)
 
 
-def normalize(s):
-    """规范化字符串用于去重：小写、去掉空格和标点，保留中英文和数字"""
-    return re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]+", "", (s or "").lower())
+def fetch_entries(rss_sources, per_source=8):
+    """抓取多个 RSS 源，返回 [{source,title,summary,link,date}]"""
+    entries = []
+    for source_name, url in rss_sources:
+        try:
+            feed = feedparser.parse(url)
+        except Exception as e:
+            print(f"  [warn] 抓取失败 {source_name}: {e}")
+            continue
+        for entry in feed.entries[:per_source]:
+            link = entry.get("link", "")
+            if not link:
+                continue
+            entries.append({
+                "source": entry_source(entry, source_name),
+                "title": entry.get("title", ""),
+                "summary": (entry.get("summary", "") or "")[:1500],
+                "link": link,
+                "date": clean_date(entry),
+            })
+    return entries
 
+
+# ---------------- 轨道 A：发现新产品 ----------------
+
+def discover_products(products, news, seen_models, product_slugs, dry_run):
+    existing_urls = {n.get("url", "") for n in news}
+
+    # 数据源：媒体 RSS + Google News 宽关键词 + 众筹
+    sources = list(MEDIA_RSS)
+    for name, hl, gl, ceid in DISCOVERY_QUERIES:
+        sources.append((f"GN:{name}", _gn(name, hl, gl, ceid)))
+    sources += CROWDFUNDING_RSS
+
+    entries = fetch_entries(sources, per_source=8)
+    candidates = [
+        e for e in entries
+        if e["link"] not in existing_urls and is_ai_hardware(e["title"], e["summary"])
+    ]
+    print(f"[轨道A] 候选新产品新闻：{len(candidates)} 条")
+
+    new_products = []
+    for c in candidates[:30]:
+        try:
+            user = (
+                f"新闻来源：{c['source']}\n标题：{c['title']}\n摘要：{c['summary']}\n"
+                f"（这条新闻是否介绍了一个新的消费级 AI 硬件产品？如果是，提取产品信息）"
+            )
+            data = parse_json(call_deepseek([
+                {"role": "system", "content": DISCOVER_SYSTEM},
+                {"role": "user", "content": user},
+            ]))
+            if not data.get("relevant") or not data.get("name"):
+                continue
+
+            name = data.get("name", "")
+            model = data.get("model") or name
+            developer = data.get("developer", "")
+            key = (normalize(developer), normalize(model))
+            if key in seen_models:
+                print(f"  [跳过] 已收录：{name}（{seen_models[key]}）")
+                continue
+
+            slug = re.sub(r"[^a-z0-9-]", "-", (name or "").lower()).strip("-")
+            if not slug or slug in product_slugs:
+                slug = f"{slug or 'product'}-{hashlib.md5(name.encode()).hexdigest()[:6]}"
+            price = (data.get("price") or "").strip() or "未公布"
+            status = data.get("status", "released")
+            product = {
+                "slug": slug,
+                "name": name,
+                "developer": developer,
+                "developerType": data.get("developer_type", "indie"),
+                "productType": data.get("product_type", "other"),
+                "status": status,
+                "releaseDate": c["date"] if status == "released" else "",
+                "price": price,
+                "cover": "",
+                "website": data.get("website", ""),
+                "crowdfunding": c["link"] if c["source"].startswith("Kickstarter") or c["source"].startswith("Indiegogo") else "",
+                "summary": data.get("summary", ""),
+                "description": data.get("description", "") or data.get("summary", ""),
+                "tags": [],
+                "insight": None,
+            }
+            new_products.append(product)
+            product_slugs.add(slug)
+            seen_models[key] = slug
+            print(f"  [新产品] {name}（{product['productType']} / {product['developerType']} / {price}）")
+        except Exception as e:
+            print(f"  [warn] 处理失败 {c['title'][:40]}: {e}")
+
+    return new_products
+
+
+# ---------------- 轨道 B：跟踪已有产品 ----------------
+
+def track_products(products, news, product_slugs, dry_run):
+    existing_urls = {n.get("url", "") for n in news}
+    product_list = "\n".join(f"- {p['slug']} | {p['name']} | {p['developer']}" for p in products)
+
+    new_news = []
+    status_changes = []
+
+    for p in products:
+        # 构造搜索词：品牌 + 产品名
+        query = f"{p.get('developer', '')} {p['name']}".strip()
+        if is_chinese(query):
+            url = _gn(query, "zh-CN", "CN", "CN:zh-Hans")
+        else:
+            url = _gn(query)
+        try:
+            feed = feedparser.parse(url)
+        except Exception as e:
+            print(f"  [warn] 搜索失败 {query}: {e}")
+            continue
+
+        count = 0
+        for entry in feed.entries[:5]:
+            link = entry.get("link", "")
+            if not link or link in existing_urls:
+                continue
+            title = entry.get("title", "")
+            summary = (entry.get("summary", "") or "")[:1200]
+            try:
+                user = (
+                    f"产品：{p['name']}（{p['developer']}）\n\n"
+                    f"新闻来源：{entry_source(entry, 'Google News')}\n标题：{title}\n摘要：{summary}"
+                )
+                data = parse_json(call_deepseek([
+                    {"role": "system", "content": TRACK_SYSTEM},
+                    {"role": "user", "content": user},
+                ]))
+                if not data.get("relevant"):
+                    continue
+
+                new_news.append({
+                    "id": "n-" + hashlib.md5(link.encode()).hexdigest()[:10],
+                    "title": data.get("title_zh") or title,
+                    "date": clean_date(entry),
+                    "source": entry_source(entry, "Google News"),
+                    "url": link,
+                    "product": p["slug"],
+                    "type": data.get("type", "舆论"),
+                    "summary": data.get("summary_zh", ""),
+                })
+                count += 1
+                # 状态变更：有「发布」新闻且当前 concept → released
+                if data.get("type") == "发布" and p.get("status") == "concept":
+                    p["status"] = "released"
+                    p["releaseDate"] = p.get("releaseDate") or clean_date(entry)
+                    status_changes.append(p["name"])
+            except Exception as e:
+                print(f"  [warn] 处理失败 {title[:30]}: {e}")
+
+        if count:
+            print(f"  [跟踪] {p['name']}：+{count} 条新闻")
+
+    return new_news, status_changes
+
+
+# ---------------- 轨道 C：舆论洞察 ----------------
+
+def generate_insights(products, news, dry_run):
+    by_product = {}
+    for n in news:
+        by_product.setdefault(n.get("product", ""), []).append(n)
+
+    count = 0
+    for p in products:
+        items = by_product.get(p["slug"], [])
+        if not items:
+            continue
+        # 取最近 8 条新闻
+        recent = sorted(items, key=lambda x: x.get("date", ""), reverse=True)[:8]
+        news_text = "\n".join(f"- [{n['date']}] {n['type']}：{n['title']}（{n['summary']}）" for n in recent)
+        try:
+            data = parse_json(call_deepseek([
+                {"role": "system", "content": INSIGHT_SYSTEM},
+                {"role": "user", "content": f"产品：{p['name']}（{p['developer']}）\n近期新闻：\n{news_text}"},
+            ]))
+            p["insight"] = {
+                "sentiment": data.get("sentiment", "中性"),
+                "summary": data.get("summary", ""),
+            }
+            count += 1
+            print(f"  [洞察] {p['name']}：{data.get('sentiment', '')}")
+        except Exception as e:
+            print(f"  [warn] 洞察生成失败 {p['name']}: {e}")
+
+    return count
+
+
+# ---------------- 主流程 ----------------
 
 def main():
     dry_run = "--dry-run" in sys.argv
@@ -127,132 +376,32 @@ def main():
     with open(NEWS_PATH, encoding="utf-8") as f:
         news = json.load(f)
 
-    existing_urls = {n.get("url", "") for n in news}
     product_slugs = {p["slug"] for p in products}
-    product_list = "\n".join(f"- {p['slug']} | {p['name']} | {p['developer']}" for p in products)
     seen_models = {(normalize(p.get("developer", "")), normalize(p.get("name", ""))): p["slug"] for p in products}
 
-    candidates = []
-    for source_name, url in RSS_SOURCES:
-        try:
-            feed = feedparser.parse(url)
-        except Exception as e:
-            print(f"[warn] 抓取失败 {source_name}: {e}")
-            continue
-        for entry in feed.entries[:10]:
-            title = entry.get("title", "")
-            summary = (entry.get("summary", "") or "")[:1500]
-            link = entry.get("link", "")
-            if not link or link in existing_urls:
-                continue
-            if not is_ai_hardware(title, summary):
-                continue
-            candidates.append({
-                "source": source_name,
-                "title": title,
-                "summary": summary,
-                "link": link,
-                "date": clean_date(entry),
-            })
+    print("=" * 50)
+    print("轨道 A：发现新产品")
+    new_products = discover_products(products, news, seen_models, product_slugs, dry_run)
 
-    print(f"候选新闻：{len(candidates)} 条")
-    if not candidates:
-        print("无新增")
-        return
+    print("=" * 50)
+    print("轨道 B：跟踪已有产品")
+    new_news, status_changes = track_products(products, news, product_slugs, dry_run)
 
-    new_products = []
-    new_news = []
-    status_changes = []
+    print("=" * 50)
+    print("轨道 C：舆论洞察")
+    insight_count = generate_insights(products, news, dry_run)
 
-    for c in candidates[:30]:  # 每次最多处理 30 条，控制成本
-        try:
-            user = (
-                f"已收录产品列表：\n{product_list}\n\n"
-                f"新闻来源：{c['source']}\n原标题：{c['title']}\n摘要：{c['summary']}"
-            )
-            data = parse_json(call_deepseek([
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": user},
-            ]))
-            if not data.get("relevant"):
-                continue
-
-            news_slug = data.get("existing_slug", "") or ""
-            np_ = data.get("new_product")
-
-            # 新产品 → 用「品牌 + 型号」去重后入库
-            if np_ and np_.get("name"):
-                model = np_.get("model") or np_.get("name")
-                key = (normalize(np_.get("developer", "")), normalize(model))
-                if key in seen_models:
-                    news_slug = seen_models[key]
-                    print(f"  [合并] {np_['name']} → {news_slug}")
-                else:
-                    slug = (np_.get("slug") or "").strip().lower() or hashlib.md5(np_["name"].encode()).hexdigest()[:8]
-                    slug = re.sub(r"[^a-z0-9-]", "-", slug).strip("-")
-                    if not slug or slug in product_slugs:
-                        slug = f"{slug}-{hashlib.md5(np_['name'].encode()).hexdigest()[:4]}"
-                    product = {
-                        "slug": slug,
-                        "name": np_.get("name", c["title"]),
-                        "developer": np_.get("developer", ""),
-                        "developerType": np_.get("developer_type", "indie"),
-                        "productType": np_.get("product_type", "other"),
-                        "status": np_.get("status", "released"),
-                        "releaseDate": c["date"] if np_.get("status") == "released" else "",
-                        "price": "未公布",
-                        "cover": "",
-                        "website": np_.get("website", ""),
-                        "crowdfunding": "",
-                        "summary": np_.get("summary", ""),
-                        "description": np_.get("summary", ""),
-                        "tags": [],
-                    }
-                    new_products.append(product)
-                    product_slugs.add(slug)
-                    seen_models[key] = slug
-                    product_list += f"\n- {slug} | {product['name']} | {product['developer']}"
-                    news_slug = slug
-                    print(f"  [新产品] {product['name']}（{product['productType']} / {product['developerType']}）")
-
-            # 已有产品 → 新闻 + 状态检测
-            if news_slug and news_slug in product_slugs:
-                # 状态变更检测：有「发布」新闻且当前 concept → released
-                for p in products:
-                    if p["slug"] == news_slug and data.get("news_type") == "发布" and p.get("status") == "concept":
-                        p["status"] = "released"
-                        p["releaseDate"] = p.get("releaseDate") or c["date"]
-                        status_changes.append(p["name"])
-                        break
-
-                new_news.append({
-                    "id": "n-" + hashlib.md5(c["link"].encode()).hexdigest()[:10],
-                    "title": data.get("title_zh") or c["title"],
-                    "date": c["date"],
-                    "source": c["source"],
-                    "url": c["link"],
-                    "product": news_slug,
-                    "type": data.get("news_type", "舆论"),
-                    "summary": data.get("summary_zh", ""),
-                })
-                print(f"  [新闻] {new_news[-1]['date']} [{new_news[-1]['type']}] {new_news[-1]['title'][:40]}")
-        except Exception as e:
-            print(f"[warn] 处理失败 {c['title'][:40]}: {e}")
-
-    if not new_products and not new_news:
-        print("无新增产品/新闻")
-        return
-
-    print(f"\n汇总：新产品 {len(new_products)} 个，新新闻 {len(new_news)} 条，状态变更 {len(status_changes)} 个")
+    print("=" * 50)
+    print(f"汇总：新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}")
 
     if dry_run:
         print("[dry-run] 未写入")
         return
 
     if new_products:
-        merged_products = products + new_products
+        merged = products + new_products
         with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
-            json.dump(merged_products, f, ensure_ascii=False, indent=2)
+            json.dump(merged, f, ensure_ascii=False, indent=2)
 
     if new_news:
         merged_news = news + new_news
@@ -260,7 +409,12 @@ def main():
         with open(NEWS_PATH, "w", encoding="utf-8") as f:
             json.dump(merged_news, f, ensure_ascii=False, indent=2)
 
-    print(f"已写入：产品 {len(products)} → {len(products) + len(new_products)}，新闻 {len(news)} → {len(news) + len(new_news)}")
+    # insight 更新（即使没有新产品/新闻，洞察也可能变化）
+    if insight_count or status_changes:
+        with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
+            json.dump(products, f, ensure_ascii=False, indent=2)
+
+    print(f"已写入：产品 {len(products)} 个，新闻 {len(news) + len(new_news)} 条")
 
 
 if __name__ == "__main__":

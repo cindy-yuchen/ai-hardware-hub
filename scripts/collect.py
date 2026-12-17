@@ -537,21 +537,21 @@ def main():
         print("[dry-run] 未写入")
         return
 
+    # 把补全和新产品合并进 products
     if backfill_new or new_products:
-        merged = products + backfill_new + new_products
+        products.extend(backfill_new)
+        products.extend(new_products)
+
+    # 统一写回 products（含补全、新产品、状态变更、洞察、价格）
+    if backfill_new or new_products or insight_count or status_changes or price_count:
         with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
-            json.dump(merged, f, ensure_ascii=False, indent=2)
+            json.dump(products, f, ensure_ascii=False, indent=2)
 
     if new_news:
         merged_news = news + new_news
         merged_news.sort(key=lambda x: x.get("date", ""), reverse=True)
         with open(NEWS_PATH, "w", encoding="utf-8") as f:
             json.dump(merged_news, f, ensure_ascii=False, indent=2)
-
-    # insight / 价格更新（即使没有新产品/新闻，也可能变化）
-    if insight_count or status_changes or price_count:
-        with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
-            json.dump(products, f, ensure_ascii=False, indent=2)
 
     print(f"已写入：产品 {len(products)} 个，新闻 {len(news) + len(new_news)} 条")
 

@@ -94,6 +94,9 @@ DISCOVER_SYSTEM = (
     "AI 挂件/随身助手、AI 陪伴机器人、AI 玩具/教育、AI 手表/手环、AI 音箱等。\n"
     "明确排除：汽车/自动驾驶、纯软件/大模型、传统手机/PC/平板、芯片、服务器、"
     "VR/MR 头显（Apple Vision Pro、Meta Quest 等）。\n"
+    "重要：必须是「具体产品」——有明确的品牌/厂商和具体名称。"
+    "如果新闻只是泛泛讨论一类产品（如「AI 陪伴机器人兴起」「AI 录音耳机盘点」）"
+    "而没有具体品牌和产品名，relevant 应为 false。\n"
     "只输出 JSON（不要 markdown 代码块、不要解释），格式：\n"
     '{"relevant": true/false, "name": "产品名", "model": "型号/版本（无明显型号则填产品名）", '
     '"developer": "开发者/公司", "developer_type": "platform|consumer|venture|indie", '

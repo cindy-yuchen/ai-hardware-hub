@@ -292,26 +292,6 @@
     ]
   },
   {
-    "slug": "clip-on-ai-display",
-    "name": "夹式 AI 显示模块（Clip-on AI Display）",
-    "developer": "未知",
-    "developerType": "indie",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2026-12-16",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "一款可夹在普通处方眼镜上的 AI 显示配件，提供实时翻译等显示功能。",
-    "description": "一款可夹在普通处方眼镜上的 AI 显示配件，提供实时翻译等显示功能。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "目前仅有单一发布消息，舆论尚未形成规模，整体评价偏中性。该产品以夹式形态为普通处方眼镜增加实时翻译等显示功能，卖点在于低门槛、无需更换镜架，但尚无实测体验、价格与续航等关键信息，市场关注点集中在实用性与佩戴舒适度上。趋势上属于早期曝光阶段，后续需看实际评测与量产落地情况。"
-    }
-  },
-  {
     "slug": "rokid-color",
     "name": "Rokid Color 智能眼镜",
     "developer": "Rokid",
@@ -412,26 +392,6 @@
     }
   },
   {
-    "slug": "ai-recording-earbuds",
-    "name": "AI 录音耳机",
-    "developer": "未知",
-    "developerType": "indie",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "2026-12-04",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "一款可录制任意对话的 AI 耳机新品。",
-    "description": "一款可录制任意对话的 AI 耳机新品。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "CNET 报道的新品主打“可录制任何对话”，功能上被视为 AI 耳机在会议记录、随身笔记场景的进一步延伸，但“随时录音”的隐私与合规风险成为舆论焦点。目前仅有单一评测报道，缺乏价格、续航、转写准确率等关键信息，评价尚不充分；后续舆论走向将取决于厂商在录音授权、数据存储与本地处理上的说明。"
-    }
-  },
-  {
     "slug": "plaud-one",
     "name": "Plaud One",
     "developer": "Plaud.AI",
@@ -492,26 +452,6 @@
     }
   },
   {
-    "slug": "simple-smart-ring-gadget",
-    "name": "简易智能戒指配件",
-    "developer": "未知",
-    "developerType": "indie",
-    "productType": "ring",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "BGR 报道的一款简易智能戒指类小工具，被认为可能代表智能戒指的未来方向。",
-    "description": "BGR 报道的一款简易智能戒指类小工具，被认为可能代表智能戒指的未来方向。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "目前舆论以正面为主，BGR 的评测将这款简易智能戒指类小工具视为可能代表智能戒指未来形态的产品，评价积极。由于产品信息有限且仅有单一评测来源，尚缺乏用户反馈与竞品对比，争议点暂不明显。后续需关注更多独立评测与量产表现，以判断这一正面预期能否持续。"
-    }
-  },
-  {
     "slug": "bkwat-ai-ring",
     "name": "Bkwat AI Ring",
     "developer": "Bkwat",
@@ -529,26 +469,6 @@
     "insight": {
       "sentiment": "偏正面",
       "summary": "Bkwat 推出仅 4 克的 AI 智能戒指，主打录音转写且不收取订阅费，被普遍视为对同类 AI 可穿戴设备订阅模式的直接挑战，轻量化与零订阅成为主要好评点。目前舆论关注点集中在转写准确率、隐私与数据存储方式，以及续航和实际佩戴体验等尚未披露的细节，整体评价偏正面但仍有待实测验证。"
-    }
-  },
-  {
-    "slug": "ai-smart-ring-notebookcheck",
-    "name": "AI 智能戒指",
-    "developer": "未知",
-    "developerType": "indie",
-    "productType": "ring",
-    "status": "released",
-    "releaseDate": "2026-12-12",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "一款可录制对话并提供免订阅转录服务的 AI 智能戒指。",
-    "description": "一款可录制对话并提供免订阅转录服务的 AI 智能戒指。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "新款 AI 智能戒指以“可录制对话+免订阅转录”为卖点获得初步关注，免订阅模式被视为对同类订阅制产品的差异化优势。但舆论同时聚焦于对话录制的隐私与合规风险，以及转录准确度和续航等实际体验尚待验证。整体处于观望期，产品口碑将取决于隐私保护机制与真实使用表现。"
     }
   },
   {
@@ -572,26 +492,6 @@
     }
   },
   {
-    "slug": "ai-agent-smart-ring",
-    "name": "AI Agent 遥控智能戒指",
-    "developer": "未知",
-    "developerType": "indie",
-    "productType": "ring",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "一款主打作为 AI Agent 远程控制器的智能戒指。",
-    "description": "一款主打作为 AI Agent 远程控制器的智能戒指。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "WIRED 报道了一款主打作为 AI Agent 远程控制器的智能戒指，媒体关注点集中在“用戒指操控 AI 助手执行任务”这一新交互形态上。目前仅有单篇评测，缺乏用户实测与竞品对比，舆论尚未形成明确评价；争议点在于戒指作为遥控器的实用性与必要性，以及 AI Agent 交互是否真需要可穿戴硬件。趋势上属于早期概念验证阶段，后续需看实际可用性与生态支持。"
-    }
-  },
-  {
     "slug": "aina-smart-ring",
     "name": "Aina 智能戒指",
     "developer": "Aina",
@@ -609,46 +509,6 @@
     "insight": {
       "sentiment": "争议",
       "summary": "Aina 智能戒指以屏幕、摇杆和麦克风实现与 AI Agent 对话，被视为智能戒指品类向交互终端演进的激进尝试，媒体关注度高。争议集中在戒指形态是否适合承载屏幕与摇杆操作、佩戴舒适度与续航，以及语音常开带来的隐私顾虑。整体舆论对创新方向偏正面，但对实用性与成熟度持观望态度。"
-    }
-  },
-  {
-    "slug": "israel-elderly-companion-robot",
-    "name": "以色列老人陪伴机器人",
-    "developer": "未披露（以色列科技公司）",
-    "developerType": "indie",
-    "productType": "robot",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "以色列新锐科技公司推出的面向老年人的 AI 陪伴机器人，用于日常陪伴与照护辅助。",
-    "description": "以色列新锐科技公司推出的面向老年人的 AI 陪伴机器人，用于日常陪伴与照护辅助。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "目前舆论仅停留在以色列科技媒体的“值得关注新技术”盘点层面，属于早期曝光，尚无用户评价、价格或实测数据支撑。报道将老人陪伴机器人与职场 AI 防护并列，反映市场对 AI 陪伴类产品的关注度上升，但具体产品力与伦理争议（如情感依赖、隐私）尚未进入讨论。整体处于观望阶段，后续需看实际落地与用户反馈。"
-    }
-  },
-  {
-    "slug": "ai-companion-robots-home",
-    "name": "家用 AI 陪伴机器人",
-    "developer": "未披露",
-    "developerType": "indie",
-    "productType": "robot",
-    "status": "released",
-    "releaseDate": "2026-12-17",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "IEEE Spectrum 报道的现代家庭 AI 陪伴机器人，用于弥合人际连接。",
-    "description": "IEEE Spectrum 报道的现代家庭 AI 陪伴机器人，用于弥合人际连接。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "目前舆论以 IEEE Spectrum 等媒体的正面叙事为主，强调 AI 陪伴机器人能弥合现代家庭的人际连接、承担情感陪伴角色，整体评价偏正面。但该产品尚未披露具体信息，缺乏实测与用户口碑支撑，隐私、情感依赖等争议点也未被充分讨论。趋势上，行业关注点正从技术能力转向家庭情感价值，后续舆论走向将取决于产品落地表现与伦理争议的发酵。"
     }
   },
   {
@@ -692,26 +552,6 @@
     }
   },
   {
-    "slug": "chengdu-work-ai-glasses",
-    "name": "成都造工作AI眼镜",
-    "developer": "成都（未披露公司）",
-    "developerType": "indie",
-    "productType": "glasses",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "一款面向工作场景的AI眼镜，支持语音指令执行任务，计划下个月上岗。",
-    "description": "一款面向工作场景的AI眼镜，支持语音指令执行任务，计划下个月上岗。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "成都研发的工作场景AI眼镜以“喊一声就干活”为卖点，主打语音指令执行任务，预计下月投入使用，目前舆论以关注和期待为主。由于产品尚未实际落地，缺乏实测数据和价格、续航、识别准确率等关键信息，评价仍停留在概念层面，尚未形成明显争议或负面声音。"
-    }
-  },
-  {
     "slug": "inmo-ai-glasses",
     "name": "影目科技智能眼镜",
     "developer": "影目科技（INMO）",
@@ -729,26 +569,6 @@
     "insight": {
       "sentiment": "中性",
       "summary": "影目科技创始人杨龙昇接受《每日经济新闻》采访，重申智能眼镜是下一代 AI 入口的判断，属于创始人观点输出而非产品实测或销量披露。舆论关注点集中在“AI 入口”叙事能否落地，以及影目在智能眼镜赛道中的实际竞争力，目前缺乏可验证的产品与市场数据支撑，整体评价偏观望。"
-    }
-  },
-  {
-    "slug": "esim-ai-earbuds-charging-case",
-    "name": "eSIM AI 耳机（带 eSIM 充电盒）",
-    "developer": "未披露",
-    "developerType": "indie",
-    "productType": "earbuds",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "通过内置 eSIM 的充电盒让 AI 耳机独立联网、直接与 AI 代理对话，摆脱对手机的依赖。",
-    "description": "通过内置 eSIM 的充电盒让 AI 耳机独立联网、直接与 AI 代理对话，摆脱对手机的依赖。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "该方案以 eSIM 充电盒让 AI 耳机脱离手机独立联网，被视为 AI 硬件形态的一次探索，媒体关注点集中在“去手机化”的交互想象上。但由于产品未披露、缺乏实测与价格信息，舆论更多停留在概念讨论层面，对续航、eSIM 资费与隐私合规等实际落地问题存疑。整体评价偏观望，趋势上属于 AI 可穿戴独立联网方向的早期信号。"
     }
   }
 ]

@@ -135,7 +135,8 @@ BACKFILL_SYSTEM = (
     "只输出 JSON 数组（不要 markdown 代码块、不要解释），每个元素：\n"
     '{"name":"产品名","developer":"开发者/公司","developer_type":"platform|consumer|venture|indie",'
     '"product_type":"glasses|earbuds|recorder|translator|ring|pendant|robot|toy|wearable",'
-    '"status":"released|concept","price":"价格（如 $199、¥999，未提及则空）","summary":"一句话简介"}\n'
+    '"status":"released|concept","release_date":"发布年份或日期（如 2024、2024-06，不确定则空）",'
+    '"price":"价格（如 $199、¥999，未提及则空）","summary":"一句话简介"}\n'
     "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞)，"
     "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Meta/Anker/韶音/漫步者)，"
     "venture=AI明星创业公司(知名创始人/大额融资)，indie=独立新锐/众筹起家。\n"
@@ -152,6 +153,18 @@ def normalize(s):
 
 def is_chinese(s):
     return any("一" <= ch <= "鿿" for ch in (s or ""))
+
+
+def norm_release_date(s):
+    """规范化发布日期为 YYYY-MM-DD（缺月补 01，缺日补 01）"""
+    s = (s or "").strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+        return s
+    if re.match(r"^\d{4}-\d{2}$", s):
+        return s + "-01"
+    if re.match(r"^\d{4}$", s):
+        return s + "-01-01"
+    return ""
 
 
 def clean_date(entry):
@@ -438,8 +451,8 @@ def track_prices(products, dry_run):
 
 # ---------------- 轨道 E：历史产品补全 ----------------
 
-def backfill_products(seen_models, product_slugs, dry_run):
-    """让 DeepSeek 按品类列出 2023 年以来的历史产品，批量入库"""
+def backfill_products(products, seen_models, product_slugs, dry_run):
+    """让 DeepSeek 按品类列出 2023 年以来的历史产品，批量入库；已存在则补发布日期"""
     categories = [
         ("AI 眼镜 / 智能眼镜", "glasses"),
         ("AI 耳机", "earbuds"),
@@ -467,6 +480,11 @@ def backfill_products(seen_models, product_slugs, dry_run):
                     continue
                 key = (normalize(developer), normalize(name))
                 if key in seen_models:
+                    # 已存在：补发布日期（如果空）
+                    existing_slug = seen_models[key]
+                    for p in products:
+                        if p["slug"] == existing_slug and not p.get("releaseDate"):
+                            p["releaseDate"] = norm_release_date(item.get("release_date", ""))
                     continue
                 slug = re.sub(r"[^a-z0-9-]", "-", name.lower()).strip("-")
                 if not slug or slug in product_slugs:
@@ -478,7 +496,7 @@ def backfill_products(seen_models, product_slugs, dry_run):
                     "developerType": item.get("developer_type", "indie"),
                     "productType": item.get("product_type", cat_key),
                     "status": item.get("status", "released"),
-                    "releaseDate": "",
+                    "releaseDate": norm_release_date(item.get("release_date", "")),
                     "price": (item.get("price") or "").strip() or "未公布",
                     "cover": "",
                     "website": "",
@@ -512,7 +530,7 @@ def main():
 
     print("=" * 50)
     print("轨道 E：历史产品补全")
-    backfill_new = backfill_products(seen_models, product_slugs, dry_run)
+    backfill_new = backfill_products(products, seen_models, product_slugs, dry_run)
 
     print("=" * 50)
     print("轨道 A：发现新产品")
@@ -542,16 +560,15 @@ def main():
         products.extend(backfill_new)
         products.extend(new_products)
 
-    # 统一写回 products（含补全、新产品、状态变更、洞察、价格）
-    if backfill_new or new_products or insight_count or status_changes or price_count:
-        with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
-            json.dump(products, f, ensure_ascii=False, indent=2)
+    # 写回 products（内容没变化时 git 不会产生 diff，安全）
+    with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
+        json.dump(products, f, ensure_ascii=False, indent=2)
 
-    if new_news:
-        merged_news = news + new_news
-        merged_news.sort(key=lambda x: x.get("date", ""), reverse=True)
-        with open(NEWS_PATH, "w", encoding="utf-8") as f:
-            json.dump(merged_news, f, ensure_ascii=False, indent=2)
+    # 写回 news
+    merged_news = news + new_news
+    merged_news.sort(key=lambda x: x.get("date", ""), reverse=True)
+    with open(NEWS_PATH, "w", encoding="utf-8") as f:
+        json.dump(merged_news, f, ensure_ascii=False, indent=2)
 
     print(f"已写入：产品 {len(products)} 个，新闻 {len(news) + len(new_news)} 条")
 

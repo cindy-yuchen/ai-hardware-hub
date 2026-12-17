@@ -168,6 +168,50 @@ def norm_release_date(s):
     return ""
 
 
+# 写入前质量校验：过滤传闻、无品牌、泛称
+RUMOR_HINTS = ["传闻", "据传", "爆料", "疑似", "rumor", "reportedly", "或推出", "或将"]
+GENERIC_CATEGORY_HINTS = [
+    "智能眼镜", "ai眼镜", "ai耳机", "智能戒指", "ai戒指", "录音耳机", "翻译机",
+    "陪伴机器人", "ai挂件", "随身设备", "ai硬件", "智能手环", "智能手表", "词典笔",
+]
+
+VALID_PRODUCT_TYPES = {
+    "glasses", "earbuds", "recorder", "translator", "ring", "pendant", "robot", "toy", "wearable", "other",
+}
+VALID_DEVELOPER_TYPES = {"platform", "consumer", "venture", "indie"}
+
+
+def validate_product(name, developer, product_type, developer_type):
+    """校验产品是否可信的具体产品，返回 (ok, reason)"""
+    name = (name or "").strip()
+    developer = (developer or "").strip()
+    # 1. 缺名称或品牌
+    if not name or not developer:
+        return False, "缺名称或品牌"
+    # 2. 传闻
+    low = name.lower()
+    if any(w in low for w in RUMOR_HINTS):
+        return False, "传闻"
+    # 3. 无品牌（developer 是"未知/未披露"等）
+    if any(w in developer for w in ("未知", "未披露", "Unknown", "未提及")):
+        return False, "无品牌"
+    # 4. 泛称：name 去掉品牌词后只剩品类词
+    #    如果 name 本身就是一个纯品类词（如"智能眼镜"），是泛称
+    stripped = name
+    for w in GENERIC_CATEGORY_HINTS:
+        stripped = stripped.lower().replace(w, "")
+    # 去掉常见连接词和空格
+    stripped = re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]", "", stripped)
+    if len(stripped) <= 1:
+        return False, "泛称（纯品类词）"
+    # 5. 字段合法性
+    if product_type not in VALID_PRODUCT_TYPES:
+        return False, f"非法产品类型 {product_type}"
+    if developer_type not in VALID_DEVELOPER_TYPES:
+        return False, f"非法开发者类型 {developer_type}"
+    return True, ""
+
+
 def clean_date(entry):
     t = entry.get("published_parsed") or entry.get("updated_parsed")
     if t:
@@ -272,6 +316,10 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
 
             name = data.get("name", "")
             developer = data.get("developer", "")
+            ok, reason = validate_product(name, developer, data.get("product_type", "other"), data.get("developer_type", "indie"))
+            if not ok:
+                print(f"  [跳过] {reason}：{name}")
+                continue
             key = normalize(name)
             if key in seen_models:
                 print(f"  [跳过] 已收录：{name}（{seen_models[key]}）")
@@ -479,10 +527,8 @@ def backfill_products(products, seen_models, product_slugs, dry_run):
             for item in items:
                 name = (item.get("name") or "").strip()
                 developer = (item.get("developer") or "").strip()
-                if not name or not developer:
-                    continue
-                # 过滤无品牌/泛称（developer 是"未知/未披露"等）
-                if any(w in developer.lower() for w in ("未知", "未披露", "unknown", "未提及")):
+                ok, reason = validate_product(name, developer, item.get("product_type", cat_key), item.get("developer_type", "indie"))
+                if not ok:
                     continue
                 key = normalize(name)
                 if key in seen_models:

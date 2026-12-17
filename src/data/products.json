@@ -585,27 +585,6 @@
     "lastTracked": "2026-12-17"
   },
   {
-    "slug": "inmo-ai-glasses",
-    "name": "影目科技智能眼镜",
-    "developer": "影目科技（INMO）",
-    "developerType": "venture",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2022-01-01",
-    "price": "未公布",
-    "cover": "",
-    "website": "",
-    "crowdfunding": "",
-    "summary": "影目科技（INMO）推出的智能眼镜产品，创始人杨龙昇将其定位为下一代 AI 入口。",
-    "description": "影目科技（INMO）推出的智能眼镜产品，创始人杨龙昇将其定位为下一代 AI 入口。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "影目科技近期因智能眼镜烫伤风险召回4701副产品，且此前曾称国内用户不受影响，引发舆论对其安全性与回应诚意的质疑。与此同时，公司高调开设全球首家品牌旗舰店并强调智能眼镜是下一代AI入口，创始人采访释放积极信号，形成安全争议与商业扩张并行的局面。整体舆论呈争议态势，产品安全与召回处理透明度是当前主要风险点，后续需关注整改与信任修复进展。"
-    },
-    "lastTracked": "2026-12-17"
-  },
-  {
     "slug": "ray-ban-meta-smart-glasses",
     "name": "Ray-Ban Meta Smart Glasses",
     "developer": "Meta",

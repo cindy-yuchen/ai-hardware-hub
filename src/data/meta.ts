@@ -17,6 +17,7 @@ export const PRODUCT_TYPE_LABEL: Record<string, string> = {
   pendant: 'AI 挂件/随身助手',
   robot: 'AI 机器人',
   toy: 'AI 玩具/教育',
+  wearable: '智能手表/手环',
   other: '其他',
 };
 
@@ -30,6 +31,7 @@ export const PRODUCT_TYPE_SHORT: Record<string, string> = {
   pendant: 'AI 挂件',
   robot: 'AI 机器人',
   toy: 'AI 玩具',
+  wearable: '手表手环',
   other: '其他',
 };
 
@@ -42,6 +44,7 @@ export const TYPE_EMOJI: Record<string, string> = {
   pendant: '📿',
   robot: '🤖',
   toy: '🧸',
+  wearable: '⌚',
   other: '📦',
 };
 

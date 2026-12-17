@@ -597,6 +597,39 @@ def track_websites(products, dry_run):
     return count
 
 
+# ---------------- 轨道 G：封面图补全 ----------------
+
+def track_covers(products, dry_run, limit=20):
+    """为缺封面的产品补封面图 URL（百度图片搜索，每次限流 20 个）"""
+    try:
+        from covers import search_images, pick_image
+    except Exception as e:
+        print(f"  [warn] 封面模块不可用: {e}")
+        return 0
+    empty = [p for p in products if not (p.get("cover") or "").startswith("http")]
+    if not empty:
+        return 0
+    batch = empty[:limit]
+    count = 0
+    for p in batch:
+        name = p.get("name", "")
+        dev = (p.get("developer") or "").strip()
+        query = f"{name} {dev}".strip() if dev and dev.lower() not in name.lower() else name
+        try:
+            url = pick_image(search_images(query), p)
+            if not url:
+                url = pick_image(search_images(name), p)
+            if url:
+                p["cover"] = url
+                count += 1
+                print(f"  [封面] {name} → {url[:70]}")
+        except Exception as e:
+            print(f"  [warn] 封面 {name[:20]}: {e}")
+        time.sleep(0.3)
+    print(f"  [封面] 本轮补 {count} 个（剩余缺封面 {len(empty) - len(batch)} 个）")
+    return count
+
+
 # ---------------- 轨道 E：历史产品补全 ----------------
 
 def backfill_products(products, seen_models, product_slugs, dry_run):
@@ -705,7 +738,11 @@ def main():
     website_count = track_websites(products, dry_run)
 
     print("=" * 50)
-    print(f"汇总：补全 {len(backfill_new)}，新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}，价格 {price_count}，官网 {website_count}")
+    print("轨道 G：封面补全")
+    cover_count = track_covers(products, dry_run)
+
+    print("=" * 50)
+    print(f"汇总：补全 {len(backfill_new)}，新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}，价格 {price_count}，官网 {website_count}，封面 {cover_count}")
 
     if dry_run:
         print("[dry-run] 未写入")

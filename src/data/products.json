@@ -295,7 +295,7 @@
     "releaseDate": "2025",
     "price": "未公布",
     "cover": "",
-    "website": "",
+    "website": "https://www.teeni.ai",
     "crowdfunding": "",
     "summary": "儿童 AI 成长陪伴产品，主打陪伴聊天、习惯养成与轻教育，获家长好评。",
     "description": "Teeni.AI Mooni 是听力熊推出的儿童 AI 成长陪伴产品，面向儿童提供陪伴聊天、习惯养成与轻教育内容，被家长评价为「有温度」的儿童 AI 伙伴。\n\n它代表了 AI 硬件在儿童陪伴/教育场景的落地：相比成人陪伴机器人，儿童场景更强调安全、内容把关与成长价值。Mooni 在电商与家长社群里口碑较好，是 AI 玩具/教育品类的代表产品。",
@@ -309,7 +309,8 @@
       "sentiment": "偏正面",
       "summary": "近期舆论以正面为主，媒体关注点集中在听力熊Teeni.AI的儿童AI硬件理念与产品迭代上，雷峰网专访强调“蹲下来与孩子对话”的善意设计思路获得认可。与阿里云通义联名推出Mooni M1、以及Mooni Pro新品发布，被视为其在AI儿童陪伴赛道加速布局的信号。目前公开讨论中争议点较少，后续关注点在于产品实际体验与儿童隐私、内容安全等议题的落地表现。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "rokid-color",
@@ -342,7 +343,7 @@
     "releaseDate": "2024-12-01",
     "price": "$395",
     "cover": "",
-    "website": "",
+    "website": "https://www.google.com",
     "crowdfunding": "",
     "summary": "Google 推出的 AI 智能眼镜，主打与 Meta 智能眼镜竞争，支持 Gemini 语音助手与实时视觉识别。",
     "description": "Google 推出的 AI 智能眼镜，主打与 Meta 智能眼镜竞争，支持 Gemini 语音助手与实时视觉识别。",
@@ -351,7 +352,8 @@
       "sentiment": "中性",
       "summary": "谷歌联合三星推出新款 AI 眼镜，起售价 395 美元并在韩美开售，直接对标 Meta，媒体普遍认可其开局扎实、生态接入（如 KakaoTalk 语音回复与视频通话）是加分项。但上手评测认为产品尚未达到惊艳程度，定价与实用价值成为主要争议点，市场关注其能否在与 Meta 的正面竞争中站稳脚跟。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "nothing-ear-note",
@@ -363,7 +365,7 @@
     "releaseDate": "2024-04-01",
     "price": "未公布",
     "cover": "",
-    "website": "",
+    "website": "https://nothing.tech",
     "crowdfunding": "",
     "summary": "Nothing 推出的无线耳机，主打 AI 功能但 AI 体验表现平平。",
     "description": "Nothing 推出的无线耳机，主打 AI 功能但 AI 体验表现平平。",
@@ -372,7 +374,8 @@
       "sentiment": "争议",
       "summary": "媒体普遍认可 Nothing Ear Note 的音质、佩戴和充电盒设计，并肯定其将耳机与会议录音、转录结合的尝试，The Verge、TechRadar 等给出较正面评价。但争议集中在 AI 功能与软件体验上，Gizmodo 称其 AI 表现平庸，Engadget 指出软件尚未完善，SoundGuys 甚至建议不要购买并推荐替代品。整体舆论认为这是一款音频实力扎实但 AI 生产力卖点尚未兑现的产品，后续口碑取决于软件迭代。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "moto-open-earbuds-camera",
@@ -384,7 +387,7 @@
     "releaseDate": "2025-01-01",
     "price": "未公布",
     "cover": "",
-    "website": "",
+    "website": "https://www.motorola.com",
     "crowdfunding": "",
     "summary": "摩托罗拉下一代开放式耳机或将配备摄像头，用于 AI 助手视觉交互。",
     "description": "摩托罗拉下一代开放式耳机或将配备摄像头，用于 AI 助手视觉交互。",
@@ -393,7 +396,8 @@
       "sentiment": "中性",
       "summary": "摩托罗拉带摄像头开放式 AI 耳机（Vision Buds Pro）近期密集曝光，主打 AI 视觉陪伴与视觉助手能力，媒体关注度较高。舆论对其创新方向持观望态度，主要争议点在于耳机集成摄像头的隐私顾虑、实际使用场景与续航可行性。整体尚处曝光阶段，评价有待 CES 2027 正式亮相后验证。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "anker-sleep-earbuds",
@@ -405,7 +409,7 @@
     "releaseDate": "2024-01-01",
     "price": "¥1299",
     "cover": "",
-    "website": "",
+    "website": "https://www.anker.com",
     "crowdfunding": "",
     "summary": "Anker 推出的睡眠耳机，利用 AI 检测伴侣打鼾并主动降噪屏蔽。",
     "description": "Anker 推出的睡眠耳机，利用 AI 检测伴侣打鼾并主动降噪屏蔽。",
@@ -414,7 +418,8 @@
       "sentiment": "偏正面",
       "summary": "Anker Sleep 4 的 AI 鼾声识别与自适应掩盖功能获得较多关注，体积缩小和侧睡适配也被视为实用改进，整体评价偏正面。舆论主要讨论鼾声屏蔽的实际效果、AI 识别准确度及长期佩戴舒适性，但尚未形成明显负面争议。趋势上，睡眠耳机正从单纯降噪转向智能场景识别，Anker 在该细分市场的差异化定位受到认可。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "plaud-one",
@@ -447,7 +452,7 @@
     "releaseDate": "2025-01-01",
     "price": "$199",
     "cover": "",
-    "website": "",
+    "website": "https://nothing.tech",
     "crowdfunding": "",
     "summary": "Nothing 计划推出支持 AI 录音功能的耳机及配套充电盒。",
     "description": "Nothing 计划推出支持 AI 录音功能的耳机及配套充电盒。",
@@ -456,7 +461,8 @@
       "sentiment": "偏正面",
       "summary": "Nothing 以 Ear (note) 录音耳机切入办公场景，配合 Essential AI 应用实现对话转笔记与任务，被视为其 AI 硬件落地的首个具体方向，媒体普遍给予正面关注。充电盒也支持录音的差异化设计成为讨论亮点，同时 Nothing 累计营收突破 10 亿美元为其新赛道扩张提供了背书。整体舆论看好其从手机厂商向 AI 生产力硬件延伸的尝试，但产品实际转写与整理体验仍待市场验证。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "vilo-smart-ring",
@@ -468,7 +474,7 @@
     "releaseDate": "2024-01-01",
     "price": "未公布",
     "cover": "",
-    "website": "",
+    "website": "https://www.vilorings.com",
     "crowdfunding": "",
     "summary": "AI 可穿戴公司 Vilo 推出的智能戒指，主打健康监测与 AI 健康洞察。",
     "description": "AI 可穿戴公司 Vilo 推出的智能戒指，主打健康监测与 AI 健康洞察。",
@@ -477,7 +483,8 @@
       "sentiment": "中性",
       "summary": "Vilo 面向医疗健康场景推出智能戒指，目前仅有发布消息，尚无用户实测、定价或临床验证数据，舆论关注点集中在医疗级监测的准确性与合规资质。整体评价尚未形成，市场态度偏观望，后续走势取决于产品落地表现与第三方验证结果。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "bkwat-ai-ring",
@@ -498,7 +505,8 @@
       "sentiment": "偏正面",
       "summary": "Bkwat 以 4 克超轻机身和免订阅转写切入 AI 戒指市场，媒体与早期舆论普遍认可其轻量化设计和无持续付费的定价策略，认为对同类订阅制产品形成差异化冲击。目前讨论集中在续航、隐私与录音合规等尚未披露的细节上，整体评价偏正面，后续口碑将取决于实际转写准确度与隐私处理方案。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "oura-ring",
@@ -540,7 +548,8 @@
       "sentiment": "争议",
       "summary": "Aina 智能戒指以 399 美元预售价主打 AI 交互而非健康监测，凭借屏幕、摇杆和麦克风等配置被视为探索“手机之后下一个设备”的大胆尝试，获得不少关注。但舆论对其厚实造型、戒指形态下屏幕与摇杆的实用性以及 399 美元定价是否合理存在明显质疑，产品定位也偏离主流智能戒指的健康赛道。整体看，市场对其创新方向持观望态度，实际体验与明年 1 月发货后的口碑将决定舆论走向。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "elliq",
@@ -573,7 +582,7 @@
     "releaseDate": "2024-01-01",
     "price": "未公布",
     "cover": "",
-    "website": "",
+    "website": "https://www.guardforceai.com",
     "crowdfunding": "",
     "summary": "Guardforce AI 旗下 MGAI 推出的 Muyan AI 陪伴机器人，已完成工程原型。",
     "description": "Guardforce AI 旗下 MGAI 推出的 Muyan AI 陪伴机器人，已完成工程原型。",
@@ -582,7 +591,8 @@
       "sentiment": "中性",
       "summary": "近期新闻集中在 Muyan AI 陪伴机器人完成工程原型/样机、进入下一阶段研发，以及认购 Leyo 60% 股权，整体属于研发进展与资本运作类披露，尚未有量产、定价或市场验证信息。舆论以纳斯达克焦点股栏目曝光为主，关注点偏向公司股价与概念热度，而非产品实际表现。整体评价中性，后续需观察原型到量产的落地节奏及商业化能力。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "ray-ban-meta-smart-glasses",
@@ -594,7 +604,7 @@
     "releaseDate": "2023-10-01",
     "price": "$299",
     "cover": "",
-    "website": "",
+    "website": "https://www.meta.com/smart-glasses/",
     "crowdfunding": "",
     "summary": "与雷朋联名的智能眼镜，内置摄像头与 Meta AI 语音助手，支持拍照、直播与实时问答。",
     "description": "与雷朋联名的智能眼镜，内置摄像头与 Meta AI 语音助手，支持拍照、直播与实时问答。",
@@ -603,7 +613,8 @@
       "sentiment": "偏正面",
       "summary": "舆论整体偏正面，主要聚焦于智能眼镜价格下行趋势，Meta Ray-Ban 第二代降至 284 美元被视为品类普及的积极信号。当前讨论以性价比提升和购买门槛降低为主，尚未出现明显争议点。趋势上，价格走低有望推动智能眼镜从尝鲜产品向大众消费电子过渡。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "ray-ban-display",
@@ -615,7 +626,7 @@
     "releaseDate": "2025-09-01",
     "price": "$799",
     "cover": "",
-    "website": "",
+    "website": "https://www.meta.com",
     "crowdfunding": "",
     "summary": "带单目全彩波导显示与神经腕带手势交互的智能眼镜，可显示消息、导航与 AI 提示。",
     "description": "带单目全彩波导显示与神经腕带手势交互的智能眼镜，可显示消息、导航与 AI 提示。",
@@ -624,7 +635,8 @@
       "sentiment": "偏正面",
       "summary": "舆论对 Ray-Ban Display 新推出的全息通话功能整体偏正面，认为这是智能眼镜从音频助手向可视化交互迈进的关键一步，v131 早期体验版的快速迭代也显示出 Meta 的推进力度。争议点在于功能目前仅限抢先体验用户、实际可用性和佩戴舒适度仍待验证，部分声音担心全息显示会加重续航与重量负担。趋势上，Meta 正以软件更新持续为硬件加值，市场关注点从'能否显示'转向'日常是否真用得上'。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "oakley-meta-hstn",
@@ -636,7 +648,7 @@
     "releaseDate": "2025-07-01",
     "price": "$399",
     "cover": "",
-    "website": "",
+    "website": "https://www.meta.com",
     "crowdfunding": "",
     "summary": "面向运动场景的 Oakley 联名智能眼镜，内置摄像头与 Meta AI，支持第一视角拍摄与语音交互。",
     "description": "面向运动场景的 Oakley 联名智能眼镜，内置摄像头与 Meta AI，支持第一视角拍摄与语音交互。",
@@ -645,7 +657,8 @@
       "sentiment": "偏正面",
       "summary": "近期舆论聚焦于 Muse 功能正式登陆 Meta AI 眼镜，被视为 Meta AI 的一次显著升级，提升了产品吸引力。同时，Oakley Meta 与 Ray-Ban Meta Gen 3 的对比评测显示市场关注点转向产品差异化与选购建议，整体评价偏正面，趋势上强调功能迭代与产品线细分。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "oakley-meta-vanguard",
@@ -657,7 +670,7 @@
     "releaseDate": "2025-10-01",
     "price": "$499",
     "cover": "",
-    "website": "",
+    "website": "https://www.meta.com",
     "crowdfunding": "",
     "summary": "面向骑行与跑步的高性能运动智能眼镜，支持运动数据叠加与第一视角录制。",
     "description": "面向骑行与跑步的高性能运动智能眼镜，支持运动数据叠加与第一视角录制。",
@@ -666,7 +679,8 @@
       "sentiment": "偏正面",
       "summary": "舆论整体偏正面，媒体主要关注 Oakley Meta Vanguard 将眼平视角摄像头集成进运动太阳镜的形态创新，以及 Muse AI 助手更新带来的功能升级。对比评测将其与 Ray-Ban Meta Gen 3 并列讨论，说明其已进入主流智能眼镜选购清单，但定位偏运动场景、与 Ray-Ban 系列的取舍仍是用户讨论焦点。趋势上，AI 助手持续迭代和运动场景差异化有望进一步巩固其细分市场口碑。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "xreal-one",
@@ -678,7 +692,7 @@
     "releaseDate": "2024-12-01",
     "price": "$499",
     "cover": "",
-    "website": "",
+    "website": "https://www.xreal.com",
     "crowdfunding": "",
     "summary": "内置 X1 空间计算芯片的 AR 眼镜，支持 3DoF 空间悬停与低延迟投屏。",
     "description": "内置 X1 空间计算芯片的 AR 眼镜，支持 3DoF 空间悬停与低延迟投屏。",
@@ -687,7 +701,8 @@
       "sentiment": "偏正面",
       "summary": "近期舆论以正面为主，ZDNET编辑分享日常通勤佩戴体验，称XREAL One已成为其主力设备，强化了产品在便携显示与日常佩戴场景中的实用口碑。目前公开报道多为体验型评测，尚未出现明显争议点，趋势上偏向以真实使用场景验证产品成熟度。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "xreal-one-pro",
@@ -699,7 +714,7 @@
     "releaseDate": "2025-05-01",
     "price": "$649",
     "cover": "",
-    "website": "",
+    "website": "https://www.xreal.com",
     "crowdfunding": "",
     "summary": "XREAL One 的大视场升级版，57° 视场角与更亮的光学显示，主打观影与办公投屏。",
     "description": "XREAL One 的大视场升级版，57° 视场角与更亮的光学显示，主打观影与办公投屏。",
@@ -708,7 +723,8 @@
       "sentiment": "偏正面",
       "summary": "目前舆论以正面为主，ZDNET编辑分享日常通勤佩戴体验，称XREAL One Pro已成为其主力设备，评价集中在佩戴舒适度与日常实用性上。由于仅有单一评测来源，尚缺乏大规模用户反馈与竞品对比，整体口碑仍待更多评测和实际使用数据验证。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "xreal-air-2-ultra",
@@ -720,7 +736,7 @@
     "releaseDate": "2024-01-01",
     "price": "$699",
     "cover": "",
-    "website": "",
+    "website": "https://www.xreal.com",
     "crowdfunding": "",
     "summary": "支持 6DoF 空间定位与手势追踪的开发者向 AR 眼镜，可运行空间应用。",
     "description": "支持 6DoF 空间定位与手势追踪的开发者向 AR 眼镜，可运行空间应用。",
@@ -729,7 +745,8 @@
       "sentiment": "偏正面",
       "summary": "多数上手评测对 XREAL Air 2 Ultra 给予积极评价，称其为目前最有前景的 AR 眼镜之一，环绕式虚拟屏幕和沉浸体验获得认可，甚至有评测者表示被其说服。争议点在于其作为 Vision Pro 和 Quest 3 平价替代品的定位，TechRadar 对此持怀疑态度。整体舆论看好其产品前景，但对其市场定位和替代能力仍存分歧。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "rokid-glasses",
@@ -741,7 +758,7 @@
     "releaseDate": "2025-06-01",
     "price": "¥2499",
     "cover": "",
-    "website": "",
+    "website": "https://www.rokid.com",
     "crowdfunding": "",
     "summary": "带单目绿色显示与 AI 助手的轻量 AR 眼镜，支持实时翻译、导航与提词。",
     "description": "带单目绿色显示与 AI 助手的轻量 AR 眼镜，支持实时翻译、导航与提词。",
@@ -750,7 +767,8 @@
       "sentiment": "偏正面",
       "summary": "近期评测整体对 Rokid Glasses 持正面态度，Gizmodo 认为其彩色智能眼镜有望与 Meta 雷朋显示眼镜竞争，凸显其在显示能力上的差异化优势。Wareable 的评测则聚焦性价比，讨论其是否物有所值，反映出价格与功能匹配度仍是舆论关注点。整体来看，舆论看好其作为 Meta 竞品的潜力，但性价比争议可能影响购买决策。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "rokid-max-2",
@@ -762,7 +780,7 @@
     "releaseDate": "2024-01-01",
     "price": "¥2999",
     "cover": "",
-    "website": "",
+    "website": "https://www.rokid.com",
     "crowdfunding": "",
     "summary": "主打巨幕观影的 Birdbath 光学 AR 眼镜，可连接手机与游戏主机使用。",
     "description": "主打巨幕观影的 Birdbath 光学 AR 眼镜，可连接手机与游戏主机使用。",
@@ -771,7 +789,8 @@
       "sentiment": "偏正面",
       "summary": "近期舆论以正面为主，多家媒体评测肯定 Rokid Max 2 的 Micro OLED 显示效果和 215 英寸影院级观影体验，将其定位为便携大屏娱乐设备。黑五最高 250 美元折扣的促销报道进一步提升了性价比关注度。整体来看，产品口碑集中在显示与观影场景，尚未出现明显争议。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "inmo-go-2",
@@ -783,7 +802,7 @@
     "releaseDate": "2024-11-01",
     "price": "¥1999",
     "cover": "",
-    "website": "",
+    "website": "https://www.inmo.tech",
     "crowdfunding": "",
     "summary": "轻量单目显示 AI 眼镜，支持实时翻译、语音助手与提词功能。",
     "description": "轻量单目显示 AI 眼镜，支持实时翻译、语音助手与提词功能。",
@@ -792,7 +811,8 @@
       "sentiment": "偏正面",
       "summary": "近期舆论对影目INMO整体偏正面，媒体将其定位为智能眼镜赛道的“领头羊”，并强调其一年内完成三轮近5亿元融资、销量与生态三线领跑。争议点较少，主要关注点在于资本热度能否转化为INMO GO 2的实际销量与生态落地。整体趋势显示品牌声量与资本认可度持续走高。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "inmo-air-3",
@@ -804,7 +824,7 @@
     "releaseDate": "2025-06-01",
     "price": "¥3999",
     "cover": "",
-    "website": "",
+    "website": "https://www.inmo.tech",
     "crowdfunding": "",
     "summary": "一体式双目全彩 AR 眼镜，内置 Android 系统可独立运行应用。",
     "description": "一体式双目全彩 AR 眼镜，内置 Android 系统可独立运行应用。",
@@ -813,7 +833,8 @@
       "sentiment": "偏负面",
       "summary": "影目科技因烫伤风险召回约4700副INMO AIR3智能眼镜，成为近期舆论焦点，安全性与品控问题受到集中质疑。召回事件对品牌口碑造成明显冲击，用户对产品可靠性和售后处理的关注度上升。后续舆论走向将取决于召回执行效率、补偿方案及官方对安全隐患的说明是否充分。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "v3",
@@ -825,7 +846,7 @@
     "releaseDate": "2025-01-01",
     "price": "¥1799",
     "cover": "",
-    "website": "",
+    "website": "https://www.rayneo.cn",
     "crowdfunding": "",
     "summary": "带摄像头的 AI 拍摄眼镜，接入大模型语音助手，支持第一视角拍摄与实时问答。",
     "description": "带摄像头的 AI 拍摄眼镜，接入大模型语音助手，支持第一视角拍摄与实时问答。",
@@ -834,7 +855,8 @@
       "sentiment": "偏正面",
       "summary": "雷鸟创新双品齐发，主打AR观影首次迈入“影院级”，被视为AR消费级体验升级的重要节点，媒体与用户评价整体偏正面。舆论关注点集中在“影院级”观影效果的实际表现与售价是否匹配，同时期待新品能否带动AR眼镜从尝鲜走向日常使用。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "x3-pro",
@@ -846,7 +868,7 @@
     "releaseDate": "2025-05-01",
     "price": "¥8999",
     "cover": "",
-    "website": "",
+    "website": "https://www.rayneo.com",
     "crowdfunding": "",
     "summary": "双目全彩 MicroLED 光波导 AR 眼镜，支持空间交互与 AI 助手。",
     "description": "双目全彩 MicroLED 光波导 AR 眼镜，支持空间交互与 AI 助手。",
@@ -855,7 +877,8 @@
       "sentiment": "偏正面",
       "summary": "近期舆论对雷鸟 X3 Pro 的评价整体偏正面，主要聚焦于其生态布局的加速：从自研转向开放平台、拓展游戏生态，并与高德地图合作落地智慧生活与扫街榜等实用场景，显示出产品在 AR 眼镜能力边界上的持续拓宽。ChinaJoy 亮相及雷鸟 iO 的同步登台也强化了品牌在消费级 AI/AR 眼镜赛道的曝光度。目前公开讨论以生态合作与场景落地为主，尚未出现明显的负面争议，趋势上偏向以内容与服务生态驱动产品价值提升。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "air-3",
@@ -867,7 +890,7 @@
     "releaseDate": "2024-10-01",
     "price": "¥1699",
     "cover": "",
-    "website": "",
+    "website": "https://www.rayneo.cn",
     "crowdfunding": "",
     "summary": "主打便携巨幕观影的 Birdbath AR 眼镜，可连接手机、平板与游戏机。",
     "description": "主打便携巨幕观影的 Birdbath AR 眼镜，可连接手机、平板与游戏机。",
@@ -876,7 +899,8 @@
       "sentiment": "偏正面",
       "summary": "舆论对雷鸟 Air 3 及其母公司雷鸟创新整体偏正面：2025 年 AR 眼镜全球及中美市场销量第一的成绩强化了其行业龙头形象，一年内完成三轮融资、D++ 轮获联通创投加注也显示资本与运营商资源持续看好。当前讨论焦点集中在销量领先能否转化为持续的产品体验与生态优势，以及融资后能否在竞争加剧的 AR 赛道保持领先，整体趋势积极。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "2",
@@ -888,7 +912,7 @@
     "releaseDate": "2023-09-01",
     "price": "¥1699",
     "cover": "",
-    "website": "",
+    "website": "https://consumer.huawei.com/cn/wearables/",
     "crowdfunding": "",
     "summary": "开放式音频智能眼镜，支持语音助手播报、通话与健康提醒。",
     "description": "开放式音频智能眼镜，支持语音助手播报、通话与健康提醒。",
@@ -897,7 +921,8 @@
       "sentiment": "偏正面",
       "summary": "舆论整体偏正面，华为入局AI眼镜被视为赛道重磅玩家，市场对其上半年发布节奏和产品落地抱有较高期待。近期与依视路、奥天光学的镜片合作报道进一步强化了其在光学配镜与生态整合上的专业形象。目前争议点较少，主要关注点集中在实际AI功能体验、佩戴舒适度与定价能否兑现预期。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "ai",
@@ -909,7 +934,7 @@
     "releaseDate": "2025-06-01",
     "price": "¥1999",
     "cover": "",
-    "website": "",
+    "website": "https://www.mi.com",
     "crowdfunding": "",
     "summary": "带摄像头与第一视角拍摄的 AI 眼镜，接入小米大模型支持语音问答与翻译。",
     "description": "带摄像头与第一视角拍摄的 AI 眼镜，接入小米大模型支持语音问答与翻译。",
@@ -918,7 +943,8 @@
       "sentiment": "偏正面",
       "summary": "小米 AI 眼镜 Pro 正式发布并引入极豪科技眼动交互方案，媒体普遍将其视为行业显示与交互竞争的新锚点，评价偏正面。供应链方面好上好澄清暂无合作，属局部噪音，未影响整体预期。舆论趋势聚焦于视觉能力与眼动追踪等交互升级，市场对小米眼镜迭代节奏保持关注。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "meta-lens-s3",
@@ -930,7 +956,7 @@
     "releaseDate": "2023-10-01",
     "price": "¥1999",
     "cover": "",
-    "website": "",
+    "website": "https://www.lawaken.com",
     "crowdfunding": "",
     "summary": "面向户外运动的 AI 眼镜，支持语音交互、导航与运动记录。",
     "description": "面向户外运动的 AI 眼镜，支持语音交互、导航与运动记录。",
@@ -939,7 +965,8 @@
       "sentiment": "中性",
       "summary": "李未可 Meta Lens S3 以 1999 元首发价主打一体式 AI+AR 骑行场景，获得骑行垂直媒体的体验报道，定位清晰但公开评测与用户口碑样本有限。近期 CES 上品牌转向展出 Meta Lens View 等三款新品并预告春季发布，舆论关注点从 S3 本身转向其产品线扩张与迭代节奏，S3 的讨论热度趋于平淡。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "even-realities-g1",
@@ -951,7 +978,7 @@
     "releaseDate": "2024-09-01",
     "price": "$599",
     "cover": "",
-    "website": "",
+    "website": "https://www.evenrealities.com",
     "crowdfunding": "",
     "summary": "极简设计的双目绿色显示智能眼镜，主打实时翻译与提词，无摄像头。",
     "description": "极简设计的双目绿色显示智能眼镜，主打实时翻译与提词，无摄像头。",
@@ -960,7 +987,8 @@
       "sentiment": "偏正面",
       "summary": "Even Realities G1 近期舆论整体偏正面：美团、腾讯领投的 1.5 亿美元融资使其估值达到 10 亿美元，市场对其技术路线和商业化前景给予较高认可。评测层面，G1 与 G2 的对比讨论仍在持续，用户关注点集中在两代产品的取舍与性价比，而非负面质疑。整体看，融资利好强化了品牌信心，后续舆论走向将取决于 G2 上市后的实际体验与 G1 的定位调整。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "brilliant-labs-frame",
@@ -972,7 +1000,7 @@
     "releaseDate": "2024-02-01",
     "price": "$349",
     "cover": "",
-    "website": "",
+    "website": "https://brilliant.xyz",
     "crowdfunding": "",
     "summary": "开源 AI 眼镜，内置摄像头与麦克风，可运行多模态大模型应用。",
     "description": "开源 AI 眼镜，内置摄像头与麦克风，可运行多模态大模型应用。",
@@ -981,7 +1009,8 @@
       "sentiment": "争议",
       "summary": "舆论对 Brilliant Labs Frame 的评价呈现明显分化：早期上手评测认为其体验令人失望，更像是通往更好产品的过渡性产品；但公司随后推出 300 美元预售价的全天候彩色显示智能眼镜，并押注游戏化策略推动智能眼镜走向大众市场，显示出产品迭代和商业化提速的积极信号。整体来看，市场对其低价智能眼镜路线抱有期待，但实际体验能否兑现仍是争议焦点。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "brilliant-labs-halo",
@@ -993,7 +1022,7 @@
     "releaseDate": "2025-06-01",
     "price": "$299",
     "cover": "",
-    "website": "",
+    "website": "https://brilliant.xyz",
     "crowdfunding": "",
     "summary": "面向开发者的 AI 智能眼镜，支持语音与视觉多模态交互及自定义应用。",
     "description": "面向开发者的 AI 智能眼镜，支持语音与视觉多模态交互及自定义应用。",
@@ -1002,7 +1031,8 @@
       "sentiment": "偏正面",
       "summary": "舆论对 Brilliant Labs 以 399 美元推出 Halo 智能眼镜总体持正面态度，认为其定价相对亲民，并以记忆与游戏化功能作为差异化卖点，有望推动智能眼镜走向大众市场。隐私优先的定位也获得认可，被视为对行业隐私争议的回应。不过，游戏化能否真正吸引主流用户、记忆功能涉及的数据处理边界，仍是后续关注的争议点。"
     },
-    "lastTracked": "2026-12-17"
+    "lastTracked": "2026-12-17",
+    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "solos-airgo-3",

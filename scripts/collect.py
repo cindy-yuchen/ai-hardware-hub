@@ -105,8 +105,8 @@ DISCOVER_SYSTEM = (
     '"status": "released|concept", "price": "价格（如 $199、¥1199，未提及则填空）", '
     '"summary": "一句话产品简介", "description": "2-3 句产品介绍（背景、形态、亮点）", '
     '"website": "官网 URL 或空"}\n'
-    "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞)，"
-    "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Meta/Anker/韶音/漫步者)，"
+    "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞/Meta)，"
+    "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Anker/韶音/漫步者)，"
     "venture=AI明星创业公司(知名创始人/大额融资)，indie=独立新锐/众筹起家。\n"
     "status：released=已发布/在售，concept=概念/原型/众筹中。"
 )
@@ -138,8 +138,8 @@ BACKFILL_SYSTEM = (
     '"product_type":"glasses|earbuds|recorder|translator|ring|pendant|robot|toy|wearable",'
     '"status":"released|concept","release_date":"发布年份或日期（如 2024、2024-06，不确定则空）",'
     '"price":"价格（如 $199、¥999，未提及则空）","summary":"一句话简介"}\n'
-    "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞)，"
-    "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Meta/Anker/韶音/漫步者)，"
+    "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞/Meta)，"
+    "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Anker/韶音/漫步者)，"
     "venture=AI明星创业公司(知名创始人/大额融资)，indie=独立新锐/众筹起家。\n"
     "只列真实存在的、知名的产品，不要编造。"
 )

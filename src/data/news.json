@@ -10,6 +10,16 @@
     "summary": "Meta 将 Muse 功能推送至 Ray-Ban 与 Oakley 智能眼镜的测试版，报道列出了获得该功能的型号。"
   },
   {
+    "id": "n-a0074dc10a",
+    "title": "下一代AI入口在哪儿？影目科技创始人杨龙昇谈智能眼镜",
+    "date": "2026-12-17",
+    "source": "Google News AI 眼镜",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xd2F6S1UyRkozcERsNzlrTl84S2RnU25manJncnFhaFE0dGI2bDFpZDNUeVRsSGNhVkZRckI5SDJSbWRiam9XZDFrQW5Lb01KU1pwdkdKRHdVcmszYlFDRXVXU0cydw?oc=5",
+    "product": "inmo-ai-glasses",
+    "type": "采访",
+    "summary": "影目科技创始人杨龙昇接受《每日经济新闻》采访，阐述智能眼镜作为下一代 AI 入口的判断。"
+  },
+  {
     "id": "n-e7fd9e814e",
     "title": "Meta AI 智能眼镜现已支持与 Muse 对话",
     "date": "2026-12-16",
@@ -70,6 +80,26 @@
     "summary": "一款夹式 AI 显示配件可加装在普通处方眼镜上，实现实时翻译等显示功能。"
   },
   {
+    "id": "n-8df71f12f0",
+    "title": "喊一声就干活，“成都造”工作AI眼镜下个月“上岗”",
+    "date": "2026-12-16",
+    "source": "Google News AI 眼镜",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXIySkUwQUg3YmNJeWRxWmRFV3pTeXJhTnUzN2J2Z2xDaTZ6YnZoVkxBclM1WWdhMVpoNG05Y2ZPLWRUaU5JZVlqU3k4M1lDZWgzdGZsSzBaQWhqVGpEZWI1c3BLVy1hbjB0cmVMODBlT3JJdVJhZTgwcGFiY09CT1AzSkF5bGpn?oc=5",
+    "product": "chengdu-work-ai-glasses",
+    "type": "发布",
+    "summary": "成都研发的工作场景AI眼镜支持语音指令执行任务，预计下个月投入使用。"
+  },
+  {
+    "id": "n-edae87a8e7",
+    "title": "Meta 智能体 Muse 登陆智能眼镜，功能更强但与 299 美元 Muse Charm 卖点重合",
+    "date": "2026-12-16",
+    "source": "Google News AI 眼镜",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Tblg4ZG1aaDNRS3k4SU1VdjNyUUpDQllaUW9GRlI3X0JpUlJzTlpfS2hXaWVOSWg4S0w5REduSjMwTWN6d2l4RU5fcmQ?oc=5",
+    "product": "rayban-meta",
+    "type": "更新",
+    "summary": "Meta 将智能体 Muse 引入 Ray-Ban Meta 智能眼镜，功能增强，但与售价 299 美元的 Muse Charm 卖点存在重叠。"
+  },
+  {
     "id": "n-a5f458e578",
     "title": "Rokid Color 智能眼镜上手预览：Meta Ray-Ban Display 的强劲对手，但有一个短板",
     "date": "2026-12-15",
@@ -88,6 +118,26 @@
     "product": "vilo-smart-ring",
     "type": "发布",
     "summary": "AI 可穿戴公司 Vilo 面向医疗健康场景推出智能戒指产品。"
+  },
+  {
+    "id": "n-3b1d8a087b",
+    "title": "ElliQ 将在 CES 2027 展示面向老年人的 AI 陪伴机器人",
+    "date": "2026-12-15",
+    "source": "Google News AI robot",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDlrTXNkNDN2ZGZMamVtQkY1RWh4STE0aFF2b1NwNHRXei03R25ia3ZIZHdncDNxQm54U2hwZE8yeTZ2RlZMd0tmdjNDSkE1R3ZFVi10a29PWWFrLWFTQ29mM0xIb0ZqU1l2elRPNnk0ZWk5amFkbWtCSkM0c2h4ZkFhSTlXRkZ6NnhRbzI2c3dGYXdPNmVRMF9fQ21Sdw?oc=5",
+    "product": "elliq",
+    "type": "发布",
+    "summary": "Intuition Robotics 的老年人 AI 陪伴机器人 ElliQ 将在 CES 2027 进行展示。"
+  },
+  {
+    "id": "n-6405955651",
+    "title": "纽约民众抗议 Meta AI 智能眼镜侵犯民权",
+    "date": "2026-12-15",
+    "source": "Google News AI 眼镜",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fbWhON3dKU1FMV0ZTTFBiOUhIQTRoYnJNdG1tVGV0UzVGREFnMnpoTTNUQV85XzVyQUdVY25SbjczMmNWZ3pwcldhSTRDdG50dE9BRVJGMi1kNGEtUHVXag?oc=5",
+    "product": "rayban-meta",
+    "type": "舆论",
+    "summary": "纽约民众举行抗议，反对 Meta AI 智能眼镜带来的隐私与民权问题。"
   },
   {
     "id": "n-3f249c7846",
@@ -130,6 +180,26 @@
     "summary": "BGR 介绍一款简易智能戒指类小工具，认为其可能代表智能戒指的未来形态。"
   },
   {
+    "id": "n-db5291eba0",
+    "title": "以色列值得关注的新科技：老人陪伴机器人与职场 AI 防护",
+    "date": "2026-12-14",
+    "source": "Google News AI robot",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEp2enVKTkxrUEJYVDFLWERFR3cwdnZBRnQtYmIzd194b1owclNLaGloSVRKU0RRQUNIMG5uLTh4dWhwVV9fZmpvR0QwclBxcS1OeVZ3amF5UDE2MncybUhiSEx3RVd5MFU5VVRDR2dvaEhrSVB5Yk9aZThObzMtRTZBczVOczJ4cy1jakFzNVZaMjB4ZEZwZkE0TVlxRmRZMjBOUTl3cHJpNlF0RU5FNGJnWTdPOUVUYXRQWTBndnhLRzNWMVE?oc=5",
+    "product": "israel-elderly-companion-robot",
+    "type": "发布",
+    "summary": "以色列科技媒体盘点值得关注的新技术，其中包括一款面向老年人的 AI 陪伴机器人。"
+  },
+  {
+    "id": "n-a57ecb57f5",
+    "title": "AI 耳机新形态：eSIM 充电盒让 AI 代理对话摆脱手机限制",
+    "date": "2026-12-13",
+    "source": "Google News AI 耳机",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfSWlONGVlZjZORGFhei1wOFNTb3hTUUhjeFNWSUpMQXlmZ0FmMnVwaFhBdHNLdkZ1LWZoMzZtTV9lTVZyTEtUY2FHRHdkanBaUkNCcmR2WXIzbHVhaUZn?oc=5",
+    "product": "esim-ai-earbuds-charging-case",
+    "type": "发布",
+    "summary": "一种内置 eSIM 的 AI 耳机充电盒方案，使耳机可独立联网与 AI 代理对话，无需连接手机。"
+  },
+  {
     "id": "n-d30a903527",
     "title": "Bkwat 推出 4 克 AI 戒指，转写功能无需订阅",
     "date": "2026-12-12",
@@ -140,6 +210,16 @@
     "summary": "Bkwat 发布仅 4 克的 AI 智能戒指，可进行录音转写且不收取订阅费用。"
   },
   {
+    "id": "n-1d07aa834c",
+    "title": "新款 AI 智能戒指可录制对话并提供免订阅转录",
+    "date": "2026-12-12",
+    "source": "Google News AI ring",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem5DeUUyMVNUYW5iSk1FOFVGd2VfZlY1WG00cHRXNnRXWEVhSTlYM050RGx4Ul94ckMzWmtPeWlCY3prbDFFQl9KSUxtZ2hLWXQtUDJFWl9vQVhrM19kYjNfd2hXOU45X1kxZDBxZUc4TGRtdnB6bjFfZU1vQXV6eGh0VTRMWnZHT0lVeE16Y19WdXhzNkdzaFE3Um1DUVhDS19VckZiMnpoQko5QndfX0FBeEkzQUZvdzhhaGs2MXJQQ3NwSGc?oc=5",
+    "product": "ai-smart-ring-notebookcheck",
+    "type": "发布",
+    "summary": "Notebookcheck 报道一款新款 AI 智能戒指，支持对话录制与免订阅转录功能。"
+  },
+  {
     "id": "n-c1dc80d4eb",
     "title": "Google 推出新款智能眼镜，将 AI 戴在脸上",
     "date": "2026-12-11",
@@ -148,6 +228,16 @@
     "product": "google-ai-glasses",
     "type": "发布",
     "summary": "Yahoo Finance 报道 Google 发布新款 AI 智能眼镜，将 AI 助手能力融入可穿戴设备。"
+  },
+  {
+    "id": "n-f0a0070d72",
+    "title": "Ōura 智能戒指参与美国联邦心力衰竭 AI 项目",
+    "date": "2026-12-11",
+    "source": "Google News AI ring",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWN5VVV5N29YVXdlR2tpa1VzNjhZa29XN2hTYV9KbTc5cFprbngyb09hc1EtajYxUG1yWVdNMmlsVlJSR2toRVBENTJfMU43ajdzaGpFN19JRUR6RnFkdkNXM3ZSMnB6M3JmV1ZYYmIwRndqTlIwdko1ZWwwY25yLW9oOGljLVNVc1VCbzV4WmJWVVB0Z1ptYUNNMHV3eE1kZ3ZRMw?oc=5",
+    "product": "oura-ring",
+    "type": "更新",
+    "summary": "Ōura 智能戒指被纳入美国联邦心力衰竭 AI 推进项目，用于健康监测与数据支持。"
   },
   {
     "id": "n-6a2044e8d6",
@@ -180,6 +270,16 @@
     "summary": "CNET 报道一款可录制任意对话的 AI 耳机新品。"
   },
   {
+    "id": "n-2fe6d43527",
+    "title": "Guardforce AI 签署协议认购 Leyo 60% 股权，并完成 Muyan AI 陪伴机器人原型",
+    "date": "2026-12-04",
+    "source": "Google News AI robot",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMktGZlBIYlJKX0lsOHBqbmhxbnNEVjlrVFJpLWk0RTY3ZnlGZVpEOHN0Z0duTV9xVUhJdG9SMF95MzRxMXFDMmotSUpmMnlHQ1h2eHA1TDhQME9LdVJZeHVXODNMRGpabWd4MVgwbTg2Q0tISVhZNGlhMGlRTVpMd3VmX3JYZUJEMS1qR2dPcXVIVHpXSjdJVzdBWV9YQzdVelp2aktvUXNISmljQWE2LWtCdzJxWGVlTlVsbTdwRQ?oc=5",
+    "product": "muyan-ai-companion-robot",
+    "type": "更新",
+    "summary": "Guardforce AI 宣布认购 Leyo 60% 股权，同时完成 Muyan AI 陪伴机器人原型开发。"
+  },
+  {
     "id": "n-c77cfb0efe",
     "title": "Plaud One 评测：几乎做到位的 AI 耳机",
     "date": "2026-12-03",
@@ -188,6 +288,16 @@
     "product": "plaud-one",
     "type": "评测",
     "summary": "Engadget 评测 Plaud.AI 的 Plaud One AI 录音耳机，认为其录音转录体验接近完善。"
+  },
+  {
+    "id": "n-70f808a2ca",
+    "title": "Guardforce AI 完成 Muyan AI 陪伴机器人工程原型，推进 MGAI 研发",
+    "date": "2026-12-03",
+    "source": "Google News AI robot",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnBUTUpMc3pIMG5LTl9FalRQVEFMV3FHNUJQWjZrQkc4LUx5M05hbzVjY0pMWklTaU4yMW14WWtBUVE2QTQ5Tzg1T1lmcGV0RVRoNlFnWGRGWlpiQ3JCUnFLdHdFWUhtNzZicmpJQjJjQ0l0WDZjZERzMUZpYktqdVRiaXlKanR0YncxU1c2YlIySkpxWlFMY1ZwbVVKUmFSS0Rpc1NB?oc=5",
+    "product": "muyan-ai-companion-robot",
+    "type": "发布",
+    "summary": "Guardforce AI 宣布其 MGAI 项目的 Muyan AI 陪伴机器人已完成工程原型，进入下一阶段研发。"
   },
   {
     "id": "n-69ad5d24c0",
@@ -218,6 +328,36 @@
     "product": "nothing-ai-recording-earbuds",
     "type": "发布",
     "summary": "据彭博社报道，手机厂商 Nothing 计划发布具备 AI 录音功能的耳机与充电盒。"
+  },
+  {
+    "id": "n-0883672db7",
+    "title": "这款智能戒指想成为你 AI Agent 的遥控器",
+    "date": "2026-11-05",
+    "source": "Google News AI ring",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91anVwZk1TdnM0T2pvejRtckV0NGxua2ZWMUVHQWtfSE1IOVM1ME9takxSZWZ2YkQ2M3pDMU0xdjJReXEtMEt3azN0ZWhYRWlORHd2UVEwMA?oc=5",
+    "product": "ai-agent-smart-ring",
+    "type": "评测",
+    "summary": "WIRED 报道一款智能戒指，主打作为 AI Agent 的远程控制器，可操控 AI 助手执行任务。"
+  },
+  {
+    "id": "n-0fdadd3c75",
+    "title": "Aina 智能戒指配备屏幕、摇杆和麦克风，可与 AI Agent 对话",
+    "date": "2026-11-05",
+    "source": "Google News AI ring",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdmhyMlFCTVQxQWRicEF3TDRDNTVFQUhIV05zOGctUEZPaEVZRW1PU3hTNmNIeWt6cklaQVFCWFZjb2sxQVpFb3dVcWFMSF8za085X1VrdWo2M1dIQmJwM3VrcTI5UmJPS05UazJRRFBOZmZUTTlvMnlWUXh2UnZqZGdtMUtCVTl6UGs3aDFJMkRteUY0RVhaRU1KSzdoSkxhLXcwdHFyS0wzNW9qTlVqbmUybWQ?oc=5",
+    "product": "aina-smart-ring",
+    "type": "发布",
+    "summary": "TechCrunch 报道 Aina 推出一款带屏幕、摇杆和麦克风的智能戒指，支持语音与 AI Agent 交互。"
+  },
+  {
+    "id": "n-f0fd44e5a4",
+    "title": "AI 陪伴机器人正在弥合现代家庭中的人际连接",
+    "date": "2026-08-25",
+    "source": "Google News AI robot",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Cc2NhWjVUaTdNdk5tRUNPN1BSYlRESkRhWFRNTUk2SUwwUnZFQTYzV0dmRWtkd0JHR2NrUk9RWXB4dnJ1TEU1a1dTdTBkeHN2ZExuOEYzNkxoalUwY3NxejJn?oc=5",
+    "product": "ai-companion-robots-home",
+    "type": "舆论",
+    "summary": "IEEE Spectrum 报道 AI 陪伴机器人进入现代家庭，承担情感陪伴与连接角色。"
   },
   {
     "id": "n-015",

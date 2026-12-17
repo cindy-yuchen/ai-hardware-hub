@@ -103,7 +103,7 @@ DISCOVER_SYSTEM = (
     '"developer": "开发者/公司", "developer_type": "platform|consumer|venture|indie", '
     '"product_type": "glasses|earbuds|recorder|translator|ring|pendant|robot|toy|wearable|other", '
     '"status": "released|concept", "release_date": "产品发布时间（如 2024、2024-06，新闻未提及则空）", "price": "价格（如 $199、¥1199，未提及则填空）", '
-    '"summary": "一句话产品简介", "description": "2-3 句产品介绍（背景、形态、亮点）", '
+    '"summary": "一句话产品简介（40-60字）", "description": "4-5 段完整中文介绍，段落之间用 \\n\\n 分隔：背景与定位、形态与设计、核心功能与技术亮点、使用场景与体验、市场表现与评价（每段 80-140 字）", '
     '"website": "官网 URL 或空"}\n'
     "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞/Meta)，"
     "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Anker/韶音/漫步者)，"

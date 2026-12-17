@@ -1,0 +1,50 @@
+name: Enrich Product Descriptions
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: '本次最多扩写多少个产品（留空=全部）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+      - name: Enrich descriptions
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          if [ -n "${{ inputs.limit }}" ]; then
+            python scripts/enrich.py --limit "${{ inputs.limit }}"
+          else
+            python scripts/enrich.py
+          fi
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/products.json src/data/news.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: enrich product descriptions $(date +%Y-%m-%d)"
+            git push
+            gh workflow run deploy.yml --repo ${{ github.repository }}
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}

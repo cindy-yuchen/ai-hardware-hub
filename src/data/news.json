@@ -670,6 +670,16 @@
     "summary": "Nothing宣布其首款AI原生硬件即将发布，该产品为AI录音耳机，充电盒也支持录音功能。"
   },
   {
+    "id": "n-549f96426e",
+    "title": "Nothing AI 录音耳机 Ear (note) 定档 12 月 8 日发布",
+    "date": "2026-11-24",
+    "source": "品玩",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmYWNIVGN5UGpNdzhBWlpXLXdJdkFHb1hNS1BCM2hOeUdJZFlsMmlxX0pfdU1CMVdYeVR3RmFTN2kyWTFNdnp1Qw?oc=5",
+    "product": "nothing-ai-recording-earbuds",
+    "type": "发布",
+    "summary": "Nothing 宣布其 AI 录音耳机 Ear (note) 将于 12 月 8 日正式发布。"
+  },
+  {
     "id": "n-f789336da4",
     "title": "Nothing 将推出支持 AI 录音的耳机及充电盒",
     "date": "2026-11-23",
@@ -788,6 +798,16 @@
     "product": "aina-smart-ring",
     "type": "发布",
     "summary": "Aina发布售价399美元的AI智能戒指，定位为手机之后的下一个个人设备。"
+  },
+  {
+    "id": "n-70e660c9aa",
+    "title": "Nothing 首款 AI 设备将于 12 月发布，我不希望它成为又一个 Humane AI Pin",
+    "date": "2026-11-04",
+    "source": "Digital Trends",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWFCMzZNWkQ1NTBrNF90ZFBhTXhEZjhXN3hiRWRRNkQ0SDY4dm9DbmxYM2w0ZE5tbEdmSTg2YV9DMUE5SEdCbHFfZjN4bTFyRVo1eTdRQWZERGVlME5seUw3SnE4ekpCeXVjRUVDOFJUeE5weEVGYktjdEltOG9CLTBCQWl5cFZLOGhxaUdleGNuNUs1MXE3dlp3SVdaOW1KYzgyMkRhRmpiSjVwSlhkdk9aX1BySjN2Rl9KaElJLXhLQzd5bmw2ZQ?oc=5",
+    "product": "humane-ai-pin",
+    "type": "舆论",
+    "summary": "Digital Trends 评论 Nothing 即将于 12 月推出的首款 AI 设备，并以 Humane AI Pin 为反面教材表达担忧。"
   },
   {
     "id": "n-3406516953",
@@ -948,6 +968,16 @@
     "product": "timekettle-x1",
     "type": "评测",
     "summary": "雷科技发布时空壶 X1 Meeting 的体验评测，称其 AI 同传表现迎来质变。"
+  },
+  {
+    "id": "n-0e4f4ad9dd",
+    "title": "我让 AI 替我记笔记：体验 PLAUD Note、NotePin 与新款 Note Pro",
+    "date": "2026-05-05",
+    "source": "Grit Daily News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqN2JPQXhfZDgxbkNaUTY5U3ZiSFVHY3dMNlRNR0FlYVRHNXhxbnMyTndVdWJaeTNsUndOdWZXR0ZVT0I2OHVNa21heVptWjFrSE0wOWNfcHV4enJFUnpWNnRpcFgzdDhvLTRxN3VhenlkU1hsbDJ6Q29VaHo?oc=5",
+    "product": "plaud-notepin",
+    "type": "评测",
+    "summary": "Grit Daily 记者分享使用 PLAUD Note、NotePin 及新款 Note Pro 三款 AI 录音笔记设备的实际体验。"
   },
   {
     "id": "n-f16386834e",
@@ -1278,5 +1308,15 @@
     "product": "timekettle-x1",
     "type": "发布",
     "summary": "时空壶推出新旗舰同声传译器 X1，支持最多 20 人、5 种语言同步互译。"
+  },
+  {
+    "id": "n-6e99f84131",
+    "title": "这家AI初创公司推出199美元小设备，用“兔子”取代应用——或许真能行",
+    "date": "2024-01-09",
+    "source": "ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHM5VUpjeUZ1aVVtQ1ZDd2F2UENzNnZ1enBSZ2pPYjhhZTJ2M09tTTNRWW1fNzhmTU9vRHhvLWpvV1RLWjJSVWl2ek44N0Y3M1hWQXBHa1ZlaFdFNEFGcnJPb0RtMGV3WU1FNEF1Szh0enJuZ0pkWi1BOXpGTTdmZWdxanZKVlo4ZjBhRVp4RnZQOW1yT1VlVDNhWlRHR3piaTNMZUxhckhFYjV6Smtzc0tRSHpNUEt6b3ZB?oc=5",
+    "product": "rabbit-r1",
+    "type": "评测",
+    "summary": "ZDNET报道一家AI初创公司推出199美元设备，以“兔子”智能体取代传统应用，并认为该产品或许可行。"
   }
 ]

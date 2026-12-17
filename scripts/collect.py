@@ -101,7 +101,7 @@ DISCOVER_SYSTEM = (
     "只输出 JSON（不要 markdown 代码块、不要解释），格式：\n"
     '{"relevant": true/false, "name": "产品名", "model": "型号/版本（无明显型号则填产品名）", '
     '"developer": "开发者/公司", "developer_type": "platform|consumer|venture|indie", '
-    '"product_type": "glasses|earbuds|recorder|translator|ring|pendant|robot|toy|other", '
+    '"product_type": "glasses|earbuds|recorder|translator|ring|pendant|robot|toy|wearable|other", '
     '"status": "released|concept", "release_date": "产品发布时间（如 2024、2024-06，新闻未提及则空）", "price": "价格（如 $199、¥1199，未提及则填空）", '
     '"summary": "一句话产品简介", "description": "2-3 句产品介绍（背景、形态、亮点）", '
     '"website": "官网 URL 或空"}\n'
@@ -138,11 +138,19 @@ WEBSITE_SYSTEM = (
     "只输出真实存在的官网域名，不要编造。"
 )
 
+WEBSITE_SEARCH_SYSTEM = (
+    "你是 AI 硬件产品专家。给定一个产品和几条搜索结果，提取该产品的官网或商品链接。\n"
+    "如果搜索结果能推断出官网（如新闻提到官网域名），用之；否则结合你的知识输出你确定存在的官网；"
+    "都不确定则空字符串。\n"
+    "只输出 JSON（不要 markdown），格式：\n"
+    '{"website": "官网 URL（如 https://www.example.com，不确定则空字符串）"}'
+)
+
 BACKFILL_SYSTEM = (
     "你是 AI 硬件产品库专家。列出你已知的消费级 AI 硬件产品（2023 年至今）。\n"
     "只输出 JSON 数组（不要 markdown 代码块、不要解释），每个元素：\n"
     '{"name":"产品名","developer":"开发者/公司","developer_type":"platform|consumer|venture|indie",'
-    '"product_type":"glasses|earbuds|recorder|translator|ring|pendant|robot|toy|wearable",'
+    '"product_type":"glasses|earbuds|recorder|translator|ring|pendant|robot|toy|wearable|other",'
     '"status":"released|concept","release_date":"发布年份或日期（如 2024、2024-06，不确定则空）",'
     '"price":"价格（如 $199、¥999，未提及则空）","summary":"一句话简介"}\n'
     "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞/Meta)，"
@@ -510,31 +518,37 @@ def track_prices(products, dry_run):
 # ---------------- 轨道 F：官网补全 ----------------
 
 def track_websites(products, dry_run):
-    """为缺官网的产品批量补官网链接"""
+    """为缺官网的产品，搜索「产品名+官网」并提取官网链接（每次限流轮换）"""
     empty = [p for p in products if not p.get("website") or not p["website"].startswith("http")]
     if not empty:
         return 0
+    # 按 lastWebsiteTracked 轮换，每次最多处理 30 个
+    candidates = sorted(empty, key=lambda x: x.get("lastWebsiteTracked", ""))[:30]
     count = 0
-    for i in range(0, len(empty), 20):
-        batch = empty[i:i + 20]
-        names = [f'{p["name"]}（{p["developer"]}）' for p in batch]
+    for p in candidates:
+        p["lastWebsiteTracked"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         try:
-            content = call_deepseek([
-                {"role": "system", "content": WEBSITE_SYSTEM},
-                {"role": "user", "content": "请输出这些产品的官网链接：\n" + "\n".join(names)},
-            ], temperature=0)
-            items = parse_json_array(content)
-            by_name = {}
-            for it in items:
-                by_name[(it.get("name") or "").strip()] = (it.get("website") or "").strip()
-            for p in batch:
-                url = by_name.get(p["name"].strip(), "")
-                if url.startswith("http") and len(url) > 12:
-                    p["website"] = url
-                    count += 1
+            if is_chinese(p["name"]):
+                query = f"{p['name']} 官网"
+                url = _gn(query, "zh-CN", "CN", "CN:zh-Hans")
+            else:
+                query = f"{p.get('developer', '')} {p['name']} official website"
+                url = _gn(query)
+            feed = feedparser.parse(url)
+            entries = feed.entries[:3]
+            texts = "\n".join(f"- {e.get('title', '')}（来源：{entry_source(e, '')}）" for e in entries) if entries else ""
+            data = parse_json(call_deepseek([
+                {"role": "system", "content": WEBSITE_SEARCH_SYSTEM},
+                {"role": "user", "content": f"产品：{p['name']}（{p['developer']}）\n搜索结果：\n{texts}"},
+            ], temperature=0))
+            website = (data.get("website") or "").strip()
+            if website.startswith("http") and len(website) > 12:
+                p["website"] = website
+                count += 1
+                print(f"  [官网] {p['name']} → {website}")
         except Exception as e:
-            print(f"  [warn] 官网补全批次失败: {e}")
-    print(f"  [官网] 共补 {count} 个")
+            print(f"  [warn] 官网 {p['name'][:20]}: {e}")
+    print(f"  [官网] 共补 {count} 个（剩余缺官网 {len(empty) - len(candidates)} 个，下次继续）")
     return count
 
 

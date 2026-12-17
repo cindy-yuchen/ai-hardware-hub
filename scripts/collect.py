@@ -518,11 +518,56 @@ def track_prices(products, dry_run):
 # ---------------- 轨道 F：官网补全 ----------------
 
 def track_websites(products, dry_run):
-    """为缺官网的产品，搜索「产品名+官网」并提取官网链接（每次限流轮换）"""
+    """为缺官网的产品补官网：品牌映射 → DeepSeek 批量 → 搜索轮换兜底"""
     empty = [p for p in products if not p.get("website") or not p["website"].startswith("http")]
     if not empty:
         return 0
-    # 按 lastWebsiteTracked 轮换，每次最多处理 30 个
+    # 1) 品牌域名映射（确定性，立即可用）
+    try:
+        from websites import apply_brand_sites
+        brand_count = apply_brand_sites(products)
+        if brand_count:
+            print(f"  [官网] 品牌映射补 {brand_count} 个")
+    except Exception as e:
+        print(f"  [warn] 品牌映射失败: {e}")
+    empty = [p for p in products if not p.get("website") or not p["website"].startswith("http")]
+    if not empty:
+        return 0
+    # 2) DeepSeek 批量知识补全（每次最多 50 个，按 lastWebsiteTracked 轮换）
+    batch = sorted(empty, key=lambda x: x.get("lastWebsiteTracked", ""))[:50]
+    count = 0
+    by_name = {}
+    for i in range(0, len(batch), 25):
+        part = batch[i:i + 25]
+        names = "\n".join(f"- {p['name']}（{p.get('developer', '')}）" for p in part)
+        try:
+            content = call_deepseek([
+                {"role": "system", "content": WEBSITE_SYSTEM},
+                {"role": "user", "content": "请为这些产品输出官网链接：\n" + names},
+            ], temperature=0)
+            for it in parse_json_array(content):
+                nm = (it.get("name") or "").strip()
+                if nm:
+                    by_name[nm] = (it.get("website") or "").strip()
+        except Exception as e:
+            print(f"  [warn] 官网批量 {e}")
+    for p in batch:
+        p["lastWebsiteTracked"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        url = by_name.get(p["name"].strip(), "")
+        if not url:
+            for nm, u in by_name.items():
+                if nm and (nm in p["name"] or p["name"] in nm):
+                    url = u
+                    break
+        if url.startswith("http") and len(url) > 12:
+            p["website"] = url
+            count += 1
+            print(f"  [官网] {p['name']} → {url}")
+    # 3) 搜索轮换兜底（剩余缺官网的，每次 30 个）
+    empty = [p for p in products if not p.get("website") or not p["website"].startswith("http")]
+    if not empty:
+        print(f"  [官网] 共补 {count} 个，已全部补齐")
+        return count
     candidates = sorted(empty, key=lambda x: x.get("lastWebsiteTracked", ""))[:30]
     count = 0
     for p in candidates:

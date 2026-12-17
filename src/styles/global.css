@@ -47,11 +47,10 @@ img { max-width: 100%; display: block; }
   backdrop-filter: saturate(180%) blur(12px);
   border-bottom: 1px solid var(--border);
 }
-.site-header .container { display: flex; align-items: center; gap: 22px; height: 60px; }
+.site-header .container { display: flex; align-items: center; gap: 14px 22px; min-height: 60px; padding: 8px 0; flex-wrap: wrap; }
 .brand { font-weight: 700; font-size: 17px; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
 .brand .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--brand); display: inline-block; }
-.nav { display: flex; align-items: center; gap: 2px; flex: 1; overflow-x: auto; scrollbar-width: none; }
-.nav::-webkit-scrollbar { display: none; }
+.nav { display: flex; align-items: center; gap: 2px; flex: 1; flex-wrap: wrap; }
 .nav a, .nav .drop-trigger {
   padding: 7px 13px; border-radius: 9px; font-size: 14px; color: var(--text-2);
   cursor: pointer; white-space: nowrap;

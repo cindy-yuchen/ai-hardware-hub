@@ -130,6 +130,18 @@ PRICE_SYSTEM = (
     '{"price": "价格（含货币符号，如 $299、¥1199；找不到则空字符串）"}'
 )
 
+BACKFILL_SYSTEM = (
+    "你是 AI 硬件产品库专家。列出你已知的消费级 AI 硬件产品（2023 年至今）。\n"
+    "只输出 JSON 数组（不要 markdown 代码块、不要解释），每个元素：\n"
+    '{"name":"产品名","developer":"开发者/公司","developer_type":"platform|consumer|venture|indie",'
+    '"product_type":"glasses|earbuds|recorder|translator|ring|pendant|robot|toy|wearable",'
+    '"status":"released|concept","price":"价格（如 $199、¥999，未提及则空）","summary":"一句话简介"}\n'
+    "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞)，"
+    "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Meta/Anker/韶音/漫步者)，"
+    "venture=AI明星创业公司(知名创始人/大额融资)，indie=独立新锐/众筹起家。\n"
+    "只列真实存在的、知名的产品，不要编造。"
+)
+
 
 # ---------------- 工具函数 ----------------
 
@@ -158,14 +170,14 @@ def entry_source(entry, fallback):
     return fallback
 
 
-def call_deepseek(messages):
+def call_deepseek(messages, temperature=0.2):
     resp = requests.post(
         API_URL,
         headers={
             "Authorization": f"Bearer {os.environ['DEEPSEEK_API_KEY']}",
             "Content-Type": "application/json",
         },
-        json={"model": MODEL, "messages": messages, "temperature": 0.2},
+        json={"model": MODEL, "messages": messages, "temperature": temperature},
         timeout=90,
     )
     resp.raise_for_status()
@@ -175,6 +187,12 @@ def call_deepseek(messages):
 def parse_json(content):
     content = (content or "").strip()
     m = re.search(r"\{.*\}", content, re.S)
+    return json.loads(m.group(0) if m else content)
+
+
+def parse_json_array(content):
+    content = (content or "").strip()
+    m = re.search(r"\[.*\]", content, re.S)
     return json.loads(m.group(0) if m else content)
 
 
@@ -418,6 +436,68 @@ def track_prices(products, dry_run):
     return count
 
 
+# ---------------- 轨道 E：历史产品补全 ----------------
+
+def backfill_products(seen_models, product_slugs, dry_run):
+    """让 DeepSeek 按品类列出 2023 年以来的历史产品，批量入库"""
+    categories = [
+        ("AI 眼镜 / 智能眼镜", "glasses"),
+        ("AI 耳机", "earbuds"),
+        ("智能戒指", "ring"),
+        ("AI 录音笔 / 转录设备", "recorder"),
+        ("AI 翻译设备", "translator"),
+        ("AI 挂件 / 随身助手", "pendant"),
+        ("AI 陪伴机器人 / 桌面宠物", "robot"),
+        ("AI 玩具 / 教育", "toy"),
+        ("AI 手表 / 手环", "wearable"),
+    ]
+    new_products = []
+    for cat_name, cat_key in categories:
+        try:
+            content = call_deepseek([
+                {"role": "system", "content": BACKFILL_SYSTEM},
+                {"role": "user", "content": f"请列出 2023 年以来发布的「{cat_name}」类消费级 AI 硬件产品，尽量全（至少 15 个，只列真实存在的知名产品）"},
+            ], temperature=0)
+            items = parse_json_array(content)
+            added = 0
+            for item in items:
+                name = (item.get("name") or "").strip()
+                developer = (item.get("developer") or "").strip()
+                if not name or not developer:
+                    continue
+                key = (normalize(developer), normalize(name))
+                if key in seen_models:
+                    continue
+                slug = re.sub(r"[^a-z0-9-]", "-", name.lower()).strip("-")
+                if not slug or slug in product_slugs:
+                    slug = f"{slug or 'product'}-{hashlib.md5(name.encode()).hexdigest()[:6]}"
+                product = {
+                    "slug": slug,
+                    "name": name,
+                    "developer": developer,
+                    "developerType": item.get("developer_type", "indie"),
+                    "productType": item.get("product_type", cat_key),
+                    "status": item.get("status", "released"),
+                    "releaseDate": "",
+                    "price": (item.get("price") or "").strip() or "未公布",
+                    "cover": "",
+                    "website": "",
+                    "crowdfunding": "",
+                    "summary": item.get("summary", ""),
+                    "description": item.get("summary", ""),
+                    "tags": [],
+                    "insight": None,
+                }
+                new_products.append(product)
+                product_slugs.add(slug)
+                seen_models[key] = slug
+                added += 1
+            print(f"  [补全] {cat_name}：+{added} 个")
+        except Exception as e:
+            print(f"  [warn] {cat_name} 补全失败: {e}")
+    return new_products
+
+
 # ---------------- 主流程 ----------------
 
 def main():
@@ -429,6 +509,10 @@ def main():
 
     product_slugs = {p["slug"] for p in products}
     seen_models = {(normalize(p.get("developer", "")), normalize(p.get("name", ""))): p["slug"] for p in products}
+
+    print("=" * 50)
+    print("轨道 E：历史产品补全")
+    backfill_new = backfill_products(seen_models, product_slugs, dry_run)
 
     print("=" * 50)
     print("轨道 A：发现新产品")
@@ -447,14 +531,14 @@ def main():
     price_count = track_prices(products, dry_run)
 
     print("=" * 50)
-    print(f"汇总：新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}，价格 {price_count}")
+    print(f"汇总：补全 {len(backfill_new)}，新产品 {len(new_products)}，新新闻 {len(new_news)}，状态变更 {len(status_changes)}，洞察 {insight_count}，价格 {price_count}")
 
     if dry_run:
         print("[dry-run] 未写入")
         return
 
-    if new_products:
-        merged = products + new_products
+    if backfill_new or new_products:
+        merged = products + backfill_new + new_products
         with open(PRODUCTS_PATH, "w", encoding="utf-8") as f:
             json.dump(merged, f, ensure_ascii=False, indent=2)
 

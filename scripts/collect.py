@@ -600,15 +600,21 @@ def _guess_type(title):
 def track_products(products, news, product_slugs, dry_run):
     existing_urls = {n.get("url", "") for n in news}
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    # 零新闻产品优先跟踪（新入库/漏跟的先补上），再按最久没跟踪轮换，每次 60 个
+    # 零新闻产品优先跟踪，内部按发布日期倒序（新品优先补新闻）；有新闻产品按最久没跟踪轮换
     has_news = {n.get("product", "") for n in news}
-    candidates = sorted(products, key=lambda x: (x["slug"] in has_news, x.get("lastTracked", "")))[:60]
+    zero_news = [p for p in products if p["slug"] not in has_news]
+    with_news = [p for p in products if p["slug"] in has_news]
+    zero_news.sort(key=lambda x: x.get("releaseDate", "") or "", reverse=True)
+    with_news.sort(key=lambda x: x.get("lastTracked", "") or "")
+    candidates = (zero_news + with_news)[:60]
 
     new_news = []
     status_changes = []
 
     for p in candidates:
-        p["lastTracked"] = today
+        was_zero = p["slug"] not in has_news
+        if not was_zero:
+            p["lastTracked"] = today
         # 占位条目：自动生成搜索别名（只生成一次，写回 aliases）
         if is_placeholder(p) and not p.get("aliases"):
             try:
@@ -698,6 +704,7 @@ def track_products(products, news, product_slugs, dry_run):
                 print(f"  [warn] 处理失败 {title[:30]}: {e}")
 
         if count:
+            p["lastTracked"] = today
             print(f"  [跟踪] {p['name']}：+{count} 条新闻")
 
     return new_news, status_changes

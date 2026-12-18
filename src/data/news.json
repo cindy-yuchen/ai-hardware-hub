@@ -10,6 +10,16 @@
     "summary": "stupidDOPE 介绍了 RingConn Gen 3 智能戒指的振动提醒、血管健康监测、电池续航、价格与规格等信息。"
   },
   {
+    "id": "n-dff5f0d619",
+    "title": "Google Pixel Buds Pro 2 限时圣诞促销，价格降至 167.99 美元",
+    "date": "2026-12-18",
+    "source": "PC Guide",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmw0R1p5bEhRSHR2TW11QWpKaFRoT3FMeTVjTG5pVTdSUWFQakMwaEUtTFFRbFlBRmYySWphaWl6X0tqXzcwVzRXQV9iV3R0UjBPM3lqOVpTcmFQYWFQOFpUeFBncWhpajZKV09XWjBpc2oxWGp6RmwwLXpYQmEtcm92ejlwMUNPZUtvWnhTZzJ4UGczUlZTeWstVGJIUlIyR2lxaG80c1gtLVlfS3BkZXdxOUxJOVBwbEhDelp3TVZpX1ZvS0hWSA?oc=5",
+    "product": "google-pixel-buds-pro-2",
+    "type": "舆论",
+    "summary": "PC Guide 报道 Google Pixel Buds Pro 2 在圣诞促销期间限时降价至 167.99 美元。"
+  },
+  {
     "id": "n-d7c377fa11",
     "title": "Meta Muse 登陆智能眼镜：哪些 Ray-Ban 和 Oakley 型号获得测试版？",
     "date": "2026-12-17",
@@ -278,6 +288,26 @@
     "product": "ray-ban-display",
     "type": "评测",
     "summary": "vr.org 发布2026年智能眼镜榜单，对AI与摄像头眼镜进行排名，其中涉及Meta的Ray-Ban Display。"
+  },
+  {
+    "id": "n-62be5afc0b",
+    "title": "德国电信耗时约12个月将OpenAI翻译器集成进电话通话",
+    "date": "2026-12-17",
+    "source": "PPC Land",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnRISGQtRWFhQWUtOE9XdkVxcTJUT003WHpxbzZWWkxHQW04ZFhDVGMwWUlTMXVIVTA0UEpIQ0lTTWdXVjBDRGNUV1VjdlZSZTU0cF83aTA0Z1pEWFpXVGxRN0Y4ZXVYTnNVamprbWNhY0dJRGlyLXNHempOQVd1ZXJZd3BqSDQ0T1VKQ0tvZF9rLXg0OXc?oc=5",
+    "product": "openai-ai-translator",
+    "type": "发布",
+    "summary": "德国电信用约12个月时间把OpenAI的翻译器部署到电话通话场景中。"
+  },
+  {
+    "id": "n-81f9bece63",
+    "title": "多州起诉OpenAI等AI公司，指控其推出危险技术",
+    "date": "2026-12-17",
+    "source": "The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+    "product": "openai-ai-other",
+    "type": "舆论",
+    "summary": "美国多州对OpenAI及其他AI公司提起诉讼，指控其推出危险技术。"
   },
   {
     "id": "n-e7fd9e814e",
@@ -598,6 +628,46 @@
     "product": "garmin-instinct-3",
     "type": "舆论",
     "summary": "PhoneArena 报道 Garmin Instinct 3 Solar 智能手表正以大幅折扣促销，主打太阳能无限续航。"
+  },
+  {
+    "id": "n-c76cbba839",
+    "title": "多州起诉OpenAI、Anthropic等实验室，要求叫停前沿AI开发",
+    "date": "2026-12-16",
+    "source": "Axios",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+    "product": "openai-ai-other",
+    "type": "舆论",
+    "summary": "美国多州联合起诉OpenAI、Anthropic等AI实验室，要求停止前沿AI模型的开发。"
+  },
+  {
+    "id": "n-c43490d6aa",
+    "title": "美国四州起诉Anthropic、OpenAI等公司，要求叫停“高风险AI模型”",
+    "date": "2026-12-16",
+    "source": "CBS News",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
+    "product": "openai-ai-other",
+    "type": "舆论",
+    "summary": "美国四个州以安全为由起诉Anthropic、OpenAI等公司，要求叫停“高风险AI模型”。"
+  },
+  {
+    "id": "n-a97c3b48bf",
+    "title": "漫步者Comfo Clip Q耳夹耳机体验：同声传译与杜比音效实测 - CSDN",
+    "date": "2026-12-16",
+    "source": "CSDN",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lT0xPNS1pY29QajdjUVFvWjFJVnB4NWZVWW5JTUY2SlZ2a0tGS0FkdmJUR3puRF9oS2FFRlBScThJX1Q1d0FBcXRiLVh2VExIbFdzU3VNMGtPN2ZJT0JZ?oc=5",
+    "product": "comfo-clip",
+    "type": "评测",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lT0xPNS1pY29QajdjUVFvWjFJVnB4NWZVWW5JTUY2SlZ2a0tGS0FkdmJUR3puRF9oS2FFRlBScThJX1Q1d0FBcXRiLVh2VExIbFdzU3VNMGtPN2ZJT0JZ?oc=5\" target=\"_blank\""
+  },
+  {
+    "id": "n-133e589ccf",
+    "title": "开放式耳机值不值得买？漫步者 Comfo Clip Q 佩戴、杜比音效与同声传译解析 - CSDN",
+    "date": "2026-12-16",
+    "source": "CSDN",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZUzhvNXQ1VzlUS0NCZS1Da21OWExEblZycGtOeG4zT0NsRHMxM0V6bUVGWXhvTURFekRjRkxoY2J5WDRiejMyZ00xelN0YlJXSlFRRmFpbHhnRVlwVkRZ?oc=5",
+    "product": "comfo-clip",
+    "type": "舆论",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZUzhvNXQ1VzlUS0NCZS1Da21OWExEblZycGtOeG4zT0NsRHMxM0V6bUVGWXhvTURFekRjRkxoY2J5WDRiejMyZ00xelN0YlJXSlFRRmFpbHhnRVlwVkRZ?oc=5\" target=\"_blank\""
   },
   {
     "id": "n-a5f458e578",
@@ -1090,6 +1160,86 @@
     "summary": "Google 通过 Pixel Drop 向 Pixel Watch 3/4/5 推送“用手机解锁”功能。"
   },
   {
+    "id": "n-bc46bb44b0",
+    "title": "Nothing Headphone (1) Pro 评测",
+    "date": "2026-12-14",
+    "source": "GSMArena.com",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DSHoyaTFzNlVSN2NxRVBuODA2Vi1MUVFKdDJzVWgtd3lhSWUtdklDTzYzQm9PaU1ibXVWSVRSLXFEZVBfa3VUNEZWcjRqSzBwb2ItRXltWUZqTFVVNU42eFFQb3JfVGNTRmtLTmtab0V1OE5KTmdSR3lR0gF2QVVfeXFMTWxVNjhpUkVETEVSWjE0Ynk2U0RSb3ZWVUk5cDNiUXd4Ni16VGhwVWwtVllodkwtODJTWnhjUzUyU2NIWnlwd1ZTMnBYRWFPRXdELXM3aWg3LW55NGhZQldoQ1ZMZnBpUDNYX3ZHUWdzMk1mS3FQZw?oc=5",
+    "product": "nothing-headphone--1",
+    "type": "评测",
+    "summary": "GSMArena 发布了 Nothing Headphone (1) Pro 头戴式耳机的评测。"
+  },
+  {
+    "id": "n-6cfe510113",
+    "title": "OpenAI 首款 AI 设备售价或为 300 美元，且没有屏幕",
+    "date": "2026-12-14",
+    "source": "Ubergizmo",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQcEg3VmViX0tzdkRRcVpmSGxSS0lNaUJXeXNmVGtnSHRSd2hCLWRMT1o0WGdVVjZac0hTeFh6UzhZRXR2Q1hvUm5Vb0xhY2NtdVI2REVJTkVtQ2dxMVpsZ0x0Wk4wLWNQV3ZiSEt3?oc=5",
+    "product": "openai-ai-wearable",
+    "type": "舆论",
+    "summary": "报道称 OpenAI 首款 AI 硬件设备可能定价 300 美元，且不配备屏幕。"
+  },
+  {
+    "id": "n-586752cb8f",
+    "title": "OpenAI 便携式“Dots”AI 电脑规格泄露，同时曝光发布日期与价格预估",
+    "date": "2026-12-14",
+    "source": "Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2dseHJKV1JBd0puNXlYWmtsQzZmdzZFTUJsV2F1cW9YUUtNUGR3aTVKWnplUlRIUU13aXNFWFNheE9ReE1kcVZYZS0xSUZEcDhIQnBxZnF2V0h1RUU5aGcyTDl0NUF1NUI0bnVITUlNLTd0MHdfbzBBZEtiMWVEbnNPdE50ZFUwaG1faGhXcWxybDNVSXpvMnpiUUMtSFdTcVBrbDdxQXlaQVZGRmQtY0xxdjZRN0xPazk5SG9NdFJZNHlOenVRczFVblk?oc=5",
+    "product": "openai-ai-wearable",
+    "type": "舆论",
+    "summary": "Notebookcheck 报道 OpenAI 便携式“Dots”AI 电脑的规格、发布日期和价格预估遭到泄露。"
+  },
+  {
+    "id": "n-9c1a52a1b1",
+    "title": "OpenAI 便携式“Donut”可穿戴设备据称将于 2027 年推出，规格泄露",
+    "date": "2026-12-14",
+    "source": "Stuff South Africa",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlhsWjFTVlBfLTJpeUMyVVp2WmtrTEw4ZWtzUHBiUDg4UnlPekx5VmVOOExkSEpwUThCNTNtWG1kdmhJVWFEZmxSVFRkLTI5MGEzVHBsQjhvV3kxVURmWjlXcFdYU1pKdXprYTBHd1lEX1RGZ0xoaDVFRUI1THEwQXotQkVFcEx4OFBEUVBwTDBNLUxHeWRtdw?oc=5",
+    "product": "openai-ai-wearable",
+    "type": "舆论",
+    "summary": "据报道，OpenAI 的便携式可穿戴设备“Donut”计划于 2027 年推出，相关规格已经泄露。"
+  },
+  {
+    "id": "n-b09c556f58",
+    "title": "Dauntless 空间天气探索应用适配 XREAL Aura 70° 视场角",
+    "date": "2026-12-14",
+    "source": "shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhDVUhGWXRERTJodm1IUDNnUDRkU3AtdHNSNU5hZ0J6MUJNeWw1Ym84SnB5SXpXR0Q0Z1VtaTV1QnpJdk9jVHdQWTg5eGtlZzhyYXUzWFJDTzZvazRyU2ZuelIyR2hLUjdpTmItVzl4OGM2RVI1WVBwZzZzT0V1UU9WeWZfcUhlRjlaVF8yUkZKVjBkc3kyMEdkbUU?oc=5",
+    "product": "xreal-project-aura",
+    "type": "更新",
+    "summary": "Dauntless 空间天气探索应用针对 XREAL Aura 的 70° 视场角进行了适配展示。"
+  },
+  {
+    "id": "n-04e29c7968",
+    "title": "XREAL Aura 首次更新：改进手势追踪、散热与有线镜像画质",
+    "date": "2026-12-14",
+    "source": "9to5Google",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPanF3SEdhLUQ4bkUxeVU0MERUdlY5U3pOb1cyQ3R4dGhMbG1mZmx0UGF0c19LcEZEd2lfeElUR2NQX2ZveThQMjJPaGNLYzRERERpLVNIbWVuZklyd2Y1SURYODV4QVNrUHB6Z2JuSUt0UWRFQUVjcjQteHQtMmkwNDhGRmE4NlRiQXBSUnlpalFwRXZZbDRBLUh6THRSUG5wT3VsamJCM0VkZm9adWZXYXpmcTBvSnBpTUZRcjBLMGU4Zw?oc=5",
+    "product": "xreal-project-aura",
+    "type": "更新",
+    "summary": "XREAL Aura 发布首个固件更新，提升了手势追踪精度、散热表现和有线镜像画质等多项体验。"
+  },
+  {
+    "id": "n-c0c823cb4a",
+    "title": "Dauntless 为 Google 与 XREAL 的 Project Aura 头显推出 Space Weather Explorer 应用",
+    "date": "2026-12-14",
+    "source": "Sarasota Herald-Tribune",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ3hxR0JiMUg2cDVFd0laN2xxQ3lkZ0d5TnhCY0xFaDlZcVNBWWVZelJRVHNESEc4cGlwbFA0bEF6dmJNTk90TVl2ems5bG1vUmd3NTgwUTkxanAwRkpiRlJEWFZObU41dllxVDM1cnNBWEpfaWF3Snl5S0huY2Jhdkc1elV6aU1FaUtqbnhwRkpkdjFVZ0dMUHZ3Y1E5NkxjR3JCTFBma1R4eE9FbWl3WmthYUZlZVliOFlSMUo2OThPTEZqSk1uZDBxbnVldUhBS09sZQ?oc=5",
+    "product": "xreal-project-aura",
+    "type": "发布",
+    "summary": "Dauntless 宣布为 Google 与 XREAL 合作的 Project Aura 头显推出 Space Weather Explorer 空间天气探索应用。"
+  },
+  {
+    "id": "n-10a9176992",
+    "title": "如何重置 Nothing Ear (2024)、Ear (a) 和 Ear (open)",
+    "date": "2026-12-14",
+    "source": "Gizmo Times",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkhYMm1CbjhsQ1FhM2Rmc0c4R1UwTHZlNjBGaXlvWHg4NWZwNlZEQ2V2Z3dqaFRnaTZMdU9BbFRvbXdFdUg1RjR3eTBINXM5N1JvY0NmdnBDeld6b0tQQk1TY1JQTk9RZnRpUjU3X1lIRHpIRjVKbnpyS2NxV00xd3F3dw?oc=5",
+    "product": "nothing-ear--open",
+    "type": "更新",
+    "summary": "Gizmo Times 发布教程，介绍如何重置 Nothing Ear (2024)、Ear (a) 及 Ear (open) 三款耳机。"
+  },
+  {
     "id": "n-1d8255399e",
     "title": "Rokid Color全彩AI眼镜即将登陆Kickstarter：双眼全彩显示，配智能戒指手势操控",
     "date": "2026-12-13",
@@ -1220,6 +1370,16 @@
     "summary": "Meta在黑色星期五促销返场活动中，购买其智能眼镜可额外获赠50美元礼品卡。"
   },
   {
+    "id": "n-d2106e3ae2",
+    "title": "Nothing Headphone 1 Pro 对比 Apple AirPods Max 2：两者有何不同？",
+    "date": "2026-12-12",
+    "source": "Engadget",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXpVTkZNbTc3VEFPc21iUFdCU0lyRU96VnR5NkRzZS0tdEkzdmZ5OWViRTNnOHQ0RUVvenp5UGx0eHRYbFBFRkZKR0lLRGZZeWNDclJmNGJocG0yVHRSa2pJYUxZWWRvdWw5YmNhdkdQVWlQT0JyR0pXYnRUbVFFUzFOeWRPVF9JNGY2Yl81RWhPeU0?oc=5",
+    "product": "nothing-headphone--1",
+    "type": "评测",
+    "summary": "Engadget 将 Nothing Headphone 1 Pro 与 Apple AirPods Max 2 进行对比评测，分析两款头戴式耳机的差异。"
+  },
+  {
     "id": "n-c1dc80d4eb",
     "title": "Google 推出新款智能眼镜，将 AI 戴在脸上",
     "date": "2026-12-11",
@@ -1330,6 +1490,26 @@
     "summary": "Wareable 发布 Apple Watch 选购与升级指南，帮助用户在不同型号间做出选择。"
   },
   {
+    "id": "n-0182102546",
+    "title": "小米18与AI眼镜Pro齐发：存量市场下的产品升维与AI硬件落地",
+    "date": "2026-12-11",
+    "source": "光明网",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tcnNzb0FXRXp3Z2praG5IUnVJU2Rla3hFazZZVk16cHFBVklEQ1N1Y0NjOS05YjljTENqcWRQb0VlUnVKUzVnMHM0dUxDRXhGX2cyYkllcVg4bFQ4Vm84Uw?oc=5",
+    "product": "xiaomi-ai-glasses",
+    "type": "发布",
+    "summary": "小米发布小米18手机与AI眼镜Pro，探讨存量市场下的产品升级与AI硬件落地路径。"
+  },
+  {
+    "id": "n-fa86fd4454",
+    "title": "理想汽车早盘涨超4%，据报正考虑独立拆分AI眼镜业务",
+    "date": "2026-12-11",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQT2hnT2FNQWxNLVJYM242dWZzTVFib3F1dkpnbHY2TWFwLVppNEdCMEFPV2VONklIc3ExdDctSDNQWU5kX0JSSEZ0M0RQQ0xiOWpTUHZSeFI3NjdGeWFBRWFIdHRhUVlVMk03Ulp0b1NtNEVwb3dkTjF1MUk4UHBsVWlHdTNheTluZGNoRWlJWnNhOFhLOWNZaTlhaXhIS2NEZEFVU1ExbDhlTl9NcHVLTGZVTXBETnFsME43VmlUbjdHVVpCNElHZklsdC0zdk1Ud1RCeldSb0c0MkIydnhxUjNFSVhvTTI3LWJnQjhlcjNHemwwWmxxQ01jeVp3STBqeTk5Y25zTkJhMkNjeHVjNFh4cUJVMHRaRnZGVlVaRnk1WjU3QWlnRXRLNEVkMjRLQm5PX045bnRNLXVvU2JsVFF6dFFLb2JHRjNCTDZBSW11eXhrSkVlblFVZ3dFUFNzbzRSeTZ2NGdZc19QYW5IRE5jendVdy05c0ttOGd1WHo3elZaRnJncHJDS0pOT19heHZhV1lyWmRsLXk1UF9TZUdIUVpLNjd2bE5hdGNacTN4TU5yQXBrMXhNNVJXMnFzNXI1NnhxV2dveHVYZ280VmdOazhsREJ4MWUwSDNINUhmdkEzdFFSVDNacXpmQUJDRVlYd3dGaVowVUxqN2NhcWJLNEVfMzlQdHdZNjViRms2WElDeFJCcjN1cTdhQ1N0VEZURTU4RDlaRm5RdWRtSmlBZUlWRk9JUEEzWDgzUmpFOUVF?oc=5",
+    "product": "li-auto-ai-glasses",
+    "type": "舆论",
+    "summary": "理想汽车股价早盘上涨超4%，消息称公司正考虑将AI眼镜业务独立拆分。"
+  },
+  {
     "id": "n-6a2044e8d6",
     "title": "Google AI 眼镜来了，挑战 Meta，值得买吗？",
     "date": "2026-12-10",
@@ -1410,6 +1590,46 @@
     "summary": "TechInsights 对小米手表 S4 十五周年纪念版（型号 M2426W1）进行了深度拆解分析，并发布了报告摘要。"
   },
   {
+    "id": "n-66b309d08f",
+    "title": "小米发布Xiaomi Watch 6与Xiaomi AI Glasses Pro两款新品 - 新浪财经",
+    "date": "2026-12-10",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQRXF6SU9rUC1FN3RmUW9GOWYxNU85dFg1NnFTY1lMMEd1S2htM1VjU3hRV283dzR4aDM2bDItQUJsaVFIVVE2OWEwR2YtNVFtQXF1N3FrcXE2aDRIQmRGd1RMMWI4YnczUDRGNVQ2QTJIODhtTUhKN2p5V05wc3UwLVExd3h2U1VEbWtWRFllYURaMzg0RXhjQlpFaGFrOEpfQmpwbzlqNG5TMzdJOHhDcXU3SWFqdkFyQ25QdGhLWFdCbC12VC1STlZ0akpzWWRiWl9remI4T0pVU2Z3VUhUREp6eGZVbHg1YVp1VHZDd0lESE9lbjVpbjU2NGJObHk0Qm0zMDlTMkd3N0hkTDMzR25pclRfRVQweWs0cGU0R2hFM0RiTUh2VVFmNmJzeEd3WEtn?oc=5",
+    "product": "xiaomi-ai-glasses",
+    "type": "发布",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxQRXF6SU9rUC1FN3RmUW9GOWYxNU85dFg1NnFTY1lMMEd1S2htM1VjU3hRV283dzR4aDM2bDItQUJsaVFIVVE2OWEwR2YtNVFtQXF1N3FrcXE2aDRIQmRGd1RMMWI4YnczUDRGNVQ2QT"
+  },
+  {
+    "id": "n-431ed9eaad",
+    "title": "小米AI眼镜Pro正式发布，搭载眼动追踪及超低功耗环境感知摄像头，售价2799元",
+    "date": "2026-12-10",
+    "source": "VR陀螺",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DTzJoZ0RvVHBKdEV1bEU5eTdNUTVHeWdTMUNyZTdMb3J3MkdJN2V4SzQ0MC1iMjJmZnNVNk5jTUdkNXVIeC1JejBEMA?oc=5",
+    "product": "xiaomi-ai-glasses",
+    "type": "发布",
+    "summary": "小米正式发布AI眼镜Pro，配备眼动追踪与超低功耗环境感知摄像头，售价2799元。"
+  },
+  {
+    "id": "n-f4473b2912",
+    "title": "独家：理想AI眼镜或将独立融资，范皓宇担任负责人",
+    "date": "2026-12-10",
+    "source": "雷峰网",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13YXBVVHJ1Wm8zZkY5b041UWV2RXZLd3pzNE40c1d5M1dCMWJpQkFuZ2RHYmp2aGUxLWU4WVVhVFZDa3NVYzUtNXJTUTAzZEFxdWV3LXh1WHNZYVEzMGM4dEJ6TkhPcE1SSW5hSm50WTZMTHVJRzlGdW1B?oc=5",
+    "product": "li-auto-ai-glasses",
+    "type": "融资",
+    "summary": "雷峰网独家报道称，理想汽车的AI眼镜业务或将独立融资，并由范皓宇担任负责人。"
+  },
+  {
+    "id": "n-e2373df123",
+    "title": "美泰称与OpenAI合作18个月后仍无AI玩具在研",
+    "date": "2026-12-10",
+    "source": "AI Weekly",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmtaOXBtN3dobkRnSDZ3aWR5M1JDMllZbWhneE96T1QxWnI2VUtkR3V5SzJidTRnOUlELW9TMldzcThjbDdWalhYQ2Y1RDRqR2pCdkMyNnhnZ2dudFJvaWJ1TWtxaHNPWlUxR011VkRsOGlBVWlmYWE3eDdnWHNGSnBacTNiYkZaNlJpdzNkRHEyM2c2Mi1j?oc=5",
+    "product": "openai-ai-toy",
+    "type": "舆论",
+    "summary": "美泰表示，在与OpenAI达成合作18个月后，目前并没有正在开发的AI玩具产品。"
+  },
+  {
     "id": "n-4fff717fb0",
     "title": "Nothing 发布 Ear (note) 录音耳机，配合 Essential AI 应用将对话转化为笔记和任务",
     "date": "2026-12-09",
@@ -1488,6 +1708,16 @@
     "product": "anker-soundcore-aerofit-2",
     "type": "舆论",
     "summary": "Kotaku 报道称，Anker 将 Soundcore AeroFit 2 开放式耳机降价近 50% 以清理库存，并称其可替代 Shokz。"
+  },
+  {
+    "id": "n-c5c2e77808",
+    "title": "消息称理想拟拆分AI眼镜业务，明年初独立融资",
+    "date": "2026-12-09",
+    "source": "动点科技",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSkNSWDJlTWdwOWd6d1E1S2NJWjFBb1VGX2pEeHBxd01nMTVyUXpPSDU0RzB1Y0RyblpFaHFXcmc2Vk4zOU5rZ3hhWWpsTGliUFlmRWVFSHFQWm5zaHR5UkYwaUs2SklhVmZPVDNiYmdSS01hS0wzU1BlLXhuUC03NU1yZ1BkYlNO?oc=5",
+    "product": "li-auto-ai-glasses",
+    "type": "融资",
+    "summary": "有消息称理想汽车计划将AI眼镜业务拆分，并于明年初独立融资。"
   },
   {
     "id": "n-186db7b197",
@@ -2020,6 +2250,16 @@
     "summary": "Kotaku 报道 Whoop MG 无屏幕可穿戴设备附带一年会员，目前售价创历史新低。"
   },
   {
+    "id": "n-623c04057e",
+    "title": "把耳机戴在耳廓上，让风声和旋律一起流进耳朵里",
+    "date": "2026-11-25",
+    "source": "手机新浪网",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91Zmg4NnRxaUtoVzFzbndiVGF5OWdmMXp5WXp3Nzl5UzZNd3J5ZXFkOUJkelAxRXdiak5NMGpZZ1RHVVhaYUN4WFBhLVpjZHM5dS1LRkxodHFydWVnX3VQOUlHdw?oc=5",
+    "product": "sanag-s6s-ai",
+    "type": "评测",
+    "summary": "新浪新闻报道了 Sanag 耳夹式 AI 耳机 S6S Ultra，介绍其耳廓佩戴方式与开放式听音体验。"
+  },
+  {
     "id": "n-feb0a8f29c",
     "title": "Nothing首款AI原生硬件即将发布，耳机充电盒也能录音",
     "date": "2026-11-24",
@@ -2280,6 +2520,16 @@
     "summary": "亚马逊黑五早鸟促销期间，Garmin Venu X1 智能手表降价 200 美元。"
   },
   {
+    "id": "n-3310885a75",
+    "title": "OpenAI将机器人研究人员调往其他团队，通用模型或使专用机器人AI不再必要",
+    "date": "2026-11-14",
+    "source": "The Decoder",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc0RCaDFRSml1TkxBN09Ed3pkZDhDNDAzYThkdktlU3lVMy1IblZSb0dyRkw2TjNCTFF0c0dha25JdlZNNzh1OWlrTzI5T2dOUEtGSHdWNDVMTlMyZm5BS3lGQXNtTnN3Wm82OUtMOGVHX2FsOUhBZHRGQlVKQXJrMTZtM2xHTWQ2VmVnRlhhd0RTamJiWEZabWc1TVFZTk1ieDdDQ3ZxTmxJVy1kczNnUWM0UVpEVVFZWmgtM1RhVXpyMGdKN0ZpY3I4SzZIR0RJd2JMdmY5S1Q2VTFYTFVTUG1zcmE?oc=5",
+    "product": "openai-ai-robot",
+    "type": "舆论",
+    "summary": "OpenAI将机器人研究人员重新分配到其他团队，认为通用模型可能让专用机器人AI变得不再必要。"
+  },
+  {
     "id": "n-030ba5052a",
     "title": "第十一届金陀螺奖：致敬未知 BleeqUp AI运动眼镜参评优质VR/AR项目",
     "date": "2026-11-13",
@@ -2510,6 +2760,16 @@
     "summary": "Android Authority 报道称，Amazfit 的智能戒指产品获得了一次幅度不小的功能升级。"
   },
   {
+    "id": "n-5abb6f094b",
+    "title": "漫步者：近期上市的Comfo Clip Q2搭载海思谛听芯片 - 东方财富",
+    "date": "2026-11-01",
+    "source": "东方财富",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iQkh4VTJWRUFxcHZTVDNLQ2tEaDdnM1RyZF8xQTh0WlNBeFEycGxTQkc2Q3RzNWN5R0pjc3pvcE1kZU9QWEdHRDFYSEJVaDRnOUwwSGtWWl9PNEhaNzZfLQ?oc=5",
+    "product": "comfo-clip",
+    "type": "发布",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iQkh4VTJWRUFxcHZTVDNLQ2tEaDdnM1RyZF8xQTh0WlNBeFEycGxTQkc2Q3RzNWN5R0pjc3pvcE1kZU9QWEdHRDFYSEJVaDRnOUwwSGtWWl9PNEhaNzZfLQ?oc=5\" target=\"_blan"
+  },
+  {
     "id": "n-18698b241c",
     "title": "Amazfit Helio Ring 时隔10个月迎来一次出人意料的大更新",
     "date": "2026-10-31",
@@ -2618,6 +2878,16 @@
     "product": "oneplus-watch-3",
     "type": "评测",
     "summary": "SlashGear盘点了四款在性能上胜过OnePlus Watch 3的智能手表。"
+  },
+  {
+    "id": "n-74d0e527da",
+    "title": "Nothing Ear (Open) 评测：2026 年是否仍值得购买？",
+    "date": "2026-10-25",
+    "source": "RecordingNOW.com",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PZV9lN1hvY3NEeFVqSG9aOE5QYkxhS1d1R1pwRTRfSmhBN09UVWtudGI0QnBIdlhabjVSWndaVFdGYWFXMDBibklzS09uWUhHajdOZktCOWJjM3RTcE5RY2RMLW0?oc=5",
+    "product": "nothing-ear--open",
+    "type": "评测",
+    "summary": "RecordingNOW.com 发布 Nothing Ear (Open) 的长期使用评测，探讨其在 2026 年是否仍具购买价值。"
   },
   {
     "id": "n-1488598eb3",
@@ -2820,6 +3090,16 @@
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kNVB4SjhhUjYyQmN2ckZsT0haTlVmQ3VueG9Cek1Bd2JhRWdMbkZ2bWRlQ0EwelR3RWY0SDcxNHBaRXctRm5OakZtVHM?oc=5\" target=\"_blank\">手机大厂开始做穿戴录音，卷的已经不是转写：OPP"
   },
   {
+    "id": "n-ff2438fa14",
+    "title": "我每天通勤都戴XR眼镜——为什么Xreal最新款成了我的新主力",
+    "date": "2026-10-15",
+    "source": "ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVTlJd0xNYXluZllnN2dWS2tadEVxR2dVc2dMb3hJSzVhQmZVLWpDVVhvZDRYbFFzNl9QaEkxWnhleHlta25MMGI0TTFfTmNDZHZUelFpY002Zm02WG5WSw?oc=5",
+    "product": "xreal-one-pro",
+    "type": "评测",
+    "summary": "ZDNET作者分享日常通勤佩戴Xreal最新XR眼镜的体验，称其已成为自己的主力设备。"
+  },
+  {
     "id": "n-c91882d617",
     "title": "纽约州老龄事务办公室扩大与 Intuition Robotics 的合作，将 ElliQ 带给更多老年人",
     "date": "2026-10-13",
@@ -3000,6 +3280,16 @@
     "summary": "vivo Watch 6 采用蓝宝石玻璃与钛金属材质升级，但电池容量与 vivo Watch 5 保持一致，均为 505mAh。"
   },
   {
+    "id": "n-ccd9057c1c",
+    "title": "OPPO 新款旗舰耳机发布：双单元、丹拿调音、自适应降噪，续航最长 53 小时",
+    "date": "2026-09-24",
+    "source": "Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcXNLOFczTmtkZ1FfbzBUSnd2S3F0a3FJSnZSWG9uSWUzS0pMZ2NFOGFfNXB4U0ZoUzVWaHQ5RTNkMVVGV0VqdW55bWZkM0pRT3A0Uzc1QWszS19majgyWWRPTGxMMDVpQVhaanUzT2RTd3ZQeGQ2b29LeTdsbUFwcHdhWU93VVQzczVCb1NKbkhPOVZTNXlIN0FrMzF5U2ZuVGROY0hfRWIySTgzTmd2N0pFYmlINHdZbEhHZEdGTlZPbGsxQTduV3pxTmtMcXdXY0pQcUF6NkFYZDZpYWZiM0FJYzVMUnFrTjRR?oc=5",
+    "product": "oppo-enco-x3",
+    "type": "发布",
+    "summary": "OPPO 推出新款旗舰真无线耳机，配备双单元、丹拿调音、自适应主动降噪，综合续航最长可达 53 小时。"
+  },
+  {
     "id": "n-7ba1f0c40a",
     "title": "Halliday G2 智能眼镜专为会议设计，而非摄像头",
     "date": "2026-09-23",
@@ -3118,6 +3408,16 @@
     "product": "product-1eae24",
     "type": "发布",
     "summary": "科大讯飞推出讯飞双屏翻译机同传导览版，支持一人讲、多人听懂的多人同传场景。"
+  },
+  {
+    "id": "n-12f7b3a7eb",
+    "title": "拆解报告：SHOKZ韶音OpenFit 2 AI开放式耳机",
+    "date": "2026-09-16",
+    "source": "Sohu",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KX01nOHVWSnE2eERjRElKYk82UjBkVERDTG1WZWZ3aVN6YW5fYzNnem4wcUkwaGlPWDZ6RWFWaVJlSG50LVktbGc3SU1RRnRZekhn?oc=5",
+    "product": "shokz-openfit-2",
+    "type": "评测",
+    "summary": "搜狐发布SHOKZ韶音OpenFit 2 AI开放式耳机的拆解报告，展示其内部结构与用料。"
   },
   {
     "id": "n-1da533deb8",
@@ -3310,6 +3610,16 @@
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE42OFpaVXF5M2RENkN6UlE2MHVvazYyWm9hZTdrWElXYVBsTmltUzdObWRfOHA0ZkNfb3ozNzJISmJSRU5UOE1tczVJWkxaQ3pqR1VR?oc=5\" target=\"_blank\">WorkBuddy落地魅族MY"
   },
   {
+    "id": "n-609836e212",
+    "title": "苹果将停产10余款在售产品：iPhone 17系列、AirPods 4包括在内",
+    "date": "2026-09-01",
+    "source": "驱动之家",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41Vy1lQzFCaE1qX2s3YVNCMU02RFJkblNZcTUyb0QwZTZ2M01DTTVVTUY0SDVzUk9NamZBOUY4SUF1cWlfQjJEQlFHWFB1MlR1amt1TE5YQU4?oc=5",
+    "product": "apple-airpods-4",
+    "type": "舆论",
+    "summary": "报道称苹果计划停产包括AirPods 4在内的10余款在售产品。"
+  },
+  {
     "id": "n-d16a4ea83c",
     "title": "韶音发布首款AI耳机OpenFit 2 AI，携手千问大模型打造「耳边生产力」",
     "date": "2026-08-31",
@@ -3390,6 +3700,16 @@
     "summary": "Lifehacker 整理了 Amazfit T-Rex 3 Pro 智能手表的五个实用使用技巧。"
   },
   {
+    "id": "n-23b8ccca0c",
+    "title": "乐奇Rokid凭什么成为《人民日报》头版唯一消费案例？",
+    "date": "2026-08-24",
+    "source": "Sohu",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54ZVRmZTJPdUZ1QWp4cmc4dEttYllxYkJyQlhPV0pBeDNfVWhlV0xXc3B1SDVHT0d4SnVTcjNQbTlVaDItZUI0TjVNeF94c2NMN21Z?oc=5",
+    "product": "rokid-glasses-f5d5e0",
+    "type": "舆论",
+    "summary": "乐奇Rokid作为唯一消费案例登上《人民日报》头版，引发对其消费级AR眼镜产品与品牌影响力的讨论。"
+  },
+  {
     "id": "n-31d899b7d1",
     "title": "Galaxy Buds 3 Pro 翻译功能完整设置指南",
     "date": "2026-08-21",
@@ -3408,6 +3728,16 @@
     "product": "zepp-ring",
     "type": "舆论",
     "summary": "Oura 与 Zepp Health 似乎已就智能戒指专利诉讼达成和解，涉及 Zepp 的智能戒指产品线。"
+  },
+  {
+    "id": "n-733653547b",
+    "title": "Rokid全彩AI眼镜传出新消息，或成下一个爆款",
+    "date": "2026-08-21",
+    "source": "VR陀螺",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4MmlPei03MEVFbUFiZ0NFWklFNFYzNmNvNnRVMTlJSXFwRklBekZCdWU0NXhWckk2eUZxbWE1N3FiT2pJS3BicGEtdw?oc=5",
+    "product": "rokid-glasses-f5d5e0",
+    "type": "舆论",
+    "summary": "VR陀螺报道Rokid全彩AI眼镜传出新消息，被看好成为下一个爆款产品。"
   },
   {
     "id": "n-37901bd19b",
@@ -3770,6 +4100,16 @@
     "summary": "Vital Signals 发布新款智能戒指，新增手指血压监测功能。"
   },
   {
+    "id": "n-50e12ae556",
+    "title": "传豆包AI眼镜首代产品被内部取消，字节跳动转向轻量化AI硬件布局",
+    "date": "2026-07-17",
+    "source": "VR陀螺",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEd2hvWFJLNy1GQVRySEg2VGt0R284V2RLYTN2RVFyamtDbzMtRE1sbWJaOXBKalBHMFM5Nm13OWE1Qlh3cTRZb1cxTQ?oc=5",
+    "product": "bytedance-doubao-ai-glasses",
+    "type": "舆论",
+    "summary": "有消息称字节跳动内部取消了豆包AI眼镜首代产品，并转向轻量化AI硬件布局。"
+  },
+  {
     "id": "n-6650b1f176",
     "title": "Vital Signals 将连续血压监测功能集成到戒指中",
     "date": "2026-07-16",
@@ -3898,6 +4238,16 @@
     "product": "rayneo-x3-pro",
     "type": "更新",
     "summary": "雷鸟X3 Pro AR眼镜新增原生怀旧游戏模拟器功能，可兼容七大经典游戏平台。"
+  },
+  {
+    "id": "n-2a2f0e737c",
+    "title": "从纯观影到重回6DoF，AI 将让AR眼镜重新伟大？",
+    "date": "2026-07-07",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHIyaldRWkp1LThqWmplWGJwTVU0N09SZXlEOHd4NERlVEVmOGVxbUxUQ2hMVnpnekF1OTRmd1FHZmI2UHFGSU1ubkxqelU2QkJvUkpXQjl6XzFybW5nSDNaRXNRU21tdDRndVh6QzhSQ3piem1ycFFOMDJwc2RvSlpOTWFVYjA?oc=5",
+    "product": "rokid-max-ai",
+    "type": "舆论",
+    "summary": "新浪财经报道Rokid Open Day，讨论AR眼镜从纯观影走向6DoF与AI结合的趋势。"
   },
   {
     "id": "n-283fcb9fcf",
@@ -4508,6 +4858,16 @@
     "product": "product-1eae24",
     "type": "发布",
     "summary": "科大讯飞在广交会展出GlassClaw及包括双屏翻译机在内的全系AI翻译产品，主打从沟通工具到成交工具的升级。"
+  },
+  {
+    "id": "n-dea51f787d",
+    "title": "华为入局AI眼镜",
+    "date": "2026-04-10",
+    "source": "21财经",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVmNVUzVhYjg1ckdYVlJicG14bGFpQXZidXRmcVdzUGNIX0Y1VlYycVNidzdkSUxkVFFoRzZEbThRa0dfTzV0TVZ0aXR2NE0ta0Q4am5EbzVQR1E1YmxKRE1wUy1OT0kySHRrTjBpLVVSNEU5ZzNvUlJfazExQXVWN3N6S1FEWmZLYnN5YzRxcw?oc=5",
+    "product": "huawei-eyewear-3",
+    "type": "发布",
+    "summary": "21财经报道华为正式进入AI眼镜领域，布局智能眼镜产品线。"
   },
   {
     "id": "n-ed7ebd2f13",
@@ -5140,6 +5500,16 @@
     "summary": "雷神科技宣布其首款AI眼镜AURA悦享版正式开启线上销售。"
   },
   {
+    "id": "n-be0f503b82",
+    "title": "百度第二次做AI眼镜，售价超过2000元",
+    "date": "2025-11-10",
+    "source": "第一财经",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqbkJjQWNtNEF3bUd6dzZ3Y0x0YmdHbUFtOEFuYWJTckhBb3I2SUVENGlQOVpmY2NHc3VmOHFWbS1ycUVZOGVlZUJkSXZUTFRvQmFB?oc=5",
+    "product": "baidu-xiaodu-ai-glasses",
+    "type": "发布",
+    "summary": "第一财经报道百度推出其第二款AI眼镜产品，售价超过2000元。"
+  },
+  {
     "id": "n-2027cfa0f1",
     "title": "百度、阿里即将入局 AI 眼镜“大战”升级",
     "date": "2025-10-21",
@@ -5340,6 +5710,16 @@
     "summary": "Tombot 公司为其机器宠物产品（包括 Tombot Puppy）完成 610 万美元融资。"
   },
   {
+    "id": "n-540bac8839",
+    "title": "IT之家开箱雷鸟 RayNeo V3 Slim AI 拍摄眼镜：39g 轻装上阵，看到就能拍到",
+    "date": "2025-05-29",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQci1VNlFUNkZQeng2MHhoVkE2NUxmeE1iTGhFVy0ta1ZlT3dMSERHRzQtUm42VWZUWWMtSUhKNmZWaktWSlNrYV9lcVIwTU5OOVprcmIyOEpSTUwwSDhMZEdXN2ZJQlY0WGUtTVl3bjJlWDctSEFsR2QxaUFxX3FOdEJYSl9LSWVCUTl4RGJB?oc=5",
+    "product": "v3-slim",
+    "type": "评测",
+    "summary": "IT之家对雷鸟 RayNeo V3 Slim AI 拍摄眼镜进行开箱实拍，展示其 39g 轻量化机身与拍摄功能。"
+  },
+  {
     "id": "n-a163b2a350",
     "title": "博士眼镜与雷神科技、汇鼎光学达成战略合作，共拓智能眼镜新蓝海",
     "date": "2025-05-23",
@@ -5478,6 +5858,16 @@
     "product": "buds-5-pro",
     "type": "舆论",
     "summary": "21财经报道小米在AI眼镜推出前加码AI耳机产品线，涉及小米Buds 5 Pro等AI耳机布局。"
+  },
+  {
+    "id": "n-e2b9a8c20a",
+    "title": "音质降噪全面跃升，Xiaomi Buds 5 Pro系列来袭，售价1299元起 - DoNews",
+    "date": "2025-02-28",
+    "source": "DoNews",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNQzY0Q2x6Tzd2R3RQOC1ETGNkX2JxdXpDUlYwUi1nU1F4UTZuS25CMUxmNi1OSlRMdG9rc194Y2tQZUJfSG5FdFF6LWUxejRYRlgybkM1UGVkdUhhTUE?oc=5",
+    "product": "xiaomi-buds-5-pro",
+    "type": "发布",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNQzY0Q2x6Tzd2R3RQOC1ETGNkX2JxdXpDUlYwUi1nU1F4UTZuS25CMUxmNi1OSlRMdG9rc194Y2tQZUJfSG5FdFF6LWUxejRYRlgybkM1UGVkdUhhTUE?oc=5\" target=\"_blank\">"
   },
   {
     "id": "n-e9634b3db2",
@@ -5780,6 +6170,16 @@
     "summary": "双十一期间讯飞翻译机4.0星火版热销，凭借星火大模型能力被称为“行业翻译大师”。"
   },
   {
+    "id": "n-511c69fb54",
+    "title": "百度发布小度 AI 眼镜，搭载中文大模型",
+    "date": "2024-11-12",
+    "source": "品玩",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EZWlLYkotRk9iX0JQRmRLZE9lTEp3ZFI4dXludG9RVFpIendkRTZFTVptWi1WbXRZczRySy0zcElxRkpzUFN6dQ?oc=5",
+    "product": "baidu-xiaodu-ai-glasses",
+    "type": "发布",
+    "summary": "百度正式发布小度 AI 眼镜，内置中文大模型能力。"
+  },
+  {
     "id": "n-b75fd57b29",
     "title": "科大讯飞会议耳机 iFLYBUDS Pro 2 获 5.0.5.6 固件升级：支持“语音嘴替，通话翻译”能力",
     "date": "2024-11-07",
@@ -5850,6 +6250,16 @@
     "summary": "索尼中国宣布LinkBuds系列三款新品亮相，覆盖耳机与音箱产品线。"
   },
   {
+    "id": "n-39e8ac50a7",
+    "title": "索尼 LinkBuds 系列三款国行新品发布，LinkBuds Open 售价 1499 元",
+    "date": "2024-10-15",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0LXVqZjdPak1SNWJHNy0zN29uTFJRREZsZWcyVHM0c3NvYU1BMEptRzhWT1FoeW9sWG42VmkxWFRFS1NjdVg5QWdYOXlKWGJCZWRmN0t1a0NRemdLQ3dyMzZ5NmpKUFJOcXh5Qzc3NTh5Q29Nd1pralZRb1llaWM?oc=5",
+    "product": "linkbuds-fit",
+    "type": "发布",
+    "summary": "索尼在国内发布 LinkBuds 系列三款新品，其中包括开放式环形真无线耳机 LinkBuds Open，售价 1499 元。"
+  },
+  {
     "id": "n-008",
     "title": "字节跳动发布 Ola Friend 耳机：把豆包大模型戴在耳朵上",
     "date": "2024-10-10",
@@ -5868,6 +6278,16 @@
     "product": "ola-friend",
     "type": "发布",
     "summary": "字节跳动豆包推出AI智能体耳机Ola Friend，售价1199元。"
+  },
+  {
+    "id": "n-cfff09d153",
+    "title": "字节跳动豆包智能硬件 Ola Friend 开始预热，或为智能耳机",
+    "date": "2024-10-08",
+    "source": "动点科技",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FQ1lzaWE3TlRYVjNVMmt5Z3dVNWFyLWc3UzY1RU92T2U5UDRCdk0wbjdfVVpjS1ZsT0ZzbVk3a0gxTmRPRmYwSDdTbXBBRHF5eHpNMy00R0xhSXFwMm1tamxpV1FBRjZjd3NCUVRB?oc=5",
+    "product": "bytedance-ola-friend",
+    "type": "发布",
+    "summary": "字节跳动豆包智能硬件 Ola Friend 已开始预热，外界猜测其可能是一款智能耳机。"
   },
   {
     "id": "n-8e6e51f110",
@@ -5920,6 +6340,16 @@
     "summary": "爱范儿报道 Meta 历时十年的绝密 AR 眼镜项目，称其为最强 AR 眼镜，并展望眼镜或将成为下一台手机。"
   },
   {
+    "id": "n-4c5133a317",
+    "title": "描绘AI生态蓝图 星纪魅族全品类产品亮相",
+    "date": "2024-09-26",
+    "source": "新华网",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PVHROWTNMT01lNlp5M0taeEJoSnJqUGVrTlR3cHpaaFU1MHExZTltcHIzbGV4UDdjNUE3TjRlZXFQbm1yc3FZV0g0ZlNrZl9NcjI4MmtyMnFBWi1XTXJmMWVYUFdGeDdzQkYtX1NpMlU3Y0V1ZkQ4S2Q4M2U?oc=5",
+    "product": "meizu-starv-ring-2",
+    "type": "发布",
+    "summary": "星纪魅族携全品类产品亮相，展示其AI生态布局，其中包括魅族智能戒指等产品。"
+  },
+  {
     "id": "n-009",
     "title": "Meta Connect 2024：Ray-Ban 眼镜升级，Orion AR 眼镜原型首次亮相",
     "date": "2024-09-25",
@@ -5938,6 +6368,16 @@
     "product": "starv-air2",
     "type": "发布",
     "summary": "星纪魅族发布两款AR智能眼镜，起售价2499元，分别采用光波导与BB光学方案，其中包含魅族StarV Air2。"
+  },
+  {
+    "id": "n-23ecea729d",
+    "title": "魅族新品大爆发：首推千元级AI手机，两款AR智能眼镜、智能指环及电竞车载娱乐座舱",
+    "date": "2024-09-25",
+    "source": "智东西",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16a0hIamhJTWF4REFUODJFcG1iN3lYMGR3YVJzMm51Qll2SENnaDh4RmctTFBfSzBVOVN5V0wyVEg5ZVNqRk1XRw?oc=5",
+    "product": "meizu-starv-air-2",
+    "type": "发布",
+    "summary": "魅族一次性发布多款新品，包括千元级AI手机、两款AR智能眼镜、智能指环和电竞车载娱乐座舱。"
   },
   {
     "id": "n-cb6ca8b131",

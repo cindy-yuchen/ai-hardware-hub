@@ -149,8 +149,17 @@ TRACK_SYSTEM = (
     "你是 AI 硬件资讯编辑。给定一条新闻和一个产品（名称+品牌），判断新闻是否是该产品的动态。\n"
     "只输出 JSON（不要 markdown 代码块），格式：\n"
     '{"relevant": true/false, "title_zh": "中文标题", "summary_zh": "一句话中文摘要", '
-    '"type": "发布|评测|融资|收购|采访|舆论|更新"}\n'
+    '"type": "发布|评测|融资|收购|采访|舆论|更新", '
+    '"official_name": "如果新闻里出现了该产品的官方正式名称/型号，填该名称；否则空字符串"}\n'
     "如果新闻与该产品无关，relevant 为 false。"
+)
+
+ALIAS_SYSTEM = (
+    "你是 AI 硬件产品检索专家。给定一个用描述性名称命名的 AI 硬件占位条目，"
+    "生成用于搜索其后续动态/官方名称的关键词。\n"
+    "只输出 JSON（不要 markdown 代码块），格式：\n"
+    '{"aliases": ["关键词1", "关键词2"]}\n'
+    "要求 2-5 个：包含「品牌 + 可能的官方型号/英文名」（不确定就只写「品牌 + AI 硬件」类泛词）、中英文写法；不要编造不存在的型号。"
 )
 
 INSIGHT_SYSTEM = (
@@ -254,6 +263,9 @@ def validate_product(name, developer, product_type, developer_type, summary=""):
     # 2.6 描述性泛称名：以「硬件/设备/产品/方案」结尾（如「钉钉AI助理硬件」）
     if re.search(r"(硬件|设备|产品|方案)$", name):
         return False, "泛称（描述性名称）"
+    # 2.7 描述性名称含「的」（如「带摄像头的AI耳机」）
+    if "的" in name:
+        return False, "泛称（描述性名称）"
     # 3. 无品牌（developer 是"未知/未披露"等）
     if any(w in developer for w in ("未知", "未披露", "Unknown", "未提及")):
         return False, "无品牌"
@@ -305,6 +317,49 @@ def find_duplicate_product(name, developer, product_type, products):
         if cand and c2 and (cand in c2 or c2 in cand):
             diff = c2.replace(cand, "", 1) if cand in c2 else cand.replace(c2, "", 1)
             if diff in GENERIC_DIFF_WORDS:
+                return p
+    return None
+
+
+def product_search_query(p):
+    """产品跟踪的搜索词；占位条目（placeholder）带上 aliases 做 OR 查询"""
+    dev = (p.get("developer") or "").strip()
+    aliases = p.get("aliases") or []
+    if aliases:
+        terms = []
+        for a in [p.get("name", "")] + list(aliases):
+            base = a if (dev and dev.lower() in a.lower()) else f"{dev} {a}".strip()
+            if base:
+                terms.append(f'"{base}"')
+        return " OR ".join(terms)
+    return f"{dev} {p.get('name', '')}".strip()
+
+
+def looks_like_placeholder(name):
+    """名字是不是描述性占位名（没具体型号），如「OpenAI 与 Jony Ive 合作设备」「XX 随身设备」"""
+    name = name or ""
+    if not name.strip():
+        return True
+    return bool(re.search(r"的|设备|硬件|合作|概念|传闻|未命名|首款|新品|产品$|方案$", name))
+
+
+def is_placeholder(p):
+    return bool(p.get("placeholder")) or looks_like_placeholder(p.get("name", ""))
+
+
+def find_placeholder_match(name, developer, products):
+    """新发现的产品名是否就是某个占位条目（用 aliases 匹配），是则返回该条目"""
+    n = normalize(name)
+    dn = normalize(developer)
+    for p in products:
+        if not is_placeholder(p):
+            continue
+        pd = normalize(p.get("developer", ""))
+        if dn and pd and dn != pd:
+            continue
+        for a in list(p.get("aliases") or []) + [p.get("name", "")]:
+            an = normalize(a)
+            if an and (an in n or n in an):
                 return p
     return None
 
@@ -442,6 +497,25 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
             if not ok:
                 print(f"  [跳过] {reason}：{name}")
                 continue
+            ph = find_placeholder_match(name, developer, products)
+            if ph:
+                old = ph["name"]
+                ph["name"] = name
+                ph["aliases"] = list(dict.fromkeys((ph.get("aliases") or []) + [old]))
+                ph["placeholder"] = False
+                if data.get("summary") and len(data.get("summary", "")) > len(ph.get("summary") or ""):
+                    ph["summary"] = data["summary"]
+                if data.get("description"):
+                    ph["description"] = data["description"]
+                if data.get("website") and not ph.get("website"):
+                    ph["website"] = data["website"]
+                if data.get("price") and ph.get("price") in ("", "未公布"):
+                    ph["price"] = data["price"]
+                rd = norm_release_date(data.get("release_date", ""))
+                if rd and not ph.get("releaseDate"):
+                    ph["releaseDate"] = rd
+                print(f"  [升级] {old} → {name}")
+                continue
             dup = find_duplicate_product(name, developer, data.get("product_type", "other"), products + new_products)
             if dup:
                 print(f"  [跳过] 疑似重复：{name} ≈ {dup['name']}")
@@ -491,19 +565,66 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
 
 # ---------------- 轨道 B：跟踪已有产品 ----------------
 
+def _core_name(p):
+    """产品名去掉品牌前缀后的核心词（用于快速命中判断）"""
+    name = (p.get("name") or "").strip()
+    dev = (p.get("developer") or "").strip()
+    if dev and name.lower().startswith(dev.lower()) and len(name) > len(dev):
+        core = name[len(dev):].strip()
+        if len(core) >= 2:
+            return core
+    return name
+
+
+def quick_hit(p, title):
+    """中文标题直接含产品名核心词 → 可跳过 DeepSeek 直接判定相关"""
+    t = (title or "").strip()
+    if not t or not is_chinese(t):
+        return False
+    core = _core_name(p)
+    name = (p.get("name") or "").strip()
+    return (core and core in t) or (name and name in t)
+
+
+def _guess_type(title):
+    t = title or ""
+    if re.search(r"发布|推出|上市|开售|开启|定价|售价|亮相", t):
+        return "发布"
+    if re.search(r"评测|体验|上手|开箱", t):
+        return "评测"
+    if re.search(r"融资|收购|投资", t):
+        return "融资"
+    return "舆论"
+
+
 def track_products(products, news, product_slugs, dry_run):
     existing_urls = {n.get("url", "") for n in news}
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    # 每次跟踪最久没跟踪的 60 个产品（轮换，控制调用次数）
-    candidates = sorted(products, key=lambda x: x.get("lastTracked", ""))[:60]
+    # 零新闻产品优先跟踪（新入库/漏跟的先补上），再按最久没跟踪轮换，每次 60 个
+    has_news = {n.get("product", "") for n in news}
+    candidates = sorted(products, key=lambda x: (x["slug"] in has_news, x.get("lastTracked", "")))[:60]
 
     new_news = []
     status_changes = []
 
     for p in candidates:
         p["lastTracked"] = today
-        # 构造搜索词：品牌 + 产品名
-        query = f"{p.get('developer', '')} {p['name']}".strip()
+        # 占位条目：自动生成搜索别名（只生成一次，写回 aliases）
+        if is_placeholder(p) and not p.get("aliases"):
+            try:
+                gen = parse_json(call_deepseek([
+                    {"role": "system", "content": ALIAS_SYSTEM},
+                    {"role": "user", "content": f"产品：{p['name']}（{p.get('developer', '')}）\n简介：{p.get('summary', '')}"},
+                ]))
+                als = [str(a).strip() for a in (gen.get("aliases") or []) if str(a).strip()][:5]
+                if als:
+                    p["aliases"] = als
+                p["placeholder"] = True
+                print(f"  [别名] {p['name']} → {als}")
+            except Exception as e:
+                print(f"  [warn] 别名生成失败 {p['name']}: {e}")
+        # 构造搜索词：品牌 + 产品名（占位条目用 aliases）
+        query = product_search_query(p)
         if is_chinese(query):
             url = _gn(query, "zh-CN", "CN", "CN:zh-Hans")
         else:
@@ -521,9 +642,25 @@ def track_products(products, news, product_slugs, dry_run):
                 continue
             title = entry.get("title", "")
             summary = (entry.get("summary", "") or "")[:1200]
+            # 快速路径：中文标题直接含产品名核心词 → 跳过 DeepSeek，直接采（省成本、防漏判）
+            if quick_hit(p, title):
+                new_news.append({
+                    "id": "n-" + hashlib.md5(link.encode()).hexdigest()[:10],
+                    "title": title,
+                    "date": clean_date(entry),
+                    "source": entry_source(entry, "Google News"),
+                    "url": link,
+                    "product": p["slug"],
+                    "type": _guess_type(title),
+                    "summary": (summary or title)[:200],
+                })
+                count += 1
+                existing_urls.add(link)
+                continue
             try:
+                hint = "（该产品目前是描述性占位名，若新闻出现官方正式名称/型号请填 official_name）\n" if is_placeholder(p) else ""
                 user = (
-                    f"产品：{p['name']}（{p['developer']}）\n\n"
+                    f"产品：{p['name']}（{p['developer']}）{hint}\n\n"
                     f"新闻来源：{entry_source(entry, 'Google News')}\n标题：{title}\n摘要：{summary}"
                 )
                 data = parse_json(call_deepseek([
@@ -532,6 +669,14 @@ def track_products(products, news, product_slugs, dry_run):
                 ]))
                 if not data.get("relevant"):
                     continue
+
+                official = (data.get("official_name") or "").strip()
+                if official and is_placeholder(p) and official != p["name"]:
+                    old = p["name"]
+                    p["name"] = official
+                    p["aliases"] = list(dict.fromkeys((p.get("aliases") or []) + [old]))
+                    p["placeholder"] = False
+                    print(f"  [更名] {old} → {official}")
 
                 new_news.append({
                     "id": "n-" + hashlib.md5(link.encode()).hexdigest()[:10],
@@ -826,6 +971,11 @@ def main():
         products = json.load(f)
     with open(NEWS_PATH, encoding="utf-8") as f:
         news = json.load(f)
+
+    # 自动标记描述性占位名（placeholder）——后续新闻出现官方名时会自动升级
+    for p in products:
+        if not p.get("placeholder") and looks_like_placeholder(p.get("name", "")):
+            p["placeholder"] = True
 
     product_slugs = {p["slug"] for p in products}
     seen_models = {normalize(p.get("name", "")): p["slug"] for p in products}

@@ -35,6 +35,8 @@ def main():
             issues["描述性泛称名"].append(name)
         if re.search(r"观影|巨幕|投屏|头显|birdbath|vision\s*pro|quest", low):
             issues["疑似非 AI（AR/VR 观影）"].append(name)
+        if not (p.get("developer") or "").strip():
+            issues["缺厂商"].append(name)
         if not (p.get("cover") or "").startswith("http"):
             issues["缺封面"].append(name)
         if not (p.get("website") or "").startswith("http"):

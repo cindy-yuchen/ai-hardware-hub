@@ -121,6 +121,11 @@ def pick_website_image(product):
     site = (product.get("website") or "").strip()
     if not site.startswith("http"):
         return ""
+    from urllib.parse import urlparse
+    path = urlparse(site).path or "/"
+    # 品牌首页（如 https://www.oppo.com/cn/）上是品牌宣传图/其他产品图，不采用
+    if re.match(r"^/([a-z]{2}(-[a-z]{2})?)?/?$", path):
+        return ""
     try:
         r = requests.get(site, headers=HEADERS, timeout=12)
         if r.status_code >= 400:
@@ -129,7 +134,8 @@ def pick_website_image(product):
     except Exception:
         return ""
 
-    toks = name_tokens(product)
+    dev_low = (product.get("developer") or "").lower()
+    toks = [t for t in name_tokens(product) if t not in dev_low]
     type_words = TYPE_WORDS.get(product.get("productType") or "", [])
 
     cands = []

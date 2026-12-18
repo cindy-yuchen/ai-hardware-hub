@@ -410,17 +410,81 @@ def pick_image(items, product):
     return ""
 
 
+# ---------------- AI 封面审查（DeepSeek 视觉模型） ----------------
+
+REVIEW_API_URL = "https://api.deepseek.com/chat/completions"
+REVIEW_MODEL = "deepseek-flash"
+REVIEW_SYSTEM = (
+    "你是 AI 硬件产品库的图片审查员。给定一个产品名和一张封面图，判断这张图是不是「该产品本身的"
+    "商品图/产品图/官方渲染图/清晰实拍图」。\n"
+    "判否（ok=false）的情况：图片主体是其他产品或无关物品、新闻/发布会现场照、生产车间/流水线、"
+    "人物合影、Logo/图标/示意图、无关配图、型号明显不对（如图是手表但产品是戒指/耳机/眼镜）。\n"
+    "只输出 JSON，不要任何其他文字：{\"ok\": true或false, \"reason\": \"一句话理由\"}"
+)
+
+
+def _parse_json(text):
+    m = re.search(r"\{[^{}]*\}", (text or "").strip(), re.S)
+    if m:
+        try:
+            return json.loads(m.group(0))
+        except Exception:
+            pass
+    try:
+        return json.loads(text or "")
+    except Exception:
+        return None
+
+
+def judge_cover(name, image_url):
+    """用 DeepSeek 视觉模型判断封面图是否是该产品的产品图。
+
+    返回 (ok, reason)：ok=True 准确、False 不准、None 判断失败（此时采用图，不因审查故障丢图）。
+    """
+    key = os.environ.get("DEEPSEEK_API_KEY", "")
+    if not key or not (image_url or "").startswith("http"):
+        return None, ""
+    payload = {
+        "model": REVIEW_MODEL,
+        "messages": [
+            {"role": "system", "content": REVIEW_SYSTEM},
+            {"role": "user", "content": [
+                {"type": "text", "text": f"产品名：{name}\n请判断下面这张封面图是不是这个产品的产品图。"},
+                {"type": "image_url", "image_url": {"url": image_url}},
+            ]},
+        ],
+        "temperature": 0,
+    }
+    headers = {
+        "Authorization": f"Bearer {key}",
+        "Content-Type": "application/json",
+    }
+    try:
+        r = requests.post(REVIEW_API_URL, json=payload, headers=headers, timeout=60)
+        r.raise_for_status()
+        content = r.json()["choices"][0]["message"]["content"]
+        data = _parse_json(content)
+        if not data or "ok" not in data:
+            return None, ""
+        return bool(data.get("ok")), (data.get("reason") or "").strip()
+    except Exception:
+        return None, ""
+
+
 def find_cover(p):
-    # 1) 官网产品页优先（先找精确产品页 URL，再抓 og:image）
+    # 1) 官网产品页优先（先找精确产品页 URL，再抓 og:image），抓到后 AI 审查
     page = find_product_page(p)
     if page:
         url = pick_website_image(page, p)
         if url:
-            return url, "官网"
-    # 2) 百度兜底（审查后保留准的）
+            ok, reason = judge_cover(p.get("name", ""), url)
+            if ok is not False:
+                return url, "官网"
+    # 2) 百度兜底，抓到后 AI 审查，不准的丢弃
     name = p.get("name", "")
     dev = (p.get("developer") or "").strip()
     query = f"{name} {dev}".strip() if dev and dev.lower() not in name.lower() else name
+    url = ""
     try:
         items = search_images(query)
         url = pick_image(items, p)
@@ -429,7 +493,13 @@ def find_cover(p):
             url = pick_image(items, p)
     except Exception:
         url = ""
-    return url, "百度"
+    if url:
+        ok, reason = judge_cover(name, url)
+        if ok is False:
+            print(f"  [审查] {name} 图不准（{reason}）→ 丢弃")
+            return "", "百度"
+        return url, "百度"
+    return "", "百度"
 
 
 def main():

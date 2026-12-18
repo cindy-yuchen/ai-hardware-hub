@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""产品封面图补全：用百度图片搜索获取产品图 URL（只存 URL，不下载）。
+"""产品封面图补全（v2）：官网优先 + 百度图片搜索兜底，只存 URL 不下载。
 
-对每个缺 cover 的产品：
-  1) 百度图片搜索「产品名 品牌」
-  2) 过滤掉 logo / 图标 / 素材类结果
-  3) 优先标题包含产品名/品牌关键词的结果，取 middleURL（百度图片 CDN，约 500px，支持外链）
+对每个缺 cover（或 --force）的产品：
+  1) 官网抓图：请求 product.website，解析 og:image / <img>，优先「文件名或 alt 含产品名 token
+     或产品形态词」的图，过滤 logo/icon/wordmark/svg，验证可访问
+  2) 百度图片搜索兜底：过滤素材/新闻配图类标题、UGC/电商/门户来源，优先专业媒体与官网域名
+  3) 校验可访问（content-type 为图片）后写入 cover
 
 用法：
-  python scripts/covers.py            # 补全所有缺封面的产品
-  python scripts/covers.py --limit 20 # 只处理 20 个
-  python scripts/covers.py --force    # 覆盖已有封面
+  python scripts/covers.py                     # 补全所有缺封面的产品
+  python scripts/covers.py --limit 20          # 只处理 20 个
+  python scripts/covers.py --force             # 覆盖已有封面（全量重抓）
+  python scripts/covers.py --force --product BubblePal   # 只重抓名字包含该关键词的产品
 """
 
 import json
@@ -17,6 +19,7 @@ import os
 import re
 import sys
 import time
+from urllib.parse import urljoin
 
 import requests
 
@@ -26,29 +29,168 @@ PRODUCTS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "products.json")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-    "Referer": "https://image.baidu.com/",
 }
+BAIDU_HEADERS = {**HEADERS, "Referer": "https://image.baidu.com/"}
 
 BAD_WORDS = ["logo", "图标", "矢量", "免抠", "素材", "表情包", "icon", "png图片", "下载",
              "简笔画", "手绘", "壁纸", "插画", "矢量图", "海报", "广告", "banner"]
+
+# 图片文件名/路径中的坏标记（官网抓图时直接跳过）
+BAD_IMG_TOKENS = ["logo", "icon", "favicon", "wordmark", "sprite", "placeholder",
+                  "avatar", "loading", "spinner", "qrcode", "wechat", "share"]
+
+# 新闻配图/非产品图标题（百度兜底时直接排除）
+TITLE_BAD = ["生产一线", "工厂", "流水线", "生产线", "车间", "记者", "摄)", "摄影",
+             "直播", "销售额", "发布会现场", "展台", "翻车", "召回", "路透",
+             "stock photo", "shutterstock", "getty"]
 
 # 带水印 / 低质量 UGC 或电商图源（重度降权）
 BAD_HOSTS = ["zhihu", "xiaohongshu", "xhscdn", "weibo", "csdn", "douyin", "bilibili",
              "hdslb", "smzdm", "toutiao", "weixin", "jianshu", "360doc", "51cto",
              "taobao", "tmall", "jd.com", "pinduoduo", "1688", "xianyu", "dangdang",
-             "京东", "淘宝", "天猫", "拼多多", "闲鱼", "苏宁"]
+             "京东", "淘宝", "天猫", "拼多多", "闲鱼", "苏宁", "shutterstock",
+             "gettyimages", "dreamstime", "123rf", "vecteezy"]
 
 # 聚合/UGC 平台（中度降权：质量参差、常带水印）
 MEH_HOSTS = ["mbd.baidu.com", "baijiahao.baidu.com", "sohu.com", "163.com", "qq.com",
-             "zhuanlan", "toutiao"]
+             "zhuanlan", "toutiao", "sina.com", "ifeng.com", "huxiu", "tmtpost"]
 
 # 专业科技媒体 / 官方来源（加权）
 GOOD_HOSTS = ["vrtuoluo", "ithome", "leikeji", "ifanr", "36kr", "pconline", "zol.com",
               "cnbeta", "theverge", "engadget", "techcrunch", "arstechnica",
               "9to5mac", "9to5google", "xda-developers", "wired.com", "cnet.com",
-              "digitaltrends", "nowre.com", "sina.com", "ifeng.com", "yankodesign",
-              "geeky-gadgets", "engadget.com", "apple.com", "samsung.com", "huawei.com",
-              "xiaomi.com", "meta.com", "google.com", "sony.com", "garmin.com"]
+              "digitaltrends", "nowre.com", "yankodesign", "geeky-gadgets",
+              "apple.com", "samsung.com", "huawei.com", "xiaomi.com", "meta.com",
+              "google.com", "sony.com", "garmin.com"]
+
+# 产品类型英文词（官网图匹配用）
+TYPE_WORDS = {
+    "glasses": ["glasses", "glass", "eyewear"],
+    "earbuds": ["earbud", "buds", "headphone", "earphone", "headset"],
+    "ring": ["ring"],
+    "pendant": ["pendant", "necklace", "locket", "clip"],
+    "recorder": ["recorder", "note", "pin", "mic"],
+    "translator": ["translat", "translator"],
+    "robot": ["robot", "bot"],
+    "toy": ["toy", "plush", "pal"],
+    "wearable": ["watch", "band", "strap"],
+    "other": [],
+}
+
+
+def norm_img(u):
+    import html as _html
+    u = _html.unescape((u or "").strip())
+    if u.startswith("//"):
+        u = "https:" + u
+    return u
+
+
+def img_ok(url):
+    """确认图片 URL 可访问且返回图片。"""
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=10, stream=True)
+        ct = (r.headers.get("content-type") or "").lower()
+        ok = r.status_code == 200 and ("image" in ct or url.lower().split("?")[0].endswith(
+            (".jpg", ".jpeg", ".png", ".webp")))
+        r.close()
+        return ok
+    except Exception:
+        return False
+
+
+def name_tokens(product):
+    name = (product.get("name") or "").strip()
+    dev = (product.get("developer") or "").strip()
+    toks = []
+    for t in re.split(r"[\s\-_/×|（）()、，,]+", name):
+        t = t.strip().lower()
+        if len(t) >= 3 and re.search(r"[a-z0-9]", t):
+            toks.append(t)
+    for t in re.split(r"[\s×/]+", dev):
+        t = t.strip().lower()
+        if len(t) >= 3 and re.search(r"[a-z0-9]", t):
+            toks.append(t)
+    # 去掉过于泛化的词
+    toks = [t for t in toks if t not in ("ai", "pro", "max", "mini", "plus", "the", "智能", "的")]
+    return list(dict.fromkeys(toks))
+
+
+def pick_website_image(product):
+    """官网抓图：返回官网页面里最像「该产品主图」的图片 URL，找不到返回 ''。"""
+    site = (product.get("website") or "").strip()
+    if not site.startswith("http"):
+        return ""
+    try:
+        r = requests.get(site, headers=HEADERS, timeout=12)
+        if r.status_code >= 400:
+            return ""
+        html = r.text[:800000]
+    except Exception:
+        return ""
+
+    toks = name_tokens(product)
+    type_words = TYPE_WORDS.get(product.get("productType") or "", [])
+
+    cands = []
+    # og:image / twitter:image
+    for m in re.findall(
+            r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::url)?["\'][^>]+'
+            r'content=["\']([^"\']+)', html):
+        cands.append((norm_img(urljoin(site, m)), "og"))
+    # img 标签（src / data-src / srcset 取第一个）
+    for tag in re.findall(r'<img[^>]*>', html):
+        m = re.search(r'(?:src|data-src|data-original|srcset)=["\']([^"\']+)["\']', tag)
+        if not m:
+            continue
+        u = m.group(1).split(",")[0].strip().split(" ")[0]
+        alt = ""
+        am = re.search(r'alt=["\']([^"\']*)["\']', tag)
+        if am:
+            alt = am.group(1).lower()
+        cands.append((norm_img(urljoin(site, u)), alt))
+
+    scored = []
+    seen = set()
+    for u, alt in cands:
+        if not u.startswith("http") or u in seen:
+            continue
+        seen.add(u)
+        low = u.lower()
+        hay = low + " " + alt
+        # 跳过 svg / 图标 / logo 类（路径任意段命中都跳过，如 /assets/product-icon/）
+        if re.search(r"\.svg(\?|$)", low):
+            continue
+        path = low.split("?")[0]
+        if any(b in path for b in BAD_IMG_TOKENS):
+            continue
+        if any(b in alt for b in BAD_IMG_TOKENS):
+            continue
+        s = 0
+        for t in toks:
+            if t in hay:
+                s += 5
+        for w in type_words:
+            if w in hay:
+                s += 3
+        if not toks and not type_words:
+            s += 1
+        # 尺寸参数 w= / width= 大的略加分（避免 256px 小图）
+        wm = re.search(r"[?&](?:w|width|wid)=(\d+)", low)
+        if wm and int(wm.group(1)) >= 600:
+            s += 2
+        if s > 0:
+            scored.append((s, u))
+
+    scored.sort(key=lambda x: -x[0])
+    checked = 0
+    for s, u in scored:
+        if checked >= 5:
+            break
+        checked += 1
+        if img_ok(u):
+            return u
+    return ""
 
 
 def search_images(query, rn=20):
@@ -62,7 +204,7 @@ def search_images(query, rn=20):
         "pn": "0", "rn": str(rn), "gsm": "1e", "time": "", "t": "1",
     }
     r = requests.get("https://image.baidu.com/search/acjson", params=params,
-                     headers=HEADERS, timeout=15)
+                     headers=BAIDU_HEADERS, timeout=15)
     r.raise_for_status()
     j = json.loads(r.text.replace("\\'", "'"))
     return [d for d in j.get("data", []) if d]
@@ -70,42 +212,36 @@ def search_images(query, rn=20):
 
 def pick_image(items, product):
     name = (product.get("name") or "").strip()
-    dev = (product.get("developer") or "").strip()
+    tokens = name_tokens(product)
 
-    # 关键词：产品名拆出的英文/中文 token（长度 >= 2）
-    tokens = [t for t in re.split(r"[\s\-_/×|（）()、，,]+", name) if len(t) >= 2]
-    brand_tokens = [t for t in re.split(r"[\s×/]+", dev) if len(t) >= 2]
-    keywords = tokens + brand_tokens
+    site_host = ""
+    try:
+        from urllib.parse import urlparse
+        site_host = urlparse(product.get("website") or "").netloc.lower()
+    except Exception:
+        pass
 
     def score(it):
         title = (it.get("fromPageTitleEnc") or "").lower()
         host = (it.get("fromURLHost") or "").lower()
         if any(w in title or w in host for w in BAD_WORDS):
             return -10
+        if any(w in title for w in TITLE_BAD):
+            return -10
         s = 0
-        for kw in keywords:
-            if kw.lower() in title:
+        for kw in tokens:
+            if kw in title:
                 s += 2
-        # 名字全称命中优先
         if name.lower() and name.lower() in title:
             s += 3
-        # 来源域名：专业媒体/官网加分，UGC/电商重降，聚合平台中降
         if host and any(h in host for h in BAD_HOSTS):
             s -= 6
         elif host and any(h in host for h in GOOD_HOSTS):
             s += 3
         elif host and any(h in host for h in MEH_HOSTS):
             s -= 2
-        # 命中产品官网域名额外加分
-        site_host = ""
-        try:
-            from urllib.parse import urlparse
-            site_host = urlparse(product.get("website") or "").netloc.lower()
-        except Exception:
-            pass
         if site_host and host and site_host in host:
             s += 4
-        # 尺寸与比例：卡片为 16:9 裁剪，横图更友好；太小或无尺寸信息略降
         try:
             w = int(it.get("width") or 0)
             h = int(it.get("height") or 0)
@@ -127,17 +263,35 @@ def pick_image(items, product):
         if not url.startswith("http"):
             continue
         if "img" not in url and "baidu" not in url:
-            # 也接受其他来源的直接图片 URL
             if not re.search(r"\.(jpg|jpeg|png|webp)", url, re.I):
                 continue
-        scored.append((score(it), url, it.get("fromPageTitleEnc", "")))
+        scored.append((score(it), url))
     if not scored:
         return ""
     scored.sort(key=lambda x: x[0], reverse=True)
-    best = scored[0]
-    if best[0] < 0:
-        return ""
-    return best[1]
+    for s, url in scored[:3]:
+        if s >= 0 and img_ok(url):
+            return url
+    return ""
+
+
+def find_cover(p):
+    # 1) 官网优先
+    url = pick_website_image(p)
+    if url:
+        return url, "官网"
+    name = p.get("name", "")
+    dev = (p.get("developer") or "").strip()
+    query = f"{name} {dev}".strip() if dev and dev.lower() not in name.lower() else name
+    try:
+        items = search_images(query)
+        url = pick_image(items, p)
+        if not url:
+            items = search_images(name)
+            url = pick_image(items, p)
+    except Exception:
+        url = ""
+    return url, "百度"
 
 
 def main():
@@ -145,9 +299,14 @@ def main():
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
     force = "--force" in sys.argv
+    product_kw = None
+    if "--product" in sys.argv:
+        product_kw = sys.argv[sys.argv.index("--product") + 1].lower()
 
     products = json.load(open(PRODUCTS_PATH, encoding="utf-8"))
     todo = [p for p in products if force or not (p.get("cover") or "").startswith("http")]
+    if product_kw:
+        todo = [p for p in todo if product_kw in (p.get("name") or "").lower()]
     if limit:
         todo = todo[:limit]
     print(f"待补封面 {len(todo)} 个")
@@ -155,20 +314,12 @@ def main():
     ok, fail = 0, 0
     for i, p in enumerate(todo, 1):
         name = p.get("name", "")
-        dev = (p.get("developer") or "").strip()
-        # 查询词：产品名 + 品牌（如果产品名里没包含品牌）
-        query = f"{name} {dev}".strip() if dev and dev.lower() not in name.lower() else name
         try:
-            items = search_images(query)
-            url = pick_image(items, p)
-            if not url:
-                # 兜底：仅用产品名再搜一次
-                items = search_images(name)
-                url = pick_image(items, p)
+            url, src = find_cover(p)
             if url:
                 p["cover"] = url
                 ok += 1
-                print(f"  [{i}/{len(todo)}] {name} → {url[:80]}")
+                print(f"  [{i}/{len(todo)}] {name} → [{src}] {url[:85]}")
             else:
                 fail += 1
                 print(f"  [{i}/{len(todo)}] {name} 未找到")

@@ -34,10 +34,16 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PRODUCTS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "products.json")
 NEWS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "news.json")
 META_PATH = os.path.join(BASE_DIR, "..", "src", "data", "meta.json")
+SEEN_LINKS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "seen_links.json")
 
 # ---------------- 数据源 ----------------
 
+# Google News RSS 构造（也用于 site: 搜索替代失效的官方 RSS）
+def _gn(query, hl="en-US", gl="US", ceid="US:en"):
+    return f"https://news.google.com/rss/search?q={quote(query)}&hl={hl}&gl={gl}&ceid={ceid}"
+
 # 核心媒体 RSS（轨道 A：全量抓后筛）
+# 注：36氪、机器之心的官方 RSS 已失效（返回 HTML），改用 Google News 的 site: 搜索
 MEDIA_RSS = [
     ("The Verge", "https://www.theverge.com/rss/index.xml"),
     ("TechCrunch", "https://techcrunch.com/feed/"),
@@ -48,15 +54,23 @@ MEDIA_RSS = [
     ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index"),
     ("CNET", "https://www.cnet.com/rss/news/"),
     ("Digital Trends", "https://www.digitaltrends.com/feed/"),
-    ("36氪", "https://36kr.com/feed"),
+    ("36氪", _gn("site:36kr.com AI 硬件 OR 智能眼镜 OR AI 耳机", "zh-CN", "CN", "CN:zh-Hans")),
     ("爱范儿", "https://www.ifanr.com/feed"),
     ("量子位", "https://www.qbitai.com/feed"),
-    ("机器之心", "https://www.jiqizhixin.com/rss"),
+    ("机器之心", _gn("site:jiqizhixin.com AI 硬件 OR 具身智能 OR 可穿戴", "zh-CN", "CN", "CN:zh-Hans")),
+    ("IT之家", "https://www.ithome.com/rss/"),
+    ("雷峰网", "https://www.leiphone.com/feed"),
+    ("钛媒体", "https://www.tmtpost.com/rss.xml"),
+    ("少数派", "https://sspai.com/feed"),
+    ("9to5Google", "https://9to5google.com/feed/"),
+    ("TechRadar", "https://www.techradar.com/feeds.xml"),
+    ("Tom's Guide", "https://www.tomsguide.com/feeds.xml"),
+    ("Android Authority", "https://www.androidauthority.com/feed/"),
+    ("Android Central", "https://www.androidcentral.com/feeds.xml"),
+    ("MacRumors", "https://feeds.macrumors.com/MacRumors-All"),
+    ("ZDNet", "https://www.zdnet.com/news/rss.xml"),
+    ("极客公园", _gn("site:geekpark.net AI 硬件 OR AI 眼镜 OR AI 耳机", "zh-CN", "CN", "CN:zh-Hans")),
 ]
-
-# Google News 宽关键词（轨道 A：发现新产品）
-def _gn(query, hl="en-US", gl="US", ceid="US:en"):
-    return f"https://news.google.com/rss/search?q={quote(query)}&hl={hl}&gl={gl}&ceid={ceid}"
 
 DISCOVERY_QUERIES = [
     ("AI hardware", "en-US", "US", "US:en"),
@@ -70,12 +84,27 @@ DISCOVERY_QUERIES = [
     ("智能戒指", "zh-CN", "CN", "CN:zh-Hans"),
     ("AI 机器人", "zh-CN", "CN", "CN:zh-Hans"),
     ("AI 硬件", "zh-CN", "CN", "CN:zh-Hans"),
+    ("AI recorder", "en-US", "US", "US:en"),
+    ("AI translator", "en-US", "US", "US:en"),
+    ("AI toy", "en-US", "US", "US:en"),
+    ("AI pendant", "en-US", "US", "US:en"),
+    ("AI 录音", "zh-CN", "CN", "CN:zh-Hans"),
+    ("AI 翻译机", "zh-CN", "CN", "CN:zh-Hans"),
+    ("AI 玩具", "zh-CN", "CN", "CN:zh-Hans"),
+    ("AI 陪伴", "zh-CN", "CN", "CN:zh-Hans"),
 ]
 
 # 众筹平台（轨道 A：概念/新产品）
+# 注意：Kickstarter 官方 RSS 已被 Cloudflare 拦截（403），改用 Google News 的 site: 搜索
 CROWDFUNDING_RSS = [
-    ("Kickstarter AI", "https://www.kickstarter.com/discover/advanced.rss?term=AI&sort=newest"),
-    ("Kickstarter Tech", "https://www.kickstarter.com/discover/advanced.rss?category_id=52&sort=newest"),
+    ("Kickstarter", _gn("site:kickstarter.com AI glasses when:180d", "en-US", "US", "US:en")),
+    ("Kickstarter", _gn("site:kickstarter.com AI ring when:180d", "en-US", "US", "US:en")),
+    ("Kickstarter", _gn("site:kickstarter.com AI robot when:180d", "en-US", "US", "US:en")),
+    ("Kickstarter", _gn("site:kickstarter.com AI translator when:180d", "en-US", "US", "US:en")),
+    ("Kickstarter", _gn("site:kickstarter.com AI recorder when:180d", "en-US", "US", "US:en")),
+    ("Kickstarter", _gn("site:kickstarter.com AI earbuds when:180d", "en-US", "US", "US:en")),
+    ("Kickstarter", _gn("site:kickstarter.com AI wearable when:180d", "en-US", "US", "US:en")),
+    ("Indiegogo", _gn("site:indiegogo.com AI glasses OR wearable OR robot when:180d", "en-US", "US", "US:en")),
 ]
 
 AI_TERMS = ["ai", "artificial intelligence", "smart", "intelligent", "gpt", "llm", "大模型", "智能", "智慧"]
@@ -94,10 +123,15 @@ DISCOVER_SYSTEM = (
     "消费级 AI 硬件指：AI 眼镜、AI 耳机、智能戒指、AI 录音笔/转录设备、AI 翻译设备、"
     "AI 挂件/随身助手、AI 陪伴机器人、AI 玩具/教育、AI 手表/手环、AI 音箱等。\n"
     "明确排除：汽车/自动驾驶、纯软件/大模型、传统手机/PC/平板、芯片、服务器、"
-    "VR/MR 头显（Apple Vision Pro、Meta Quest 等）。\n"
-    "重要：必须是「具体产品」——有明确的品牌/厂商和具体名称。"
+    "VR/MR 头显（Apple Vision Pro、Meta Quest 等）、"
+    "没有 AI 功能的纯 AR 观影/投屏眼镜（BirdBath 巨幕眼镜，如 XREAL Air、Rokid Max、雷鸟 Air、魅族 StarV View）、"
+    "普通蓝牙耳机、普通智能手表。\n"
+    "硬标准：产品必须真的具备 AI 能力（接入大模型/语音助手、摄像头多模态识别、AI 转写翻译、AI 健康/教练、AI 陪伴等）。\n"
+    "重要：必须是「具体产品」——有明确的品牌/厂商和具体型号/系列名（如「钉钉 DingTalk A1」「Ray-Ban Meta 智能眼镜」），"
+    "不能用「XX 公司 AI 助理硬件」「XX 智能眼镜」这类描述性叫法；新闻没给出具体产品型号就 relevant=false。"
     "如果新闻只是泛泛讨论一类产品（如「AI 陪伴机器人兴起」「AI 录音耳机盘点」）"
     "而没有具体品牌和产品名，relevant 应为 false。\n"
+    "价格、发布日期只能提取新闻中明确提到的信息，禁止凭记忆编造，未提及就留空。\n"
     "只输出 JSON（不要 markdown 代码块、不要解释），格式：\n"
     '{"relevant": true/false, "name": "产品名", "model": "型号/版本（无明显型号则填产品名）", '
     '"developer": "开发者/公司", "developer_type": "platform|consumer|venture|indie", '
@@ -156,6 +190,9 @@ BACKFILL_SYSTEM = (
     "developer_type：platform=模型/平台大厂(OpenAI/字节/百度/阿里/Google/讯飞/Meta)，"
     "consumer=消费电子/硬件厂商(苹果/三星/小米/华为/索尼/Anker/韶音/漫步者)，"
     "venture=AI明星创业公司(知名创始人/大额融资)，indie=独立新锐/众筹起家。\n"
+    "硬标准：只列「具备明确 AI 能力」的产品（接入大模型/语音助手/摄像头多模态识别/AI 转写翻译/AI 健康/陪伴等）；"
+    "排除纯 AR 观影/投屏眼镜（如雷鸟 Air、XREAL Air、Rokid Max、魅族 StarV View）、普通蓝牙耳机、普通智能手表、VR 头显。\n"
+    "产品名必须具体到型号/系列名，不要泛称；价格与日期不确定就留空，不要编造。\n"
     "只列真实存在的、知名的产品，不要编造。"
 )
 
@@ -196,7 +233,7 @@ VALID_PRODUCT_TYPES = {
 VALID_DEVELOPER_TYPES = {"platform", "consumer", "venture", "indie"}
 
 
-def validate_product(name, developer, product_type, developer_type):
+def validate_product(name, developer, product_type, developer_type, summary=""):
     """校验产品是否可信的具体产品，返回 (ok, reason)"""
     name = (name or "").strip()
     developer = (developer or "").strip()
@@ -207,11 +244,20 @@ def validate_product(name, developer, product_type, developer_type):
     low = name.lower()
     if any(w in low for w in RUMOR_HINTS):
         return False, "传闻"
+    # 2.5 非 AI 硬件：纯 AR 观影/投屏眼镜、VR/MR 头显
+    if re.search(r"观影|巨幕|投屏|头显|birdbath|vision\s*pro|quest|虚拟现实|(?<![a-z])vr(?![a-z])|(?<![a-z])mr(?![a-z])", low):
+        return False, "非 AI 硬件（AR/VR 观影类）"
+    # 2.5b 描述里只有观影/投屏、提不到任何 AI 能力
+    if summary and re.search(r"观影|巨幕|投屏", summary) and not re.search(
+            r"AI|智能|语音|助手|模型|翻译|识别", summary, re.I):
+        return False, "非 AI 硬件（观影/投屏类）"
+    # 2.6 描述性泛称名：以「硬件/设备/产品/方案」结尾（如「钉钉AI助理硬件」）
+    if re.search(r"(硬件|设备|产品|方案)$", name):
+        return False, "泛称（描述性名称）"
     # 3. 无品牌（developer 是"未知/未披露"等）
     if any(w in developer for w in ("未知", "未披露", "Unknown", "未提及")):
         return False, "无品牌"
-    # 4. 泛称：name 去掉品牌词后只剩品类词
-    #    如果 name 本身就是一个纯品类词（如"智能眼镜"），是泛称
+    # 4. 泛称：name 去掉品类词后只剩品牌名本身 / 纯品类词
     stripped = name
     for w in GENERIC_CATEGORY_HINTS:
         stripped = stripped.lower().replace(w, "")
@@ -219,12 +265,48 @@ def validate_product(name, developer, product_type, developer_type):
     stripped = re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]", "", stripped)
     if len(stripped) <= 1:
         return False, "泛称（纯品类词）"
+    if stripped and stripped in normalize(developer):
+        return False, "泛称（品牌+品类）"
     # 5. 字段合法性
     if product_type not in VALID_PRODUCT_TYPES:
         return False, f"非法产品类型 {product_type}"
     if developer_type not in VALID_DEVELOPER_TYPES:
         return False, f"非法开发者类型 {developer_type}"
     return True, ""
+
+
+# 同款判定的「差异词」集合：两个名字去掉品牌后只差这些词 → 视为同一产品
+GENERIC_DIFF_WORDS = {
+    "智能", "ai", "smart", "眼镜", "耳机", "戒指", "手表", "手环", "挂件", "吊坠",
+    "翻译机", "录音笔", "机器人", "玩具", "音箱", "glasses", "earbuds", "ring",
+    "watch", "band", "pendant", "translator", "robot", "toy", "speaker", "科大",
+}
+
+
+def find_duplicate_product(name, developer, product_type, products):
+    """在现有产品里找疑似同款（同产品不同写法），返回已有产品；没有返回 None"""
+    n = normalize(name)
+    devn = normalize(developer)
+    cand = n.replace(devn, "") if devn else n
+    if not cand:
+        cand = n
+    for p in products:
+        if p.get("productType") != product_type:
+            continue
+        pn = normalize(p.get("name", ""))
+        if n == pn:
+            return p
+        pdev = normalize(p.get("developer", ""))
+        c2 = pn.replace(pdev, "") if pdev else pn
+        if not c2:
+            c2 = pn
+        if cand == c2:
+            return p
+        if cand and c2 and (cand in c2 or c2 in cand):
+            diff = c2.replace(cand, "", 1) if cand in c2 else cand.replace(c2, "", 1)
+            if diff in GENERIC_DIFF_WORDS:
+                return p
+    return None
 
 
 def clean_date(entry):
@@ -301,22 +383,47 @@ def fetch_entries(rss_sources, per_source=8):
 
 def discover_products(products, news, seen_models, product_slugs, dry_run):
     existing_urls = {n.get("url", "") for n in news}
+    # 已处理过的链接（避免近 1 年查询每轮重复调 DeepSeek）
+    try:
+        seen_links = set(json.load(open(SEEN_LINKS_PATH, encoding="utf-8")))
+    except Exception:
+        seen_links = set()
+    existing_urls |= seen_links
 
-    # 数据源：媒体 RSS + Google News 宽关键词 + 众筹
+    # 数据源：媒体 RSS + Google News 宽关键词（最新 + 近 1 年）+ 众筹
     sources = list(MEDIA_RSS)
     for name, hl, gl, ceid in DISCOVERY_QUERIES:
         sources.append((f"GN:{name}", _gn(name, hl, gl, ceid)))
+        sources.append((f"GN:{name} 1y", _gn(f"{name} when:1y", hl, gl, ceid)))
     sources += CROWDFUNDING_RSS
 
-    entries = fetch_entries(sources, per_source=8)
-    candidates = [
+    entries = fetch_entries(sources, per_source=25)
+    all_cands = [
         e for e in entries
         if e["link"] not in existing_urls and is_ai_hardware(e["title"], e["summary"])
     ]
-    print(f"[轨道A] 候选新产品新闻：{len(candidates)} 条")
+    # 众筹条目优先保留（否则会被媒体新闻占满 30 条上限挤掉）
+    crowd, others = [], []
+    for e in all_cands:
+        if e["source"].lower().startswith(("kickstarter", "indiegogo")):
+            crowd.append(e)
+        else:
+            others.append(e)
+    candidates = crowd[:25] + others[:75]
+    # 同一条目可能被多个查询命中，按标题去重
+    seen_titles = set()
+    uniq = []
+    for e in candidates:
+        tk = (e["title"] or "").strip().lower()
+        if tk in seen_titles:
+            continue
+        seen_titles.add(tk)
+        uniq.append(e)
+    candidates = uniq
+    print(f"[轨道A] 候选新产品新闻：{len(all_cands)} 条（众筹 {len(crowd)} 条，取 {len(candidates)} 条分析）")
 
     new_products = []
-    for c in candidates[:30]:
+    for c in candidates:
         try:
             user = (
                 f"新闻来源：{c['source']}\n标题：{c['title']}\n摘要：{c['summary']}\n"
@@ -331,9 +438,13 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
 
             name = data.get("name", "")
             developer = data.get("developer", "")
-            ok, reason = validate_product(name, developer, data.get("product_type", "other"), data.get("developer_type", "indie"))
+            ok, reason = validate_product(name, developer, data.get("product_type", "other"), data.get("developer_type", "indie"), data.get("summary", ""))
             if not ok:
                 print(f"  [跳过] {reason}：{name}")
+                continue
+            dup = find_duplicate_product(name, developer, data.get("product_type", "other"), products + new_products)
+            if dup:
+                print(f"  [跳过] 疑似重复：{name} ≈ {dup['name']}")
                 continue
             key = normalize(name)
             if key in seen_models:
@@ -368,6 +479,12 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
             print(f"  [新产品] {name}（{product['productType']} / {product['developerType']} / {price}）")
         except Exception as e:
             print(f"  [warn] 处理失败 {c['title'][:40]}: {e}")
+
+    seen_links.update(c["link"] for c in candidates)
+    if not dry_run:
+        os.makedirs(os.path.dirname(SEEN_LINKS_PATH), exist_ok=True)
+        json.dump(sorted(seen_links), open(SEEN_LINKS_PATH, "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
 
     return new_products
 
@@ -657,8 +774,11 @@ def backfill_products(products, seen_models, product_slugs, dry_run):
             for item in items:
                 name = (item.get("name") or "").strip()
                 developer = (item.get("developer") or "").strip()
-                ok, reason = validate_product(name, developer, item.get("product_type", cat_key), item.get("developer_type", "indie"))
+                ok, reason = validate_product(name, developer, item.get("product_type", cat_key), item.get("developer_type", "indie"), item.get("summary", ""))
                 if not ok:
+                    continue
+                dup = find_duplicate_product(name, developer, item.get("product_type", cat_key), products + new_products)
+                if dup:
                     continue
                 key = normalize(name)
                 if key in seen_models:

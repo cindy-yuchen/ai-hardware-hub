@@ -475,7 +475,7 @@
     "date": "2026-12-15",
     "source": "Android Police",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONG9uYXAtdm5kU2duTmQyZDJxTW5ZOWdBVkJqMzF6NVZta1NxRzlmSUEzb0dVQzJybHJZb3NxaTR0dkE5QUx0NUhUWjNqMWNtX0RoNno5TFdzVGxOMDBYWlFZQ0hVMlp3QnlGa2VqX01KN3R0dU5CQThWeW5obnoxYmxnVlV5WWNraUI0b3ZWdw?oc=5",
-    "product": "ray-ban-meta-smart-glasses",
+    "product": "rayban-meta",
     "type": "舆论",
     "summary": "Android Police报道称智能眼镜整体价格下行，Meta Ray-Ban第二代智能眼镜价格已降至284美元。"
   },
@@ -1100,16 +1100,6 @@
     "summary": "Men's Fitness 报道 Oakley 推出内置眼平视角摄像头的运动太阳镜，即 Oakley Meta Vanguard 智能眼镜。"
   },
   {
-    "id": "n-847f3303d5",
-    "title": "Snap 将于 12 月 3 日发售 SPECS AR 眼镜，售价 2,195 美元",
-    "date": "2026-12-05",
-    "source": "shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWNZVzNZM1ZnbVBHYTMtOVU4aHFXd0Z1bWJUUVVTM09EVlVkdmpnRGcxNE43bkJHWmtadmVlbDVQLWFlaklMOGo4MW5LUzVuc2dELVFQMnp3cnVzQllKZlZkR0ZfQkZIMDYyOFFWR2RGSFRQLVNVR1RVWTktZG5rODhNQ3F3OVVPOVRNRG9zaw?oc=5",
-    "product": "snap-spectacles-5",
-    "type": "发布",
-    "summary": "Snap 宣布其 SPECS AR 眼镜将于 12 月 3 日上市，售价 2,195 美元。"
-  },
-  {
     "id": "n-2fe6d43527",
     "title": "Guardforce AI 签署协议认购 Leyo 60% 股权，并完成 Muyan AI 陪伴机器人原型",
     "date": "2026-12-04",
@@ -1198,16 +1188,6 @@
     "product": "plaud-one",
     "type": "评测",
     "summary": "Forbes 上手体验 Plaud One 录音笔，称其功能多样，兼具 AI 智能与通话录制能力。"
-  },
-  {
-    "id": "n-2ec5b68f24",
-    "title": "评测：Snap 的 AR 眼镜让人提前一窥计算的未来",
-    "date": "2026-12-03",
-    "source": "9to5Mac",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZUmpsNnU2RU80MENCbzBhRnlwUkhfUTlfZlNvdm02V0l0Y2kyUVFmNEt4ZE44QWp3MzhuNTlzSkhuMGVwaERxdTBPTk9qMWtHM1FXN1I2NjUxWEM5S0RZWGFXRlNjSWFVaWZpcTlvYV9OVkJmLTJnQQ?oc=5",
-    "product": "snap-spectacles-5",
-    "type": "评测",
-    "summary": "9to5Mac 对 Snap 的 AR 眼镜进行评测，认为它令人信服地展示了计算的未来。"
   },
   {
     "id": "n-3beafe56a4",
@@ -1470,16 +1450,6 @@
     "summary": "Lifehacker 评测了 Pebble 的记笔记戒指，称赞其设计简洁、使用体验出色。"
   },
   {
-    "id": "n-3dc4015334",
-    "title": "Rokid AR 眼镜黑五促销，最高优惠 250 美元",
-    "date": "2026-11-19",
-    "source": "Yahoo Tech",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFFKczR5a1UybzE3aGo2dWoza01Ea0xscnB5OHptV1VtaUFHLTRtRVp4cmZzTHVnblhEdGttNmMxNFJvZVVvMnNhLU1SNy16N3JDdjRnUENyOTZ2Z0ZMRkV2TktUVFN0S0tnQ2NzV01RNU10d3BDeWpfUTNST3phb1VfbHFKa2s?oc=5",
-    "product": "rokid-max-2",
-    "type": "舆论",
-    "summary": "Yahoo Tech 报道 Rokid AR 眼镜在黑五期间最高可享 250 美元折扣。"
-  },
-  {
     "id": "n-a920059ec1",
     "title": "Pebble Index 01 AI 戒指评测：当单一功能成为产品本身",
     "date": "2026-11-19",
@@ -1495,7 +1465,7 @@
     "date": "2026-11-19",
     "source": "Quasa.io",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWVteFFPX2Y3S3NNWkJJUGZCV0dTVHd5dmR1VmNFNXlSNmd2Q25OVU5zSXZaT2RNVDV6NDdtb1A1Y2VfTDlrR2x3YTI1cFlna3p6eGJSRklBTVQ5dk1UeVBJT0dWeWdJdktQTElwNmJYRHJ5dmRqb0k0dXpicGJfSmQ4UWdGd1ZlWFBGak82MWxmMmJyUjlGTmdOV1NCRVk?oc=5",
-    "product": "omi-3afecd",
+    "product": "omi",
     "type": "评测",
     "summary": "Quasa.io 介绍了 Omi AI 可穿戴设备，其具备 AI 笔记、可搜索的对话记忆和任务提取功能。"
   },
@@ -1538,16 +1508,6 @@
     "product": "looki-l1",
     "type": "评测",
     "summary": "The Tech Buzz 发布 Looki L1 AI 相机的评测文章，评估其是否值得购买。"
-  },
-  {
-    "id": "n-17fec0195f",
-    "title": "Snap 承诺今秋交付 Spectacles，但售价 2195 美元的眼镜仍无发货日期",
-    "date": "2026-11-17",
-    "source": "TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0tHcjh0a1dQeGlXUzhRT1Y3TDJzbkdYMnhuTjg4N1Y3YmNJb053dG42d3pPVElGQkpoTnkwY2F5Y19zcldVMnhYUzVIX25lSHRYcXE3NndNNW96TVY0VExzRUptNHQ4dElHZjlRWURrMFQzSzRja0luandoRWZZTkFRR1F6UHE1emJuMEp0WUlZVlJ4elByUWRrcDI1QUdEdHRobEYyeFNOYjdIZG5MRWJmQndHcFU?oc=5",
-    "product": "snap-spectacles-5",
-    "type": "舆论",
-    "summary": "Snap 曾承诺今秋推出 Spectacles，但距离秋季结束仅剩五周，售价 2195 美元的眼镜仍无发货日期。"
   },
   {
     "id": "n-7697636086",
@@ -1730,16 +1690,6 @@
     "summary": "Amazfit Helio Ring 在发布约10个月后获得一次规模较大的固件更新。"
   },
   {
-    "id": "n-91dbe09d64",
-    "title": "雷鸟创新一年内完成三轮融资，D++轮再获联通创投加注",
-    "date": "2026-10-30",
-    "source": "亿邦动力",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pVlluTlhlQXZYYWpUOUYxMG5ORU80MmtDeWZXREg0MjFnSm9FVm05Tnp2OGotOThNdkNZeUF3WFdLSWNIcXpvU1EzSUZhLW15XzV2TGNR?oc=5",
-    "product": "air-3",
-    "type": "融资",
-    "summary": "雷鸟创新在一年内完成三轮融资，D++轮再获联通创投投资，公司为雷鸟 Air 3 的母公司。"
-  },
-  {
     "id": "n-86bcc3d803",
     "title": "华为FreeClip 2与苹果AirPods 4对比？五款耳机实测选购建议",
     "date": "2026-10-30",
@@ -1855,7 +1805,7 @@
     "date": "2026-10-21",
     "source": "PR Newswire",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT0ZkaFBXMXVtb3daMzhhMWh6QTlxQnZ1SkFjNXFmbENoT0hpUGx6a0xvS09kWU8tblkyS1hkSVBsRWU5QzhqZFQ4aWxORVp6U0JDcWlkTnVPVmRhZjNnTTFMU3B0SWZtMlI2M2Jadl9qQjh5QnhPdi1tT2U4aE9qZzRRc0xqUWx0QndWZ24zNm96WDBERUJCYU1uSVBUM1M1NW9ZREhOdlFrTmQ0SWZkcnByVWRrWnl6WGpuQmYtRFg5UjU0TU05VmJSa0lSdjlwRHljZkhMMUZYS05xdU1JaHF5TTdBM3l6?oc=5",
-    "product": "timekettle-x1-920644",
+    "product": "timekettle-x1",
     "type": "更新",
     "summary": "Timekettle 宣布 X1 会议实时翻译功能新增自定义术语支持，以提升专业场景下的翻译准确度。"
   },
@@ -1908,26 +1858,6 @@
     "product": "eilik",
     "type": "舆论",
     "summary": "Cybernews 报道称，Energize Lab 的 Eilik AI 机器人存在安全漏洞，导致 830 万条聊天记录暴露，并可能被劫持。"
-  },
-  {
-    "id": "n-ff2438fa14",
-    "title": "我每天通勤都戴XR眼镜——为什么Xreal最新款成了我的新主力",
-    "date": "2026-10-15",
-    "source": "ZDNET",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVTlJd0xNYXluZllnN2dWS2tadEVxR2dVc2dMb3hJSzVhQmZVLWpDVVhvZDRYbFFzNl9QaEkxWnhleHlta25MMGI0TTFfTmNDZHZUelFpY002Zm02WG5WSw?oc=5",
-    "product": "xreal-one",
-    "type": "评测",
-    "summary": "ZDNET编辑分享日常通勤佩戴Xreal最新XR眼镜的体验，称其已成为自己的主力设备。"
-  },
-  {
-    "id": "n-ff2438fa14",
-    "title": "我每天通勤都戴XR眼镜——为什么Xreal最新款成了我的新主力",
-    "date": "2026-10-15",
-    "source": "ZDNET",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVTlJd0xNYXluZllnN2dWS2tadEVxR2dVc2dMb3hJSzVhQmZVLWpDVVhvZDRYbFFzNl9QaEkxWnhleHlta25MMGI0TTFfTmNDZHZUelFpY002Zm02WG5WSw?oc=5",
-    "product": "xreal-one-pro",
-    "type": "评测",
-    "summary": "ZDNET编辑分享日常通勤佩戴XR眼镜的体验，称Xreal最新款产品已成为其主力设备。"
   },
   {
     "id": "n-17ccf96d95",
@@ -1985,7 +1915,7 @@
     "date": "2026-10-06",
     "source": "TechRepublic",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLURTZ1JMaXNlbGRtN3JHRzFPQlZqSEpNNnlwTDRUa2NXTndrckZqVHJSZ1lUMU5KZ0Z5bWYxaXJMYk13LU5XMDlvSnJVMzNwemFXbm80dVQtQ2Z6NG1oM0pRSkMtZDd0NENzc216c2VuZ3c5ZjBpdGN6Y1F1WjRJc1JB?oc=5",
-    "product": "omi-3afecd",
+    "product": "omi",
     "type": "评测",
     "summary": "TechRepublic评选2026年最佳可穿戴AI笔记工具，Omi（Based Hardware）入选榜单。"
   },
@@ -2130,16 +2060,6 @@
     "summary": "搜狐发布六大品牌翻译设备横评对比，涉及讯飞翻译机 4.0 等产品的选购推荐。"
   },
   {
-    "id": "n-1da533deb8",
-    "title": "出国旅游翻译设备推荐：六大品牌横评对比",
-    "date": "2026-09-15",
-    "source": "Sohu",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaYXdlN1BhR3B5ejlPNTEyNEpRclUyay10TExPOGZEMlJvUzF0ME1RRnRrV0dxN29vUzZqTnpvUWRaTzM1MG92NDJCdmhob1R2Y3JN?oc=5",
-    "product": "t1",
-    "type": "评测",
-    "summary": "搜狐发布六大翻译设备品牌横评对比，涉及时空壶 T1 等产品的选购推荐。"
-  },
-  {
     "id": "n-9b79daf9f0",
     "title": "Nicobo 机器人伴侣：不只是工具，更不只是玩具",
     "date": "2026-09-15",
@@ -2181,16 +2101,6 @@
   },
   {
     "id": "n-3aec30259a",
-    "title": "劳动节促销：Vasco 翻译机全线九折",
-    "date": "2026-09-08",
-    "source": "CNET",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FZVo4eTI1dXFLbUFnWEZxaGpNLWJ6MXdEMzRZU2ZnOUlvbTVDVWlFT09UN2Z5ZEg3cTlnMFNLYjRjV2xwM0psOUZQbHcyVXdKaWVJWndybVRWTnJMcmxPWGdndUZYblc2S2FFMUZmMm0?oc=5",
-    "product": "vasco-translator-q1",
-    "type": "舆论",
-    "summary": "CNET 报道 Vasco 翻译机在劳动节期间推出九折优惠促销活动。"
-  },
-  {
-    "id": "n-3aec30259a",
     "title": "劳动节促销：Vasco 翻译设备限时九折",
     "date": "2026-09-08",
     "source": "CNET",
@@ -2198,16 +2108,6 @@
     "product": "vasco-translator-e1",
     "type": "舆论",
     "summary": "CNET 报道 Vasco 翻译设备在劳动节期间享受 10% 折扣促销。"
-  },
-  {
-    "id": "n-8da5d08b3b",
-    "title": "Vasco Electronics 为 Vasco Translator Q1 增加自动语言检测功能",
-    "date": "2026-09-03",
-    "source": "Police Magazine",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnhRU1dKazBWaVJXX2ZfRjVxZVF1SVZpSzRWUklwNlE3blhmbTF2VHgxdjVGaXZXY2NmOTZheHcxeDk1N2plVlUzRWVxZ3RQOHl0REFMUDJ1WU5VQ1NCWVFTeDVUWS1vcDhMNFZmLTB0MWNPRTJKc05uWF94ZE90T2d0U0VfQmhBcG9XYW04bktCdV9VSFZsYlRZUWowN3pESGdic3BielQ?oc=5",
-    "product": "vasco-translator-q1",
-    "type": "更新",
-    "summary": "Vasco Electronics 宣布为 Vasco Translator Q1 翻译机新增自动语言检测功能。"
   },
   {
     "id": "n-1c7ad6242c",
@@ -2270,16 +2170,6 @@
     "summary": "WorkBuddy 已落地魅族 MYVU 智能眼镜，AI 应用场景从手机、电脑扩展至眼镜等更多终端。"
   },
   {
-    "id": "n-b53c2ebdeb",
-    "title": "Travel + Leisure 实测六款翻译设备：四款准确度最高",
-    "date": "2026-09-01",
-    "source": "Travel + Leisure",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmbjRZb0R5QndJTEdlX1Vvdy1HYk9kQ3ViYVRYT0FnRUxYQThmVUllSnN4bjNuTl90WUp0OTF0UWRNQmlFd043cFdhYjJKbWtLVmlxUWR4MTFvRTczcjdvN0ZDSGVHRWNVYXNjeA?oc=5",
-    "product": "vasco-translator-v4",
-    "type": "评测",
-    "summary": "Travel + Leisure 用 8 种语言实测六款翻译设备，其中四款准确度最高，Vasco Translator V4 位列其中。"
-  },
-  {
     "id": "n-d16a4ea83c",
     "title": "韶音发布首款AI耳机OpenFit 2 AI，携手千问大模型打造「耳边生产力」",
     "date": "2026-08-31",
@@ -2295,7 +2185,7 @@
     "date": "2026-08-30",
     "source": "CSDN博客",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KdTZzd2JSbWtRRW1wdXNqTTJwd29zaUhibWhsZFJOTGdyWmt3ZF9PWUJkbmVLQ0daeXpUV0hUTEpyY0RpemFGNkRJRy1jSEc3czE5TVRJVlVSelpRRjdhNk84cEstZF9sRjMw?oc=5",
-    "product": "plaud-notepin-145ef7",
+    "product": "plaud-notepin",
     "type": "舆论",
     "summary": "文章讨论Plaud从录音卡产品扩展到耳机形态硬件，在累计200万台硬件销量背景下，分析其AI软件体验能否帮助其打开耳机市场。"
   },
@@ -2305,7 +2195,7 @@
     "date": "2026-08-29",
     "source": "36Kr",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1id0dCQm5hSlVRMzBPQmtwNzB6MjA1cUdRZXFwVjBuWktqTGRZbjM3ZWZNNXJhZ20xaUE3U2tBWGktVU41cFJJQ01HSkNNdw?oc=5",
-    "product": "plaud-notepin-145ef7",
+    "product": "plaud-notepin",
     "type": "发布",
     "summary": "Plaud 推出其首款 AI 耳机产品，报道指出该产品的核心价值并不在于耳机硬件本身。"
   },
@@ -2335,7 +2225,7 @@
     "date": "2026-08-26",
     "source": "Yahoo Finance Singapore",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenFRRXdfeTY5czhvcS1zNDhtekthMHhlWlNOYzJnb203U1NqRV95TjgxV2oyS0xic1czb3FvanhjQWJMS0FZSnpCa3dNalE3elB0OUVla3RSX2JpSlhlYm9qRjlGZ0ZIakJoTDdCYmNVY05fR0ZUNVp2VEZxZXFHZXYzZTNnb25RSDdF?oc=5",
-    "product": "timekettle-x1-920644",
+    "product": "timekettle-x1",
     "type": "更新",
     "summary": "Timekettle 对 X1 Meeting 进行功能更新，以支持更灵活的多语言商务沟通场景。"
   },
@@ -2415,7 +2305,7 @@
     "date": "2026-08-06",
     "source": "Android Authority",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzUzenhzdFR1LUNZM1NjN0tCUEdWSTlfLUpSWEJ5c1hKTGd3TFlBVHBHWTBXd0d6OXkwS245OXNTY3JDNmtwS1NnS0ZXUVU1X0psb0phZDMteXNFRWtLOUhsbmI1TlRLY2o2RHVFSkpZcDB5V0hfcFRBWlFZejZVdHdlanZmcHRoaEdz?oc=5",
-    "product": "timekettle-x1-920644",
+    "product": "timekettle-x1",
     "type": "评测",
     "summary": "Android Authority 分享 Timekettle X1 会议翻译中枢的长期使用体验，称出国旅行离不开它。"
   },
@@ -2490,16 +2380,6 @@
     "summary": "美国专利商标局文件显示，Amazfit Helio Ring 智能戒指将新增两枚全新传感器，其中包括 ECG 心电监测功能。"
   },
   {
-    "id": "n-372138c670",
-    "title": "跃然创新首款AIGC玩具BubblePal开售，售价399元",
-    "date": "2026-07-30",
-    "source": "雪球",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1NGtkQ21vOUk1c2hDVmV0d3hPZnNwT1Nla1g3cW9SM1hFc3JKalI3ZkQxbjRkS2xQUl9HejltRTVQdzczYlQ2RGZuZXZhUnRjRDhhUHlR?oc=5",
-    "product": "bubblepal-0d5228",
-    "type": "发布",
-    "summary": "跃然创新宣布其首款AIGC玩具BubblePal正式开售，定价399元。"
-  },
-  {
     "id": "n-7b47906880",
     "title": "Amazfit Helio Ring 评测：一款出人意料精准的指环式健身追踪器",
     "date": "2026-07-28",
@@ -2555,7 +2435,7 @@
     "date": "2026-07-22",
     "source": "雷峰网",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GSFRqWTFKQmJnVTBlNlJFNUQ3SzNBaG1raVpBeFdZeWUzR3dETF81Q3ZGaS1DZ2pKemdleUdKWkdNRVU2WGJKYTB2eWVSSkVrbm01NHZuT1NFSFZudHlOLWhkUWRNWUNnbzZ4SUhB?oc=5",
-    "product": "plaud-notepin-145ef7",
+    "product": "plaud-notepin",
     "type": "舆论",
     "summary": "雷峰网独家报道，Plaud 正在招募基带硬件工程师，外界解读其可能加码 AI 耳机产品线。"
   },
@@ -2650,16 +2530,6 @@
     "summary": "TechCrunch 发文对 RingConn Gen 3 智能戒指给出负面评价，劝退消费者购买，尽管认可其外观设计。"
   },
   {
-    "id": "n-5a621d5100",
-    "title": "网传联想关闭美国XR部门，后续聚焦消费级可穿戴AI产品",
-    "date": "2026-07-14",
-    "source": "QQ News",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFT3hBTGdaeU1HZkx6cjNsRmRscjNOM3laV1hzejdGZkdVRFBJeGNJbmdORGUxbnZvV2g0MHpNSVVaRllhc2NlZm1hLU5vZEdUZm43THpn?oc=5",
-    "product": "legion-glasses",
-    "type": "舆论",
-    "summary": "网传联想已关闭美国XR部门，未来将把重心转向面向消费市场的可穿戴AI产品，这涉及Legion Glasses等XR眼镜产品线的走向。"
-  },
-  {
     "id": "n-d6cfb18433",
     "title": "学习机集体冲高：万元旗舰、AI家教、高端竞争，暑期市场迎来新变化",
     "date": "2026-07-12",
@@ -2685,7 +2555,7 @@
     "date": "2026-07-10",
     "source": "SoundGuys",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wYkZGRmVNamZLVkhSUVBETjdpVDdjaWgxMzRFMm9VblFmeG45V2txNjRLNWMtbUNSUmF5ZkRwV2lRaDRkaTJSdU9VTDlHRkoxTVkyalZZeTFBdXg5YWZmUWhNTm9CQQ?oc=5",
-    "product": "timekettle-x1-920644",
+    "product": "timekettle-x1",
     "type": "评测",
     "summary": "SoundGuys 发布 Timekettle X1 会议翻译中枢的详细介绍与购买须知。"
   },
@@ -2738,16 +2608,6 @@
     "product": "product-a8b7d8",
     "type": "发布",
     "summary": "学而思推出全新培优AI家教与旗舰学习机T6系列，主打读懂每个孩子的学习节奏。"
-  },
-  {
-    "id": "n-85810074b7",
-    "title": "Rokid Max 2 评测：随时随地享受 215 英寸影院级 AR 眼镜",
-    "date": "2026-06-26",
-    "source": "Gearbrain",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fQVJkd1pESDEwU1ZzSzNLd0tPYS13MFJqVHM2YWZsa0pXazBOYnNyTUc0aXpscWp5enZRaWI1RkV6QlQxS19wQTFPREhLY25DQjlOU1F3Rk1FOTVZeEJPd2N6Sk1mM01aSjlTeG9sVURjSFFYUVNGcF85WdIBekFVX3lxTE1Sekk0NHBmQW5iQkJxNFFwajlMX25qN3h6MXFQT3EtWVVFc2VmLXp0TG5qQ3Bfem5MOXhtX3BmRmtTZ282VFJVZ1lwemN0dzJqQTh1eC1hVkVHODBYWW1IenVNc1RoT3h6eUxSMXQyTWMzcXhBVnVNWENB?oc=5",
-    "product": "rokid-max-2",
-    "type": "评测",
-    "summary": "Gearbrain 对 Rokid Max 2 AR 眼镜进行评测，称其可随时随地带来 215 英寸影院级观影体验。"
   },
   {
     "id": "n-31e70daaa5",
@@ -2835,7 +2695,7 @@
     "date": "2026-06-22",
     "source": "PR Newswire",
     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSFpFSl9QbkxDUVYtU1pFWS1BdEJHX1JnV3BKRTRFVHIzT3VGaFBUVmFoS09XUzFCYWViZEE2cTB2b0ZfcFAzU1h2ejd5eERta2FZUWI4djRoRVVwUHA4MlBUR2E0b0U3d2EyM1ZtYlpYLVZ0dDJfWGhrYU9tRWJCaGpmajVfSlRocl9oVkJUSnlrQ3FreFRvRXh2cDVMTEhOV1V2Y2hVXzlIVWljd3B5RzBXbkpqWk5XMDNrUEVOQVZnNko3azVzSVlpZmt0bmpfU1Fva3lTWGstTVFma1FvQ3ItSmNyNnpyUklNVmR6SUtlTVl2LVNaVnJDTUE3b2xIaVJRSHE2TUZZclJjMXFj?oc=5",
-    "product": "timekettle-x1-920644",
+    "product": "timekettle-x1",
     "type": "发布",
     "summary": "Timekettle 发布 X1 会议翻译中枢，支持最多 50 名参会者的实时 AI 翻译，面向全球会议场景。"
   },
@@ -3190,16 +3050,6 @@
     "summary": "搜狐网发布三星 Galaxy Buds 4 Pro 与 Galaxy Buds 3 Pro 的对比评测，分析哪些用户值得升级。"
   },
   {
-    "id": "n-989dd68094",
-    "title": "雷鸟创新2025年AR眼镜全球及中美市场销量第一",
-    "date": "2026-03-26",
-    "source": "中华网生活",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZWEJqZUJHUTktTjhJSUVscWMtQ016OU1udXBhbjJ2ZTJYaWh2cWxNdEhSYnEydWhOREk4RThqMko5eVdtTHRuU2xXamFNSUlsTExjWkhVUDJjeXhHTzhCRjRwVQ?oc=5",
-    "product": "air-3",
-    "type": "舆论",
-    "summary": "雷鸟创新在2025年AR眼镜市场取得全球及中美市场销量第一的成绩，实现“全满贯”。"
-  },
-  {
     "id": "n-b89ee51bd3",
     "title": "小猿AI学习机T6发布：首个“超级学练智能体”落地",
     "date": "2026-03-26",
@@ -3218,16 +3068,6 @@
     "product": "humane-ai-pin",
     "type": "舆论",
     "summary": "Gizmodo 评论称 Humane AI Pin 的失败最终催生了面向职场的笔记本聊天机器人产品。"
-  },
-  {
-    "id": "n-c90820cdc8",
-    "title": "Humane AI Pin 的失败换来了职场笔记本聊天机器人",
-    "date": "2026-03-25",
-    "source": "Gizmodo",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXViMFZQV0c3R2YxZ2RhM0VVa2RwOFZBdm5rVUZiZDY3ajlsYUJvTEl0ellMVUtDd2szZENYN0psZGdzOGRfdTZ0MjdNb1JmU1Z3WjZFZmJRdVh1d2tnSmp2ckgtb1luSFY1cUVLS0c2b2EtMEdmTnhUb2tmU1hvTllLdXlZVmhaTDVpcGZwR3FSWnJrMktYY1IzdjY4YTFDM0laWVg0MA?oc=5",
-    "product": "ai-pin-14801b",
-    "type": "舆论",
-    "summary": "Gizmodo 评论称，Humane AI Pin 的失败最终催生了面向职场的笔记本聊天机器人产品。"
   },
   {
     "id": "n-d7a1784db5",
@@ -3268,26 +3108,6 @@
     "product": "bubblepal",
     "type": "融资",
     "summary": "蚂蚁集团入股BubblePal母公司跃然创新，跃然创新首家线下门店即将开业。"
-  },
-  {
-    "id": "n-c4c945128e",
-    "title": "蚂蚁集团入股跃然创新，后者首家线下门店将开业",
-    "date": "2026-03-23",
-    "source": "news.qq.com",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xREV6eUlmN21qQVNrNWc4M20tNnhObFVBYVl5SnJma0hXRjdBV3RCMERYMEQ5S3pqbUI4b1dsenpyUm94UHVCRXpnRzVvZTJ2dk9FX0l3?oc=5",
-    "product": "bubblepal-0d5228",
-    "type": "融资",
-    "summary": "蚂蚁集团入股跃然创新，该公司首家线下门店即将开业。"
-  },
-  {
-    "id": "n-67e0175446",
-    "title": "蚂蚁集团入股跃然创新，后者首家线下门店将开业",
-    "date": "2026-03-23",
-    "source": "多知网",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95UG9BaGluU3o0eGFvTGxpQkRsVkFDLUs3cUVzYlpBVDVUWFo0R3ZMeTNmWGV4SUpzQ3FWV1daSWlMbnNCZG9Tck1ITzhfTXhXR2FFTnkxLVZaZDJMLVNmV3FJbEpFcE1WQWc?oc=5",
-    "product": "bubblepal-0d5228",
-    "type": "融资",
-    "summary": "蚂蚁集团入股跃然创新，该公司首家线下门店即将开业。"
   },
   {
     "id": "n-94b19cad49",
@@ -3348,16 +3168,6 @@
     "product": "anker-soundcore-liberty-4-nc",
     "type": "舆论",
     "summary": "PCMag报道，曾获编辑选择奖的Anker Soundcore Liberty 4 NC真无线耳机目前降价43%。"
-  },
-  {
-    "id": "n-63caa7526a",
-    "title": "Rokid Max 2 评测：搭载 Micro OLED 显示屏的 AR 眼镜上手体验",
-    "date": "2026-02-28",
-    "source": "Basic Tutorials",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WUnRnNFY4STEzcy1WTkVxelE2aG8wek9TR1l0YVNJMVVRZGhhMmFZSjVNdGphdDJSZXppSXdSVHhXc3N0dmcweElXUURWOWVTcjdOTTlVcUItNXQtbHktLXNaRGJ6WTFLVEI4eHJqd0kwTUVCbmRZYU9n?oc=5",
-    "product": "rokid-max-2",
-    "type": "评测",
-    "summary": "Basic Tutorials 对 Rokid Max 2 AR 眼镜进行了上手评测，重点体验其 Micro OLED 显示屏表现。"
   },
   {
     "id": "n-f9fa1a9852",
@@ -3485,7 +3295,7 @@
     "date": "2026-01-15",
     "source": "多知网",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XYkVqSGp4aUhueHRfV25Sc25FYnpmY0RUbUZCQW51N3g3Rkxkb0ItSDBCOHNJTWFqZmtMeHc1eTBxOTZsUEljTERUWDhGT3hrYWNlSGFnakdHVG1udDBjcnVoWjdrTVVMakE?oc=5",
-    "product": "ola-friend-b6e6d3",
+    "product": "ola-friend",
     "type": "发布",
     "summary": "报道称字节跳动正研发新一代豆包AI耳机，并由歌尔股份代工，涉及Ola Friend产品线的后续迭代。"
   },
@@ -3630,46 +3440,6 @@
     "summary": "Meta 收购了 Limitless（Rewind AI 团队）这家 AI 吊坠初创公司，以扩大其 AI 硬件业务布局。"
   },
   {
-    "id": "n-52bcdc79d0",
-    "title": "Pocketalk 安全语言翻译设备助力改善医患沟通",
-    "date": "2025-12-02",
-    "source": "Healthcare IT Today",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0VXVDVqcDJReEVxVlh0alo4SG03RjZwZXhtSkNDOGxDd2RER0xtTnZaZlh3MXdvV2FBbGFubzRVckZpOXEycll4bS10aFpWcDAyNTdIXzdWNGtvTHZnbHlxTHdyNDFPazN0Uzhxbkl0bjlPQmpROFY4Nkt1SUVic1R5RUpvcXpwVEFzdjBGcTR3RF9QQ3lWMThuYURzZmI2N2VoU0NEOW5qVkZEbzAwZnhDWUVZWEV1UWVZRnRzQks5TnkyckpDNjVB?oc=5",
-    "product": "pocketalk-s",
-    "type": "舆论",
-    "summary": "Healthcare IT Today 报道 Pocketalk 的安全语言翻译设备可帮助医疗机构改善患者沟通。"
-  },
-  {
-    "id": "n-34544b0b55",
-    "title": "Vasco 最新口袋翻译器可模仿你的声音",
-    "date": "2025-11-19",
-    "source": "WIRED",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JUUItck9SMkpqaVh4V3hLMHd3RVc2VUhPOXpKWXluU0NONHA4QUd5aXRGQlhrbXNhdE5aMk42YU81ZElkdTlyTEcyRmQyZk5mRFZDUzY2TlZWWUt6a1E?oc=5",
-    "product": "vasco-translator-q1",
-    "type": "发布",
-    "summary": "WIRED 报道 Vasco 推出新款口袋翻译器，能够模仿用户声音进行翻译播报。"
-  },
-  {
-    "id": "n-782c77848a",
-    "title": "Vasco 发布 Translator Q1，支持 AI 语音克隆与实时通话翻译",
-    "date": "2025-11-06",
-    "source": "Notebookcheck",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObXZzS1VrUWlVb0RfOUpaQ0p0SzZ1UnE5M200R0x2R0lqMTJjaHR5UEJtUWFLdmhmWDIxUHhvUEFkZmVjTDFKQjBmMWR5T0ROdUpEMmdKTmkzbVVZRHJKOHN2ZzYyVkRKZ2pncFZ2aDRFQm9OaUpMdjBoSXJ0OE1nb1pYdGI3c29xbHIwSXkzRzFqOTZqNTZidW1Hay1Cby1uZk9IeTRCZ2drMmY5TDR0Y0N0NTZlcGZ1dzhZYndzbThycjc0NENWMTdR?oc=5",
-    "product": "vasco-translator-q1",
-    "type": "发布",
-    "summary": "Vasco Electronics 推出 Translator Q1 翻译设备，具备 AI 语音克隆和实时通话翻译功能。"
-  },
-  {
-    "id": "n-8e8c188bb7",
-    "title": "Vasco Translator Q1 亮相：你的 AI 多语言解决方案",
-    "date": "2025-11-04",
-    "source": "AndroidGuys",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXVlTFpOZnY0NGlQSE5XeW1DQkwzQ1ZVWXF1ZXNSbjYwYktjR3puTWRDMWpabjQ5d0ZYazJjdkhXWXlSVVZocDNzZWZCZ1E4aTBMUFBHRy1tcFZGd3ZiV0ZybWIzWjF4dTk5SXZ2THZMOXFnQUFueFlGTDNtNnUzNDF6NUJMN182TnNuZXlOUXhvZFgyR1pOSDV0dzkxaFc2R1BYNFFUc3RkZVNNZ1NxRnRjUTBSSlZj?oc=5",
-    "product": "vasco-translator-q1",
-    "type": "发布",
-    "summary": "AndroidGuys 介绍 Vasco Electronics 推出的 AI 多语言翻译设备 Vasco Translator Q1。"
-  },
-  {
     "id": "n-2027cfa0f1",
     "title": "百度、阿里即将入局 AI 眼镜“大战”升级",
     "date": "2025-10-21",
@@ -3748,16 +3518,6 @@
     "product": "inmo-go-2",
     "type": "舆论",
     "summary": "影目科技在AI眼镜行业爆发元年实现融资、销量与生态三线领跑，涉及INMO GO 2所属品牌动态。"
-  },
-  {
-    "id": "n-ea52afef01",
-    "title": "AI眼镜行业爆发元年，影目科技融资、销量、生态三线领跑",
-    "date": "2025-07-11",
-    "source": "中华网",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3WUNLWk1Tdm9lLUFfWllzY3F5bXphWXRvRHB5SEUtU3luVlRlM242VmJ1Ny1tTnNhR1Rqa2dYNC1BN25nSkxVTUF6WWNPWnpMR2hCclFaQmloR1NsZFE?oc=5",
-    "product": "inmo-go-2",
-    "type": "融资",
-    "summary": "影目科技在AI眼镜行业爆发元年实现融资、销量与生态三线领跑，涉及旗下INMO系列产品。"
   },
   {
     "id": "n-643f064e2e",
@@ -3900,16 +3660,6 @@
     "summary": "多款 AI 陪伴机器人走红，主打情绪价值与拟人互动，复用好屏幕与低成本方案快速起量，成为 AI 硬件里少数被消费者主动买单的品类。"
   },
   {
-    "id": "n-c9f3837ac5",
-    "title": "我实测了 Vasco Translator V4：这款高端旅行翻译设备的体验分享",
-    "date": "2025-03-10",
-    "source": "The Manual",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yX19iTWtsbG93QTM1X2NNaWlEdHJmRnBwdTZRc0JLSkd0N0tLaUZfY3pEWUR4TE5fT1hIRWVENFFOcnZNbVRGOHI1Si1YYS1TcTJjbFpUdTJlQ2lRZS04dGczbw?oc=5",
-    "product": "vasco-translator-v4",
-    "type": "评测",
-    "summary": "The Manual 对 Vasco Translator V4 旅行翻译设备进行了上手实测，并分享了使用体验。"
-  },
-  {
     "id": "n-6fd8d3a222",
     "title": "Rogbid 发布 R2 Ultra 4G 安卓智能手表",
     "date": "2025-03-04",
@@ -4000,16 +3750,6 @@
     "summary": "AI机器人Romi因在缓解孤独、焦虑和抑郁方面的辅助作用获得奖项。"
   },
   {
-    "id": "n-e5a3f9ffdb",
-    "title": "联想在CES 2025发布智能眼镜Legion Glasses 2",
-    "date": "2025-01-09",
-    "source": "Nweon",
-    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1rU2NTSkxpR1pvbXNSX2JabTdXTnNIcFpIZVhWMEJhZG5zSzVhZDJhOXZHaGVzRUpiUURkcElWSV9kVXc?oc=5",
-    "product": "legion-glasses",
-    "type": "发布",
-    "summary": "联想在CES 2025大会上推出新一代智能眼镜Legion Glasses 2。"
-  },
-  {
     "id": "n-73e3c29efc",
     "title": "雷神AURA智能眼镜全系亮相CES 2025",
     "date": "2025-01-09",
@@ -4038,16 +3778,6 @@
     "product": "meta-lens-s3",
     "type": "发布",
     "summary": "李未可科技在CES上展出三款AI眼镜产品，其中新品Meta Lens View计划于春季正式发布。"
-  },
-  {
-    "id": "n-f17df78730",
-    "title": "CES 2025：联想 Legion Glasses 2 更时尚、更轻便、功能更全面",
-    "date": "2025-01-08",
-    "source": "Notebookcheck CN",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LeWk2Rl9iTmNMMDlXdC10dnVYOThDeUtUVi1GRE5oV200b3J6WWtiRzNaVWYtVFNoaUphUWVjQ3JwVU1jci1KUXV6WG1yMllYbGM3TDg0Ty1mbzYxWVBMSTVrelQ5N1RjX0ZCdzJ5YTQ?oc=5",
-    "product": "legion-glasses",
-    "type": "发布",
-    "summary": "联想在 CES 2025 上推出 Legion Glasses 2，主打更时尚轻便的设计与更全面的功能。"
   },
   {
     "id": "n-3506a452a7",
@@ -4165,7 +3895,7 @@
     "date": "2024-11-22",
     "source": "QQ News",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Eb3hGa1M1aUdpREhuaHBqeEMtV3VoNFJXWHFLendaa1pTOEY5MVBwd045RXBUX01SSjlSb1oxQ3NaRGNQTWdDeVdzbzh4cTlTR21OQTJB?oc=5",
-    "product": "plaud-notepin-145ef7",
+    "product": "plaud-notepin",
     "type": "评测",
     "summary": "QQ News 对 Plaud NotePin 这款网红 AI 录音机进行体验评测，认为其使用体验糟糕，即使接入 GPT 也难以弥补。"
   },
@@ -4195,7 +3925,7 @@
     "date": "2024-11-13",
     "source": "搜狐网",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mZmVUY0FZbnFNb0pEaWRnLU1jVWFxYVc1SUdtdUkxSXFQNW05M1JwYjN5bDZCUHdGRnV3WElXWWlsV2VfVG9QRUk4eTlOTE9N?oc=5",
-    "product": "iflytek-----4-0",
+    "product": "4-0",
     "type": "舆论",
     "summary": "双十一期间讯飞翻译机4.0星火版热销，凭借星火大模型能力被称为“行业翻译大师”。"
   },
@@ -4225,19 +3955,9 @@
     "date": "2024-11-04",
     "source": "新华网",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0k1Rl9wLWpZVVdxRmxBRXdWcXZsRXEyNENmUU5mX3pOVWphTXNuWU4zLXptd2hhRHVaWTR0R3A1SFZnSzkwamlaWFNzR0ctZGpxSzJPcWZMSm1JbjktMm5sVE9qREs0RFhfZHk1ZndQRlFMNkFvOTdVc245V1c0aVBaOUs?oc=5",
-    "product": "iflytek-----4-0",
-    "type": "发布",
-    "summary": "新华网报道讯飞翻译机4.0星火版凭借星火大模型能力突破语言壁垒，在人机交互体验上实现加速升级。"
-  },
-  {
-    "id": "n-c957121984",
-    "title": "讯飞翻译机4.0星火版突破语言壁垒 领跑人机交互加速度",
-    "date": "2024-11-04",
-    "source": "新华网",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0k1Rl9wLWpZVVdxRmxBRXdWcXZsRXEyNENmUU5mX3pOVWphTXNuWU4zLXptd2hhRHVaWTR0R3A1SFZnSzkwamlaWFNzR0ctZGpxSzJPcWZMSm1JbjktMm5sVE9qREs0RFhfZHk1ZndQRlFMNkFvOTdVc245V1c0aVBaOUs?oc=5",
     "product": "4-0",
     "type": "发布",
-    "summary": "新华网报道讯飞翻译机4.0星火版凭借星火大模型突破语言壁垒，在人机交互体验上实现加速升级。"
+    "summary": "新华网报道讯飞翻译机4.0星火版凭借星火大模型能力突破语言壁垒，在人机交互体验上实现加速升级。"
   },
   {
     "id": "n-df3ed327a7",
@@ -4245,19 +3965,9 @@
     "date": "2024-10-31",
     "source": "新浪财经",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qZ3d2MUFwS2lEcVV4ODdodUcwVHlaZ3pfUHVXZnhVUDFBcXRMV0pPb0VKdjZ5NERvZ0xMT2pCX2NBejdUMDRYM2tJcXNfRXdVd1o2dTdEa2VBZ3k5WGRYZThBN3RNUlpJdGp5ZGZOb0dRTmhzV3R6VzAtZS0zQ2c?oc=5",
-    "product": "iflytek-----4-0",
-    "type": "发布",
-    "summary": "科大讯飞翻译机4.0 星火版正式上市，新增 AI 助手与读图问答功能，首发价 3499 元。"
-  },
-  {
-    "id": "n-df3ed327a7",
-    "title": "科大讯飞翻译机4.0 星火版上市：AI助手、读图问答，首发3499元",
-    "date": "2024-10-31",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qZ3d2MUFwS2lEcVV4ODdodUcwVHlaZ3pfUHVXZnhVUDFBcXRMV0pPb0VKdjZ5NERvZ0xMT2pCX2NBejdUMDRYM2tJcXNfRXdVd1o2dTdEa2VBZ3k5WGRYZThBN3RNUlpJdGp5ZGZOb0dRTmhzV3R6VzAtZS0zQ2c?oc=5",
     "product": "4-0",
     "type": "发布",
-    "summary": "科大讯飞翻译机4.0 星火版正式上市，新增AI助手与读图问答功能，首发价3499元。"
+    "summary": "科大讯飞翻译机4.0 星火版正式上市，新增 AI 助手与读图问答功能，首发价 3499 元。"
   },
   {
     "id": "n-9cddce3a63",
@@ -4460,26 +4170,6 @@
     "summary": "Haivivi 发布全球首款 AI 驱动的互动玩具 BubblePal。"
   },
   {
-    "id": "n-df8e136cc2",
-    "title": "POCKETALK 借助 NetSuite 将需求转化为业务增长",
-    "date": "2024-07-16",
-    "source": "Oracle NetSuite",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2N4RzM3UE1rWU1jVHZCNTdJdUtBVi0wVGZ1RS1FS1NLc0JBNHF4cDFweGlnWllkSDlSWnRSMDJYM1Q2STY5MW9SRWZpY214QzF6X0FYeU5lbjZXZlpPNlZRQWdiVXNzakVDSDRSdHFmMk45Y3htdEllMW1SRkxmQkMwblgxMzhaNmk3YU5sVjg2T3hCbXZhVS03cjVtVXl3eHdReG9OT0kzRDM5THFQVmZIVlgzTl9U?oc=5",
-    "product": "pocketalk-mini",
-    "type": "采访",
-    "summary": "POCKETALK 采用 Oracle NetSuite 系统支持其业务增长与需求管理。"
-  },
-  {
-    "id": "n-320fbdabe7",
-    "title": "用这些口袋翻译器与几乎任何人交流",
-    "date": "2024-07-10",
-    "source": "Yahoo",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGVHbEdSdGxjbFF3cnZLRDhNZkg3VzlNcmZIOURGVUhkRTUwcGEtT3ppUFYyR0NmNXFlRFBKVG90TzFPSWVEZDFaQkF2OVhlMEtjd1llUVVFcHRQNTFZVXhnOG1PZlFEZDMzSy1Ua3VJTGlFRWpmYThaM21LbUxjTGdjNFdXUQ?oc=5",
-    "product": "langogo-genesis",
-    "type": "评测",
-    "summary": "Yahoo 推荐多款口袋翻译器，其中包括 Langogo Genesis，称其可帮助用户与几乎任何人交流。"
-  },
-  {
     "id": "n-f920909583",
     "title": "拆解报告：网易有道词典笔X6 Pro",
     "date": "2024-06-28",
@@ -4518,16 +4208,6 @@
     "product": "evie-ring",
     "type": "评测",
     "summary": "Wareable 评测指出 Movano Evie Ring 存在诸多问题，使其难以被推荐。"
-  },
-  {
-    "id": "n-af1376a6be",
-    "title": "Vasco Translator V4 评测：频繁出行者的理想之选",
-    "date": "2024-06-05",
-    "source": "TechRadar",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T2EyWUJRR09VTm1OZUt6aVZ5MGdPQzBmNVBEeXJMUTlwbzk3V3ZzcWNVLWs2VThfd1VKZnNkQzVjQjg5ZGN2VmE4Qjc3SHdUakxPTFdnWVpBVTBlbjBQZ3lsb0ZXUk0?oc=5",
-    "product": "vasco-translator-v4",
-    "type": "评测",
-    "summary": "TechRadar 对 Vasco Electronics 的 Vasco Translator V4 翻译机进行评测，认为其非常适合经常出行的人群。"
   },
   {
     "id": "n-70814fb200",
@@ -4660,16 +4340,6 @@
     "summary": "Rewind AI 团队发布可穿戴 AI 设备 Limitless，支持全天候记录对话内容。"
   },
   {
-    "id": "n-b668b188ca",
-    "title": "XREAL Air 2 Ultra 上手体验：说服了我，还让我的伴侣迷上了《我的世界》",
-    "date": "2024-04-19",
-    "source": "Windows Central",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3pfekhaYzVqdnp3UGcwUGZYQk1Yc09CRm9wbGRPa3E5dU9tNW1DQzdJTy13Um9nMnNoRmFobENrMkZOMTdnOFd1YVF6VklYMC03RVlJc1diVE42SHZqaFlBZXZYLV9TblpRdEl6VWtpc085b3hMbEdWTU1tdGlzMXlMclRXTXQ0Z0Q5eFJmZUhxSjJnSmxv?oc=5",
-    "product": "xreal-air-2-ultra",
-    "type": "评测",
-    "summary": "Windows Central 对 XREAL Air 2 Ultra 进行上手体验，称其令人信服，并让伴侣沉迷于《我的世界》。"
-  },
-  {
     "id": "n-001",
     "title": "Humane AI Pin 评测翻车：贵、慢、烫，成了 AI 硬件泡沫的样本",
     "date": "2024-04-12",
@@ -4725,19 +4395,9 @@
     "date": "2024-01-25",
     "source": "品玩",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLWlVhaU53Nl9POVdGa2NmVjFuT3FfTkpfM1ZMRHdrMWdSWi1ydHItd3U3OTd4UndhNjdRQzFfMmZWanFYMWRLZQ?oc=5",
-    "product": "iflytek-----4-0",
+    "product": "4-0",
     "type": "评测",
     "summary": "品玩盘点2023年最值得关注的四款翻译机，科大讯飞翻译机4.0位列其中。"
-  },
-  {
-    "id": "n-3487df7d43",
-    "title": "填平语言鸿沟！2023年最值得关注的四大翻译机",
-    "date": "2024-01-25",
-    "source": "品玩",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLWlVhaU53Nl9POVdGa2NmVjFuT3FfTkpfM1ZMRHdrMWdSWi1ydHItd3U3OTd4UndhNjdRQzFfMmZWanFYMWRLZQ?oc=5",
-    "product": "3-0-7d892d",
-    "type": "评测",
-    "summary": "品玩盘点2023年最值得关注的四款翻译机，有道翻译王 3.0 位列其中。"
   },
   {
     "id": "n-84aa7b7e47",
@@ -4770,36 +4430,6 @@
     "summary": "我爱音频网在CES 2024期间对时空壶进行专访，介绍其翻译产品并称其为翻译史上的“集大成之作”。"
   },
   {
-    "id": "n-9879317698",
-    "title": "XREAL Air 2 Ultra 上手评测：目前最有前景的 VR/AR 眼镜",
-    "date": "2024-01-14",
-    "source": "Tom's Guide",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sbWo3dHR6UTZtNS1oLURfWjU2TTBNSjM2S0RoSGo1ZzIzdUN4OFdVdHNUVXoyTjhqVWhISDlLMVB2RUEyZ0ZXcGQzeTltRDQ2RHFsQkUxcl9uRE41V1hTUw?oc=5",
-    "product": "xreal-air-2-ultra",
-    "type": "评测",
-    "summary": "Tom's Guide 对 XREAL Air 2 Ultra 进行上手评测，称其为目前最有前景的 VR/AR 眼镜。"
-  },
-  {
-    "id": "n-f4902dabe1",
-    "title": "XREAL Air 2 Ultra 上手体验：眼镜把屏幕环绕在你四周",
-    "date": "2024-01-12",
-    "source": "CNET",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVNSNHdfTUo2anBDSUlQT2lfa0pDLUdXRDdrWVpUSTFjdElZeWpDMmRJb3ZCd0lrSDNUbElsdkFjUXlPUVBGbk5ROWFIemFYcW9vdnNWVmp1MEVHal9KMHpqMkpLZVh5QkdTWmlWem9IYjBsR1dpaUhXdUZFRGFYbV9paGxhc3ZhS1BuUmpFNEk0c29xc2J0MUZyMTJGYmpPZmJV?oc=5",
-    "product": "xreal-air-2-ultra",
-    "type": "评测",
-    "summary": "CNET 对 XREAL Air 2 Ultra 进行上手体验，称其能在用户周围呈现环绕式虚拟屏幕。"
-  },
-  {
-    "id": "n-003",
-    "title": "Rabbit R1 在 CES 2024 发布：一台不想取代手机、只想帮你办事的 AI 设备",
-    "date": "2024-01-09",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence",
-    "product": "rabbit-r1",
-    "type": "发布",
-    "summary": "Rabbit 在 CES 2024 发布 R1，$199 的定价与 Teenage Engineering 的橙色设计引发关注，宣称用 LAM 大动作模型替用户操作 App，预售快速破万台。"
-  },
-  {
     "id": "n-007",
     "title": "时空壶 X1 获 CES 2024 创新奖：40 种语言的 AI 同声传译",
     "date": "2024-01-09",
@@ -4828,26 +4458,6 @@
     "product": "rabbit-r1",
     "type": "评测",
     "summary": "ZDNET报道一家AI初创公司推出199美元设备，以“兔子”智能体取代传统应用，并认为该产品或许可行。"
-  },
-  {
-    "id": "n-8cfb074f87",
-    "title": "XREAL 在 Apple Vision Pro 发售前发布 Air 2 Ultra AR 眼镜",
-    "date": "2024-01-09",
-    "source": "Road to VR",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43UE9tbjJrQTI5dkN0LUlHWGg1V2VNbU9SRkxBZVdXOVVONm5NMThWQjN0ZzhFWHpjTktvdDczbVp1T3dmendmai1STnczOHNmTWo0OWZGQTFmMDU3WHhhNWJZNTZfZ0ZWd21tYllsRUVQRDlGLVE?oc=5",
-    "product": "xreal-air-2-ultra",
-    "type": "发布",
-    "summary": "XREAL 抢在 Apple Vision Pro 上市前正式发布 Air 2 Ultra AR 眼镜。"
-  },
-  {
-    "id": "n-f96fde094d",
-    "title": "XREAL Air 2 Ultra 号称是 Vision Pro 和 Quest 3 的平价替代品，但我们对此存疑",
-    "date": "2024-01-09",
-    "source": "TechRadar",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZnJyek5Tdmx2Nmp3bkhLcUhtLTJ0blhlYXU0SU1yeUtJM0NaNXN0ZS10SC1GMGM3cDZRLW9IaGhyUTVoT19CYkVxRVdGc2I3ZEZ3T01GN0l5U0VXNjV2TWVqSXp6SGNBS01WWWc5WVBFUS0wMkdxODNtdVRLWGtkZzE0NzdkYWpRVG1KNW5jRFE4bnhDZDNkMzd5ZHBxMEJ0ajhpQ0dnWFdiY0p3MGNKdVpwMDRsRGFyWFduangyVlBFa1pucmhOSVp1REd4WE1nbXhzYmlfTjJ4WGQxbk5nemFGR2Z3RVJwLWcwS01pSkVlakxONm1Vay1pNExOckpFU3c?oc=5",
-    "product": "xreal-air-2-ultra",
-    "type": "评测",
-    "summary": "TechRadar 对 XREAL Air 2 Ultra 作为 Vision Pro 和 Quest 3 平价替代品的定位表示怀疑。"
   },
   {
     "id": "n-a880cb453a",
@@ -5090,16 +4700,6 @@
     "summary": "新浪新闻报道阿尔法蛋词典笔凭借软件与内容能力实现销量突破百万，探讨其软实力竞争路径。"
   },
   {
-    "id": "n-4b9bd1dc8c",
-    "title": "Langogo Genesis 翻译机评测：智能口袋翻译器",
-    "date": "2023-04-06",
-    "source": "Discover HubPages",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUZHWXh3NHBmU3pMY0dKOXpQckY4cm1ELVBqSW8ycW1VZ2hMUUZNTktseUpHOExsN18ySVp2LUk2aGlUa0dodnVvTUN1M1FJQ0xrUGl1U3E4aWZGMHliRjJ0UHF6emZxT2FZWVlzbzcwY0lIN3lrTXNkSXZFb3d0eVhZUEFaVHkwWnBoU0hBZkMteVhVc3RmX0I1MC02eWFENEJwRDVKZUVPVzAyZmprel9qb3REMm1uVzFsVw?oc=5",
-    "product": "langogo-genesis",
-    "type": "评测",
-    "summary": "Discover HubPages 发布 Langogo Genesis 口袋翻译机的使用评测，介绍其智能翻译功能。"
-  },
-  {
     "id": "n-3cca49a658",
     "title": "松下陪伴机器人NICOBO会放屁还能学日语",
     "date": "2023-03-15",
@@ -5185,19 +4785,9 @@
     "date": "2022-08-12",
     "source": "维科号",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBra01UYy0xYXliOVpJVmZEOWFyUWN2TmtMUTN0YzZsUG81bnhoSDNOU2IzSXdLU0dLdU4xc3hBdDJ6LVpYUVpnUmtvTVFvSG8?oc=5",
-    "product": "iflytek-----4-0",
+    "product": "4-0",
     "type": "评测",
     "summary": "IT之家评测室对科大讯飞翻译机 4.0 进行上手体验，评价其小巧便携且翻译能力强大。"
-  },
-  {
-    "id": "n-3328bd1b9d",
-    "title": "《2022国内主流AI翻译机实测报告》：讯飞翻译机高分夺魁",
-    "date": "2022-07-29",
-    "source": "新浪新闻_手机新浪网",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XN2JQaWF6QnV6Vl9EaWU4YXc5dTQweE13Yko0WEI3emZjcWRINGpMLTl3NHZXZGl0cW1Say15VFF1LVdiYW1ldE1EYjlTWW0wQWhvcG5MT010dVYwaFJISlhxeDR2eEtmR3hvR1pVSEozLXdwOHlaSg?oc=5",
-    "product": "3-0",
-    "type": "评测",
-    "summary": "在2022年国内主流AI翻译机实测报告中，讯飞翻译机以高分位居榜首。"
   },
   {
     "id": "n-b3731e68a9",
@@ -5208,16 +4798,6 @@
     "product": "petoi-bittle-x",
     "type": "评测",
     "summary": "BBC Science Focus 杂志对 Petoi Bittle 机器狗进行上手评测，称其是一款能教用户学习编程的机器宠物狗。"
-  },
-  {
-    "id": "n-a88268ee04",
-    "title": "Pocketalk Plus 语音翻译器评测",
-    "date": "2022-07-22",
-    "source": "Active-Traveller",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRU9hODZvQmU3ckhuZkIydHZrdHFhY2ZOelk4aUNUb1hreGU1VmgtQllHMG1rUXhaVWxNVEl0cmY1SFI3eHQwQ3FXa0FQY1lOS0JoRURLZjJUUWx3bzdDQlhTOEFtaGlBQmpxZjlFRGhEaHlXNGlZUVllVDVkWENCdFBZQQ?oc=5",
-    "product": "pocketalk-plus",
-    "type": "评测",
-    "summary": "Active-Traveller 对 Pocketalk Plus 语音翻译器进行了介绍与评测。"
   },
   {
     "id": "n-e32214deca",
@@ -5240,16 +4820,6 @@
     "summary": "TechRadar发布对TimeKettle WT2 Edge AI翻译耳机的评测。"
   },
   {
-    "id": "n-213a219f0c",
-    "title": "Pocketalk 发布符合 HIPAA 的手持翻译设备",
-    "date": "2021-08-16",
-    "source": "Orthodontic Products",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONEI3bUFCUzZ5cnRYR1hkSTJXVmE2WXJJSVdCQmRNMnllLThoNVZyZ3A1SGhHODJLak9taVhOeG5CcFFGQ09saTQzSjNzOHUwRzlSdFl0a2FtYjBCVy15aHFZY1VWejUxaTN3UE95clRSdDZic1QxNy1XSW1jRkRianFBZGNOaWxOY3BlUzkzaTNJN0Y4RXhud3VWS0cwNkwzczJzVWlPSFJrSzBzV3ZhaFNLSlhYY3RxbXdOanJTVF9GU1JOLXk2RC1heURUMzk3aHFPQ1U5UWlrWVg4M1l1eg?oc=5",
-    "product": "pocketalk-plus",
-    "type": "发布",
-    "summary": "Pocketalk 推出符合 HIPAA 合规要求的手持翻译设备，面向医疗等对隐私有严格要求的场景。"
-  },
-  {
     "id": "n-9eea54692f",
     "title": "认识 Moxie：一款帮助儿童进行社交情感学习的社交机器人",
     "date": "2021-07-30",
@@ -5270,16 +4840,6 @@
     "summary": "松下官方介绍其智能陪伴机器人NICOBO，主打“聪明但脆弱”的陪伴定位。"
   },
   {
-    "id": "n-f2afd2dd55",
-    "title": "Pocketalk Plus 评测 - PCMag",
-    "date": "2021-04-08",
-    "source": "PCMag",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XQ014WnNFX2JPM1NGUkdIMXBKZXphMVBnLVlOa09rMGh6cnRNcDZ2d3Y2T2hCdnZaTzgxMUR3TWxTTEQxaHVJZDlpOUF4Qk05WEpoeVJkNA?oc=5",
-    "product": "pocketalk-plus",
-    "type": "评测",
-    "summary": "PCMag 发布了对 Pocketalk Plus 翻译设备的评测文章。"
-  },
-  {
     "id": "n-5b667c1f98",
     "title": "松下推出会放屁的陪伴机器人NICOBO",
     "date": "2021-02-19",
@@ -5298,26 +4858,6 @@
     "product": "nicobo",
     "type": "评测",
     "summary": "TechEBlog 报道称，松下 Nicobo 是一款猫形机器人，旨在帮助人们缓解冬季情绪低落。"
-  },
-  {
-    "id": "n-43e27d8f9d",
-    "title": "Pocketalk 语音翻译器在 CES 2021 上推出更多语言和功能",
-    "date": "2021-01-12",
-    "source": "CNET",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNi1PQXBlRWZKNTJGcEx1VURRZDd5TWNoaUNpMVhjX1l5UVFYVkZsRWZkdEplSEpLOUE2NTNkbW5EWEZnUExPd2pySzhtbjFCdGRBUW5DRUd2Y2VQVV9IZWdjT2hvNU1jQ1NBRU82YzdxbzFmeGlkYS1UeHpEanJ5X21Hc3J1Nk1WQW1uU3l6U3FZNkluTnRGWEhtUjdoRzhISHZIeEM2bGE5V2E1RzdxRUxHaw?oc=5",
-    "product": "pocketalk-s",
-    "type": "更新",
-    "summary": "Pocketalk 在 CES 2021 上宣布其语音翻译器新增更多语言与功能。"
-  },
-  {
-    "id": "n-43e27d8f9d",
-    "title": "Pocketalk 语音翻译器在 CES 2021 上推出更多语言和功能",
-    "date": "2021-01-12",
-    "source": "CNET",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNi1PQXBlRWZKNTJGcEx1VURRZDd5TWNoaUNpMVhjX1l5UVFYVkZsRWZkdEplSEpLOUE2NTNkbW5EWEZnUExPd2pySzhtbjFCdGRBUW5DRUd2Y2VQVV9IZWdjT2hvNU1jQ1NBRU82YzdxbzFmeGlkYS1UeHpEanJ5X21Hc3J1Nk1WQW1uU3l6U3FZNkluTnRGWEhtUjdoRzhISHZIeEM2bGE5V2E1RzdxRUxHaw?oc=5",
-    "product": "pocketalk-plus",
-    "type": "更新",
-    "summary": "Pocketalk 在 CES 2021 上宣布其语音翻译器新增更多语言与功能。"
   },
   {
     "id": "n-b78b827154",
@@ -5370,16 +4910,6 @@
     "summary": "Digital Dream Labs 收购了 Anki 的资产，其中包括 Vector 机器人产品线，这为 Vector 2.0 的后续发展提供了可能。"
   },
   {
-    "id": "n-9c394dfa37",
-    "title": "Langogo Genesis 口袋翻译机评测",
-    "date": "2019-12-19",
-    "source": "The Gadgeteer",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2R6N3JyYnl4dzYzdUh3QmE5dGFVRHR4MENXajBFcEd2RGt3cWJILUJ6MDlwT1FBVUEwWFhwY3BJaHhfUTVXd1hPZl9kUFBSMWhsVUp2dFVfbllIamJ5OHlhSk04X0NtVkVtTTlJT3hNM051TTZ6ZDVxa2NwODd6Nl9fRlQ?oc=5",
-    "product": "langogo-genesis",
-    "type": "评测",
-    "summary": "The Gadgeteer 对 Langogo Genesis 口袋翻译机进行了上手评测。"
-  },
-  {
     "id": "n-0312821aa4",
     "title": "Blue Frog Robotics 就延迟交付的社交机器人 Buddy 回答部分提问",
     "date": "2019-10-28",
@@ -5390,16 +4920,6 @@
     "summary": "IEEE Spectrum 报道，Blue Frog Robotics 就其多次延期的社交机器人 Buddy 回应了部分外界疑问。"
   },
   {
-    "id": "n-811db304bd",
-    "title": "讯飞翻译机3.0 Lite版发布：新增粤语、藏语、维语与普通话互译",
-    "date": "2019-08-09",
-    "source": "央广网",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQekhoS1NOTEtSQ0ZESFc0UWRLY2liZGVDbVdZcWVmb19SREVNcWdSVXEyWFlTUGU3XzNocjZYd1ZQRVBORzc2ZTREdm04LV9vdFFkYW52am5tVkJZWFhRWXhoRm4?oc=5",
-    "product": "3-0",
-    "type": "发布",
-    "summary": "科大讯飞发布讯飞翻译机3.0 Lite版，新增粤语、藏语、维语与普通话互译功能。"
-  },
-  {
     "id": "n-96973998de",
     "title": "Blue Frog Robotics 在波士顿设立社交机器人子公司",
     "date": "2019-08-09",
@@ -5408,16 +4928,6 @@
     "product": "buddy",
     "type": "发布",
     "summary": "Blue Frog Robotics 在波士顿开设社交机器人子公司，推进其社交机器人业务布局。"
-  },
-  {
-    "id": "n-3a6633e89a",
-    "title": "Langogo Genesis 评测 - TechRadar",
-    "date": "2019-06-06",
-    "source": "TechRadar",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9reVh4cGFtdlF5UFlKdEtRUDIzWFBUcXhHbUIwTE82MmdjV0h0Q1NDd1p5NUd5R2hYelNYcjByZWl2SzUwZFdlUEpOS2RpdVJ2V3VWd1NRSDBnMXBqZ2c?oc=5",
-    "product": "langogo-genesis",
-    "type": "评测",
-    "summary": "TechRadar 发布了对 Langogo Genesis 翻译设备的评测文章。"
   },
   {
     "id": "n-5b4236b179",

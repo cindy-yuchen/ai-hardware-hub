@@ -95,16 +95,13 @@ DISCOVERY_QUERIES = [
 ]
 
 # 众筹平台（轨道 A：概念/新产品）
-# 注意：Kickstarter 官方 RSS 已被 Cloudflare 拦截（403），改用 Google News 的 site: 搜索
+# 注意：Kickstarter/Indiegogo 的官方 RSS 和 API 都被 Cloudflare 拦截（403），
+# 只能通过 Google News site: 搜索间接抓（被媒体报道过的众筹项目）。
+# 用宽泛词「AI/GPT/LLM」而非固定品类词，避免漏掉眼镜/戒指之外的 AI 新品
+# （美甲机、NAS、桌面 CNC、AI 掌机等）；when:30d 配合每 6 小时采集，近 30 天一般 <100 条能取全。
 CROWDFUNDING_RSS = [
-    ("Kickstarter", _gn("site:kickstarter.com AI glasses when:180d", "en-US", "US", "US:en")),
-    ("Kickstarter", _gn("site:kickstarter.com AI ring when:180d", "en-US", "US", "US:en")),
-    ("Kickstarter", _gn("site:kickstarter.com AI robot when:180d", "en-US", "US", "US:en")),
-    ("Kickstarter", _gn("site:kickstarter.com AI translator when:180d", "en-US", "US", "US:en")),
-    ("Kickstarter", _gn("site:kickstarter.com AI recorder when:180d", "en-US", "US", "US:en")),
-    ("Kickstarter", _gn("site:kickstarter.com AI earbuds when:180d", "en-US", "US", "US:en")),
-    ("Kickstarter", _gn("site:kickstarter.com AI wearable when:180d", "en-US", "US", "US:en")),
-    ("Indiegogo", _gn("site:indiegogo.com AI glasses OR wearable OR robot when:180d", "en-US", "US", "US:en")),
+    ("Kickstarter", _gn("site:kickstarter.com AI OR GPT OR LLM when:30d", "en-US", "US", "US:en")),
+    ("Indiegogo", _gn("site:indiegogo.com AI OR GPT OR LLM when:30d", "en-US", "US", "US:en")),
 ]
 
 AI_TERMS = ["ai", "artificial intelligence", "smart", "intelligent", "gpt", "llm", "大模型", "智能", "智慧"]

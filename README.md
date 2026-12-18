@@ -67,14 +67,14 @@
 - 英文：AI hardware、AI smart glasses、AI earbuds、AI smart ring、AI companion robot、AI wearable、AI recorder、AI translator、AI toy、AI pendant
 - 中文：AI 眼镜、AI 耳机、智能戒指、AI 机器人、AI 硬件、AI 录音、AI 翻译机、AI 玩具、AI 陪伴
 
-### ③ 众筹平台（8 组，Google News `site:` 搜索，近 180 天）
+### ③ 众筹平台（Google News `site:` 搜索，近 30 天）
 
 概念 / 新品的主要来源：
 
-- **Kickstarter**（7 组）：AI glasses / ring / robot / translator / recorder / earbuds / wearable
-- **Indiegogo**（1 组）：AI glasses OR wearable OR robot
+- **Kickstarter**：`site:kickstarter.com AI OR GPT OR LLM`
+- **Indiegogo**：`site:indiegogo.com AI OR GPT OR LLM`
 
-> 注：Kickstarter 官方 RSS 被 Cloudflare 拦截（返回 403），同样改用 Google News 的 `site:kickstarter.com` 搜索。
+> 注：Kickstarter / Indiegogo 的官方 RSS 和 API 都被 Cloudflare 拦截（返回 403），只能通过 Google News 间接抓「被媒体报道过的众筹项目」。用宽泛词「AI / GPT / LLM」而非固定品类词，避免漏掉眼镜、戒指之外的 AI 新品（美甲机、NAS、桌面 CNC、AI 掌机等）。
 
 ## 分类体系
 

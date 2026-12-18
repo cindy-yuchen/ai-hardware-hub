@@ -40,16 +40,6 @@
     "summary": "Tom's Guide 编辑实测 Oura Ring 5 与 Oura Ring 4 的睡眠和健身表现，并给出圣诞礼物选购建议。"
   },
   {
-    "id": "n-8f94f24935",
-    "title": "Oura 分析超600万智能戒指用户健康数据：60岁出头人群每日压力比30岁以下人群少近一小时",
-    "date": "2026-12-17",
-    "source": "Yahoo Tech",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3BLcFVLX0FZUDJSSEpUQ3ZtZC1zd1FKY0dkdTdFT2FIOVA4SHNlVEE0XzdkRFROcE9nel9qSEhjTGpobkEyMVBvbHdSckVtWU5mVXVsQ1lWR1B4Rmh2VW5QeEZ2ZlR4N0dwWHBIS080WWhqNU0zTjFXZ3JyVnpwR3lOckJvTFdlei1fekZKMm8?oc=5",
-    "product": "oura-ring",
-    "type": "舆论",
-    "summary": "Oura 基于超过600万智能戒指用户的健康数据发现，60岁出头人群每日压力水平比30岁以下人群低近一小时。"
-  },
-  {
     "id": "n-e89c817adb",
     "title": "Ray-Ban 与 Oakley 智能眼镜上线 Muse AI 助手",
     "date": "2026-12-17",
@@ -188,16 +178,6 @@
     "product": "samsung-galaxy-watch8-classic",
     "type": "舆论",
     "summary": "三星 Galaxy Watch 8 Classic 现优惠 120 美元，该手表配备标志性的旋转表圈。"
-  },
-  {
-    "id": "n-2f77e7a224",
-    "title": "亚马逊上三星 Galaxy Watch 8 Classic 降价 120 美元",
-    "date": "2026-12-17",
-    "source": "SammyGuru",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NMlBRS0pLNGlCN25VcGQ2V04tRHZ5aV9FOGl3VjlQZlZhNWNiV1BiSUFvOGt2RW16eUtrNVQ3bExUUkkwUElEXzVnQklsSmZXd05PUUlKN0R3aU9sd0FBQ2g4b254aGhsRXpENGlFeGk5UklzWEVHcmMyQTE?oc=5",
-    "product": "samsung-galaxy-watch8-classic",
-    "type": "舆论",
-    "summary": "亚马逊对三星 Galaxy Watch 8 Classic 提供 120 美元折扣促销。"
   },
   {
     "id": "n-e76b05987b",
@@ -368,16 +348,6 @@
     "product": "oakley-meta-hstn",
     "type": "评测",
     "summary": "Memeburn 对比评测 Oakley Meta 与 Ray-Ban Meta Gen 3 两款智能眼镜，帮助用户选择适合自己的产品。"
-  },
-  {
-    "id": "n-1e73632b26",
-    "title": "Oakley Meta 与 Ray-Ban Meta Gen 3 对比：哪款更适合你？",
-    "date": "2026-12-16",
-    "source": "Memeburn",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBra1VGaGFCTk8yWlNSUzFqbnRtUGdrbXJIWEhhMHlSRE5HYjFHQkpqSzgzRmoyRXdreVpicGpWNmVDSGpwZ09vUHNyNGR6NjV1dUFrOFdZazFyR1hHR1R1TU0xQ3Zndw?oc=5",
-    "product": "oakley-meta-vanguard",
-    "type": "评测",
-    "summary": "Memeburn 对比评测 Oakley Meta 与 Ray-Ban Meta Gen 3 两款智能眼镜，帮助用户选择更适合自己的产品。"
   },
   {
     "id": "n-2d11410a00",
@@ -950,16 +920,6 @@
     "summary": "Mashable 报道 Garmin vívoactive 6 在圣诞节前促销，现可优惠 50 美元。"
   },
   {
-    "id": "n-96e88523bc",
-    "title": "Garmin vívoactive 6 圣诞促销，立减 50 美元",
-    "date": "2026-12-14",
-    "source": "Yahoo Tech",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTlVX2F0ZjVhYUdHbDhneXFsOUhfX05tQU9qQnZmSlZDbUpsZ1c3UDRKWlUzSVVTNk5SeGVTUE1weUdHdXF6czQxQU5UYmxST3Jpc2lnR2trMkxaZC13eG1FU01YQjVCalhrZlN4Z2dqQU1tNEJUXy01V29LUkhHVWZYRU9xenpTcHRpQTFfSEc?oc=5",
-    "product": "garmin-vivoactive-6",
-    "type": "舆论",
-    "summary": "Yahoo Tech 报道 Garmin vívoactive 6 智能手表在圣诞节前促销，可节省 50 美元。"
-  },
-  {
     "id": "n-1d8255399e",
     "title": "Rokid Color全彩AI眼镜即将登陆Kickstarter：双眼全彩显示，配智能戒指手势操控",
     "date": "2026-12-13",
@@ -1008,16 +968,6 @@
     "product": "product-899981",
     "type": "评测",
     "summary": "CSDN发布科大讯飞AI耳机深度评测，称其会议记录与实时翻译功能适合职场使用。"
-  },
-  {
-    "id": "n-0c95bed91f",
-    "title": "科大讯飞AI耳机深度评测：会议记录与实时翻译的职场利器",
-    "date": "2026-12-13",
-    "source": "CSDN",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OUGd3M0E5aHFGSUxWblZHMjc2eGo5NzNCdFdQVUtsdnpCWi1PRzJYQzVzQklmZ3dwWWhzYnJONVQyazBDamc3V2dBMWpIcmp6Q0ZObFh3b1c5MkpDS1BF?oc=5",
-    "product": "product-3a0d8c",
-    "type": "评测",
-    "summary": "CSDN发布科大讯飞AI耳机深度评测，称其为会议记录与实时翻译的职场利器。"
   },
   {
     "id": "n-bcc74ca3e9",
@@ -2170,16 +2120,6 @@
     "summary": "Aina 发布一款造型厚实的 AI 智能戒指，内置屏幕、摇杆和麦克风。"
   },
   {
-    "id": "n-168ceedb26",
-    "title": "不追健康追AI！Aina戒指带屏幕摇杆卖399美元",
-    "date": "2026-11-06",
-    "source": "驱动之家",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTV0R1bEN0eGJOY3AyT3oyUmdBSDBEbHNET21nVjM4RnpvdUJ3ZFR6Tl9LTVVmS1lBakwwZ3dxTDdfOGJOMWdjXzNFOVpjZUJDSHNvc3h6cEw?oc=5",
-    "product": "aina-smart-ring",
-    "type": "发布",
-    "summary": "Aina智能戒指主打AI功能而非健康监测，配备屏幕与摇杆，售价399美元。"
-  },
-  {
     "id": "n-0fdadd3c75",
     "title": "Aina 智能戒指配备屏幕、摇杆和麦克风，可与 AI Agent 对话",
     "date": "2026-11-05",
@@ -2318,16 +2258,6 @@
     "product": "brilliant-labs-halo",
     "type": "发布",
     "summary": "Brilliant Labs 发布售价 399 美元的 Halo AI 眼镜，具备记忆与游戏功能。"
-  },
-  {
-    "id": "n-5f7844f3f6",
-    "title": "Brilliant Labs 押注游戏化，推动智能眼镜走向大众",
-    "date": "2026-10-27",
-    "source": "GamesBeat",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUw1ZkJUQmhhZU5JMHVhOXQ5Q0JLYXo4NTN1akstcXlHSkxkek1CdVlhbEtKT2RXR2FuWlFrLXNueV9CNVoyZlVJaHJsSHJYeWU0Y0ktZnpUcUg1LXZPODNMYW95Y2cyNlhxMHhvMFhHdFRhZHlBdTVONXFmZmNxbEFoeDh3Z2lsVUdFQkhVekVuNmoxYm9JenQ3WGpqelY2MWZj?oc=5",
-    "product": "brilliant-labs-halo",
-    "type": "采访",
-    "summary": "Brilliant Labs 希望通过游戏化方式让智能眼镜（包括 Halo）走向大众市场。"
   },
   {
     "id": "n-eed2805f7a",
@@ -2928,16 +2858,6 @@
     "product": "myvu",
     "type": "发布",
     "summary": "WorkBuddy 已在魅族 MYVU 智能眼镜上落地，AI 应用场景从手机、电脑扩展至眼镜等可穿戴设备。"
-  },
-  {
-    "id": "n-70a83f2172",
-    "title": "WorkBuddy 落地魅族 MYVU 眼镜，AI 场景不限于手机电脑",
-    "date": "2026-09-01",
-    "source": "Sohu",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42OFpaVXF5M2RENkN6UlE2MHVvazYyWm9hZTdrWElXYVBsTmltUzdObWRfOHA0ZkNfb3ozNzJISmJSRU5UOE1tczVJWkxaQ3pqR1VR?oc=5",
-    "product": "myvu",
-    "type": "更新",
-    "summary": "WorkBuddy 已落地魅族 MYVU 智能眼镜，AI 应用场景从手机、电脑扩展至眼镜等更多终端。"
   },
   {
     "id": "n-d16a4ea83c",
@@ -4040,16 +3960,6 @@
     "summary": "科大讯飞在广交会展出GlassClaw及包括双屏翻译机在内的全系AI翻译产品，主打从沟通工具到成交工具的升级。"
   },
   {
-    "id": "n-1defb9ec91",
-    "title": "科大讯飞携GlassClaw与全系AI翻译产品亮相广交会",
-    "date": "2026-04-16",
-    "source": "China Daily",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wbm5XQWJOdEVocWhJbUhSTU5GRVYya0FGeVBNREpBN04yenphWVpHenJObl8ydG01SVlZdGpEVXE2a2tVc0hXekFBdHlldE1oalZJQUJVOVpXclp3bHN1UUtnXzc0dnQ1cFYxVmxCX0dZS0JGZi1BLWFxcDk?oc=5",
-    "product": "product-3a0d8c",
-    "type": "发布",
-    "summary": "科大讯飞在广交会展出GlassClaw及包括讯飞翻译耳机在内的全系AI翻译产品，主打从沟通工具到成交工具的升级。"
-  },
-  {
     "id": "n-ed7ebd2f13",
     "title": "华为入局AI眼镜，再添重磅玩家",
     "date": "2026-04-09",
@@ -4168,16 +4078,6 @@
     "product": "bubblepal",
     "type": "融资",
     "summary": "蚂蚁集团入股BubblePal品牌方跃然创新，该公司首家线下门店即将开业。"
-  },
-  {
-    "id": "n-c4c945128e",
-    "title": "蚂蚁集团入股跃然创新，后者首家线下门店将开业",
-    "date": "2026-03-23",
-    "source": "news.qq.com",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xREV6eUlmN21qQVNrNWc4M20tNnhObFVBYVl5SnJma0hXRjdBV3RCMERYMEQ5S3pqbUI4b1dsenpyUm94UHVCRXpnRzVvZTJ2dk9FX0l3?oc=5",
-    "product": "bubblepal",
-    "type": "融资",
-    "summary": "蚂蚁集团入股BubblePal母公司跃然创新，跃然创新首家线下门店即将开业。"
   },
   {
     "id": "n-94b19cad49",
@@ -4718,16 +4618,6 @@
     "product": "timekettle-x1",
     "type": "采访",
     "summary": "东方财富网专访时空壶创始人田力，回顾其从华为离职创业、将翻译耳机做到全球销量第一的历程。"
-  },
-  {
-    "id": "n-777ccc8805",
-    "title": "专访时空壶创始人田力：从华为离职创业，把翻译耳机卖到全球销量第一",
-    "date": "2025-09-08",
-    "source": "QQ News",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBocFljUU8zMkxPR0x6NFN2d2lablFWVVZZajNlWGlDZHlncGJaM0JkaWQ2MFV1am4xb3Mxampya201OHdhd1AwMzk0dHBNaUM0U0xsTFR3?oc=5",
-    "product": "timekettle-w4-pro",
-    "type": "采访",
-    "summary": "时空壶创始人田力接受专访，回顾从华为离职创业、将翻译耳机做到全球销量第一的历程。"
   },
   {
     "id": "n-53ecaf8343",
@@ -5628,36 +5518,6 @@
     "product": "iflybuds-nano",
     "type": "更新",
     "summary": "36Kr报道讯飞会议耳机升级了AI能力，涉及科大讯飞会议耳机产品线的功能更新。"
-  },
-  {
-    "id": "n-ae3dbcc9c2",
-    "title": "讯飞会议耳机升级AI大脑",
-    "date": "2024-05-16",
-    "source": "雪球",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GdE9uNWJIQjhSMXBoblFKMkdkZ2hOVjhWeUMyazFzYTZGbFU4LVMyQjhSSWRPVnFMSG9LX19RWmxZYTROdENKdkw1d2FucGZ1?oc=5",
-    "product": "iflybuds-nano",
-    "type": "更新",
-    "summary": "雪球报道称，科大讯飞会议耳机的AI能力迎来升级。"
-  },
-  {
-    "id": "n-f44db09e51",
-    "title": "讯飞会议耳机升级AI大脑",
-    "date": "2024-05-16",
-    "source": "36Kr",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5dU1MenVLeTdMZHlTSU40OW5PcGg4eWxvdTJ6d0VGZHlrVUh5SmFHWE1oQVBQVFVOOEExRE5pZjZIRUFybzNxSW5OUjVOdw?oc=5",
-    "product": "pro-2",
-    "type": "更新",
-    "summary": "36Kr报道讯飞会议耳机通过升级AI能力强化会议场景功能。"
-  },
-  {
-    "id": "n-f44db09e51",
-    "title": "讯飞会议耳机升级AI大脑",
-    "date": "2024-05-16",
-    "source": "36Kr",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5dU1MenVLeTdMZHlTSU40OW5PcGg4eWxvdTJ6d0VGZHlrVUh5SmFHWE1oQVBQVFVOOEExRE5pZjZIRUFybzNxSW5OUjVOdw?oc=5",
-    "product": "iflybuds-air-2",
-    "type": "更新",
-    "summary": "36Kr报道科大讯飞会议耳机升级了AI能力，涉及iFLYBUDS系列产品的AI功能更新。"
   },
   {
     "id": "n-004",

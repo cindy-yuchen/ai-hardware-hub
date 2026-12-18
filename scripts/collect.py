@@ -371,6 +371,14 @@ def clean_date(entry):
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 
+def _dkey(d):
+    """把 releaseDate（如 '2026-09-17' / '2024' / ''）转成可比较的整数，用于排序"""
+    m = re.match(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?", (d or "").strip())
+    if not m:
+        return 0
+    return int(m.group(1)) * 10000 + int(m.group(2) or 1) * 100 + int(m.group(3) or 1)
+
+
 def entry_source(entry, fallback):
     src = entry.get("source")
     if src:
@@ -599,22 +607,23 @@ def _guess_type(title):
 
 def track_products(products, news, product_slugs, dry_run):
     existing_urls = {n.get("url", "") for n in news}
+    existing_titles = {n.get("title", "") for n in news}
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    # 零新闻产品优先跟踪，内部按发布日期倒序（新品优先补新闻）；有新闻产品按最久没跟踪轮换
+    # 零新闻产品优先补新闻，内部：没试过（lastTracked 空）的优先、新品优先；有新闻产品也持续跟踪，按最久没跟踪轮换
     has_news = {n.get("product", "") for n in news}
     zero_news = [p for p in products if p["slug"] not in has_news]
     with_news = [p for p in products if p["slug"] in has_news]
-    zero_news.sort(key=lambda x: x.get("releaseDate", "") or "", reverse=True)
+    zero_news.sort(key=lambda x: (bool(x.get("lastTracked")), -_dkey(x.get("releaseDate", ""))))
     with_news.sort(key=lambda x: x.get("lastTracked", "") or "")
-    candidates = (zero_news + with_news)[:60]
+    # 每轮：零新闻 40 个 + 有新闻 20 个，保证两类产品都被持续跟踪
+    candidates = zero_news[:40] + with_news[:20]
 
     new_news = []
     status_changes = []
 
     for p in candidates:
-        was_zero = p["slug"] not in has_news
-        if not was_zero:
-            p["lastTracked"] = today
+        # 无论是否搜到新闻都标记本轮已跟踪，避免「搜不到」的产品永久占住名额
+        p["lastTracked"] = today
         # 占位条目：自动生成搜索别名（只生成一次，写回 aliases）
         if is_placeholder(p) and not p.get("aliases"):
             try:
@@ -644,9 +653,10 @@ def track_products(products, news, product_slugs, dry_run):
         count = 0
         for entry in feed.entries[:3]:
             link = entry.get("link", "")
-            if not link or link in existing_urls:
-                continue
             title = entry.get("title", "")
+            # 双重去重：同 url（同源同文）或同标题（跨源转载）都跳过
+            if not link or link in existing_urls or title in existing_titles:
+                continue
             summary = (entry.get("summary", "") or "")[:1200]
             # 快速路径：中文标题直接含产品名核心词 → 跳过 DeepSeek，直接采（省成本、防漏判）
             if quick_hit(p, title):
@@ -662,6 +672,7 @@ def track_products(products, news, product_slugs, dry_run):
                 })
                 count += 1
                 existing_urls.add(link)
+                existing_titles.add(title)
                 continue
             try:
                 hint = "（该产品目前是描述性占位名，若新闻出现官方正式名称/型号请填 official_name）\n" if is_placeholder(p) else ""
@@ -695,6 +706,8 @@ def track_products(products, news, product_slugs, dry_run):
                     "summary": data.get("summary_zh", ""),
                 })
                 count += 1
+                existing_urls.add(link)
+                existing_titles.add(title)
                 # 状态变更：有「发布」新闻且当前 concept → released
                 if data.get("type") == "发布" and p.get("status") == "concept":
                     p["status"] = "released"

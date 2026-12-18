@@ -23,7 +23,7 @@ import re
 import sys
 import time
 from datetime import datetime, timezone, timedelta
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 import feedparser
 import requests
@@ -465,14 +465,31 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
         seen_links = set()
     existing_urls |= seen_links
 
-    # 数据源：媒体 RSS + Google News 宽关键词（最新 + 近 1 年）+ 众筹
+    # 数据源：媒体 RSS（最新）+ 媒体 site: 搜索（近一年）+ Google News 宽关键词 + 众筹
     sources = list(MEDIA_RSS)
+    # 为每个 RSS 直抓的媒体，额外加 Google News site: 搜索（when:1y）覆盖近一年历史
+    # （RSS 只含最新几十条，近一年历史靠 site: 搜索补）
+    CN_DOMAINS = {"ifanr.com", "qbitai.com", "ithome.com", "leiphone.com", "tmtpost.com",
+                  "sspai.com", "infoq.cn", "geekpark.net", "36kr.com", "jiqizhixin.com",
+                  "leikeji.com", "zhidx.com"}
+    for name, url in MEDIA_RSS:
+        if "news.google.com" in url:
+            continue  # 已经是 site: 搜索
+        domain = urlparse(url).netloc.replace("www.", "")
+        if not domain:
+            continue
+        if domain in CN_DOMAINS:
+            sources.append((f"{name} 1y", _gn(f"site:{domain} AI OR 智能 OR 可穿戴 when:1y",
+                                              "zh-CN", "CN", "CN:zh-Hans")))
+        else:
+            sources.append((f"{name} 1y", _gn(f"site:{domain} AI OR smart OR wearable when:1y",
+                                              "en-US", "US", "US:en")))
     for name, hl, gl, ceid in DISCOVERY_QUERIES:
         sources.append((f"GN:{name}", _gn(name, hl, gl, ceid)))
         sources.append((f"GN:{name} 1y", _gn(f"{name} when:1y", hl, gl, ceid)))
     sources += CROWDFUNDING_RSS
 
-    entries = fetch_entries(sources, per_source=25)
+    entries = fetch_entries(sources, per_source=50)
     all_cands = [
         e for e in entries
         if e["link"] not in existing_urls and is_ai_hardware(e["title"], e["summary"])

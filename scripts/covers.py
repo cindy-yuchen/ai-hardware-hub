@@ -19,7 +19,7 @@ import os
 import re
 import sys
 import time
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 
@@ -116,15 +116,144 @@ def name_tokens(product):
     return list(dict.fromkeys(toks))
 
 
-def pick_website_image(product):
-    """官网抓图：返回官网页面里最像「该产品主图」的图片 URL，找不到返回 ''。"""
+# ---------------- 官网产品页查找 ----------------
+
+NON_PRODUCT_PATH = re.compile(
+    r"(news|blog|press|support|help|cart|login|search|about|contact|legal|privacy|"
+    r"terms|careers|investor|sitemap|warranty|repair|trade-in|compare)", re.I)
+
+_SITEMAP_CACHE = {}
+
+
+def _dkey(d):
+    """把 releaseDate（如 '2026-09-17' / '2024' / ''）转成可比较的整数，用于排序。"""
+    m = re.match(r"(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?", (d or "").strip())
+    if not m:
+        return 0
+    return int(m.group(1)) * 10000 + int(m.group(2) or 1) * 100 + int(m.group(3) or 1)
+
+
+def _match_tokens(product):
+    """产品页 URL 匹配用 token：产品名英文 token + slug 拼音 token + 型号数字，去掉品牌词和泛化词。"""
+    dev = (product.get("developer") or "").lower()
+    toks = set(name_tokens(product))
+    name = (product.get("name") or "").lower()
+    for m in re.findall(r"\d+", name):
+        toks.add(m)
+    slug = (product.get("slug") or "").lower()
+    for t in re.split(r"[^a-z0-9]+", slug):
+        if len(t) >= 2:
+            toks.add(t)
+    toks = {t for t in toks if t and t != dev and t not in
+            ("ai", "pro", "max", "mini", "plus", "the", "for", "and", "with", "gen", "series")}
+    return toks
+
+
+def _score_path(path, toks):
+    """按 path 分段打分：token 作为完整段 +2，段前缀 +1，段内子串 +0.5。"""
+    segs = [s for s in re.split(r"[/\-_.]+", path) if s]
+    s = 0.0
+    for t in toks:
+        if t in segs:
+            s += 2
+        elif any(seg.startswith(t) for seg in segs):
+            s += 1
+        elif any(t in seg for seg in segs):
+            s += 0.5
+    return s
+
+
+def fetch_sitemap_urls(origin):
+    """解析官网 sitemap.xml（含 index 递归一层），返回所有页面 URL。"""
+    if origin in _SITEMAP_CACHE:
+        return _SITEMAP_CACHE[origin]
+    base = origin.rstrip("/")
+    try:
+        r = requests.get(base + "/sitemap.xml", headers=HEADERS, timeout=12)
+        if r.status_code != 200:
+            _SITEMAP_CACHE[origin] = []
+            return []
+        txt = r.text
+    except Exception:
+        _SITEMAP_CACHE[origin] = []
+        return []
+
+    locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", txt)
+    if "<sitemapindex" in txt:
+        all_urls = []
+        for sub in locs[:60]:
+            try:
+                r2 = requests.get(sub, headers=HEADERS, timeout=12)
+                if r2.status_code == 200:
+                    all_urls += re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", r2.text)
+            except Exception:
+                continue
+        out = list(dict.fromkeys(all_urls))
+    else:
+        out = list(dict.fromkeys(locs))
+    _SITEMAP_CACHE[origin] = out
+    return out
+
+
+def find_product_page(product):
+    """找产品的精确官网产品页 URL；找不到返回空串。
+
+    顺序：website 已是产品页 → sitemap 匹配 → 官网首页找含产品名的链接。
+    """
     site = (product.get("website") or "").strip()
     if not site.startswith("http"):
         return ""
-    from urllib.parse import urlparse
     path = urlparse(site).path or "/"
-    # 品牌首页（如 https://www.oppo.com/cn/）上是品牌宣传图/其他产品图，不采用
-    if re.match(r"^/([a-z]{2}(-[a-z]{2})?)?/?$", path):
+    # 已是产品页（非品牌首页 / 非语言首页）
+    if not re.match(r"^/([a-z]{2}(-[a-z]{2})?)?/?$", path):
+        return site
+
+    toks = _match_tokens(product)
+    if not toks:
+        return ""
+
+    # 1) sitemap 匹配
+    origin = f"{urlparse(site).scheme}://{urlparse(site).netloc}"
+    urls = fetch_sitemap_urls(origin)
+    if urls:
+        scored = []
+        for u in urls:
+            p = urlparse(u).path.lower()
+            if not p or p == "/":
+                continue
+            if NON_PRODUCT_PATH.search(p):
+                continue
+            s = _score_path(p, toks)
+            if s > 0:
+                scored.append((s, -len(p), u))
+        if scored:
+            scored.sort(reverse=True)
+            return scored[0][2]
+
+    # 2) 官网首页找含产品名的链接（覆盖 sitemap 为空/失效的中小品牌）
+    try:
+        r = requests.get(site, headers=HEADERS, timeout=12)
+        if r.status_code < 400:
+            html = r.text[:800000]
+            best = ""
+            best_s = 0
+            for m in re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html, re.S):
+                href, text = m
+                hay = (href + " " + text).lower()
+                s = sum(1 for t in toks if t in hay)
+                if s > best_s:
+                    best_s = s
+                    best = urljoin(site, href.strip())
+            if best and best_s >= 2:
+                return best
+    except Exception:
+        pass
+    return ""
+
+
+def pick_website_image(site, product):
+    """官网抓图：返回官网产品页里最像「该产品主图」的图片 URL，找不到返回 ''。"""
+    if not site.startswith("http"):
         return ""
     try:
         r = requests.get(site, headers=HEADERS, timeout=12)
@@ -282,10 +411,13 @@ def pick_image(items, product):
 
 
 def find_cover(p):
-    # 1) 官网优先
-    url = pick_website_image(p)
-    if url:
-        return url, "官网"
+    # 1) 官网产品页优先（先找精确产品页 URL，再抓 og:image）
+    page = find_product_page(p)
+    if page:
+        url = pick_website_image(page, p)
+        if url:
+            return url, "官网"
+    # 2) 百度兜底（审查后保留准的）
     name = p.get("name", "")
     dev = (p.get("developer") or "").strip()
     query = f"{name} {dev}".strip() if dev and dev.lower() not in name.lower() else name

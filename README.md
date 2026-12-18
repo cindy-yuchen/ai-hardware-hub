@@ -1,82 +1,104 @@
 # AI Hardware Hub
 
-AI 硬件产品库 + 新闻时间线。收录国内外在售 / 概念的 AI 硬件，按开发者类型和产品类型分类，支持搜索，每个产品详情页附带按时间倒序的动态新闻时间线。
+收录国内外在售 / 概念的 AI 硬件产品，并持续追踪每个产品的动态新闻。数据由定时任务自动采集、AI 打标去重，网站自动部署上线。
 
-## 架构
+## 链接
 
-```
-数据层   src/data/products.json + news.json（Git 即数据库）
-管道层   GitHub Actions 定时采集 → Grok(xAI) 翻译/打标/去重/摘要 → 写回 JSON
-展示层   Astro 静态站 → GitHub Pages
-```
+- 🌐 网站：<https://cindy-yuchen.github.io/ai-hardware-hub/>
+- 📦 仓库：<https://github.com/cindy-yuchen/ai-hardware-hub>
 
-## 数据模型
+## 网页功能
 
-### 产品 products.json
-```json
-{
-  "slug": "humane-ai-pin",
-  "name": "Humane AI Pin",
-  "developer": "Humane",
-  "developerType": "venture",        // platform|consumer|venture|indie
-  "productType": "pendant",          // glasses|pendant|recorder|translator|companion|toy|earbuds|wearable
-  "status": "released",              // released|concept
-  "releaseDate": "2024-04-11",
-  "price": "$699 + $24/月订阅",
-  "cover": "",                        // 图片 URL，空则前端渲染渐变占位
-  "website": "https://humane.com",
-  "crowdfunding": "",
-  "summary": "一句话简介",
-  "description": "多段详细描述",
-  "tags": ["AI 助手", "可穿戴"]
-}
-```
+| 页面 | 说明 |
+|---|---|
+| **首页** | 统计看板（收录产品 / 已发布 / 概念 / 动态新闻 / 最新更新时间）+ 最新动态新闻 + 最新产品，新闻和产品都支持「3 天 / 7 天 / 30 天」切换 |
+| **全部产品** | 大卡片列表（封面 + 开发者 + 品名 + 简介 + 价格 + 「已发布 / 概念」角标），支持「状态 × 开发者类型」组合筛选 |
+| **分类页** | 按产品类型分 10 类（AI 眼镜、AI 耳机、AI 录音、AI 翻译、智能戒指、AI 挂件、AI 机器人、AI 玩具、手表手环、其他），顶部导航一键进入 |
+| **搜索** | 导航栏右侧放大镜搜索框，输入回车后跳到「关于「xxx」的搜索结果」页，按产品名 / 公司 / 关键词匹配 |
+| **产品详情** | 封面 + 状态标签 + 信息栏（价格 / 官网 / 众筹 / 发布时间）+ 多段介绍 + 舆论洞察 + 该产品的动态新闻时间线（按时间倒序，带来源和超链接） |
 
-### 新闻 news.json
-```json
-{
-  "id": "n-001",
-  "title": "标题",
-  "date": "2024-04-11",
-  "source": "The Verge",
-  "url": "https://...",
-  "product": "humane-ai-pin",   // 关联产品 slug，可为空
-  "type": "发布",                 // 发布|评测|融资|收购|采访|舆论|更新
-  "summary": "中文摘要"
-}
-```
+每个产品卡片点进去就是详情页，详情页的新闻会随着采集持续增长。
 
-## 分类映射
+## 定时任务（触发时间）
 
-### 开发者类型 developerType（按「主业基因」判断，一个公司只归一类）
+数据采集跑在 GitHub Actions（GitHub 自带的云端机器）上，无需自己的服务器。
+
+| Workflow | 触发时间 | 做什么 |
+|---|---|---|
+| **Collect AI Hardware** | **每 6 小时自动**（北京时间 02:00 / 08:00 / 14:00 / 20:00），也可手动触发 | 全流程采集：发现新产品、追踪已有产品动态、生成舆论洞察、补价格 / 官网 / 封面，写回后自动部署 |
+| **Deploy to GitHub Pages** | 每次 push 到 main 自动触发，也可手动 | 构建 Astro 静态站并发布到 GitHub Pages |
+| **Enrich Product Descriptions** | 手动触发（可填「最多扩写多少个」） | 批量扩写产品介绍 |
+| **Fill Product Websites** | 手动触发 | 批量补全产品官网链接 |
+| **Review Cover Images** | 手动触发 | 用 AI 全量审查一遍封面图，清掉不准的 |
+
+日常不需要手动操作：每 6 小时的采集会自动跑、自动写回数据、自动部署上线。
+
+## 脚本
+
+脚本都在 `scripts/` 目录，由上面的 workflow 调用（或本地手动跑）。
+
+| 脚本 | 作用 |
+|---|---|
+| `collect.py` | **主采集脚本**。一次跑完全部轨道：A 发现新产品 → B 追踪已有产品动态 → C 舆论洞察 → D 价格补全 → F 官网补全 → G 封面补全（含 AI 审查）。写回 `products.json` / `news.json` |
+| `covers.py` | 封面图抓取：官网产品页优先 → 百度图片兜底 → 抓到后用 AI 审查，不准的丢弃 |
+| `review_ai.py` | 用 DeepSeek 视觉模型独立审查已有封面图，判断「图是不是该产品的产品图」，不准的清空（回退 emoji） |
+| `enrich.py` | 批量扩写产品介绍（多段式：背景 / 形态 / 功能 / 场景 / 评价） |
+| `websites.py` | 批量补全产品官网链接（品牌映射 + AI 搜索） |
+| `audit.py` | 只读质量审计：扫出漏网的泛称、缺价格 / 官网 / 描述等脏数据 |
+
+所有脚本通过环境变量 `DEEPSEEK_API_KEY` 调用 DeepSeek（翻译、打标、去重、审查），key 存在 GitHub Secrets 里，不进代码。
+
+## 数据源
+
+采集脚本从三类来源抓数据，全部是公开 RSS / 搜索，不需要爬虫。
+
+### ① 媒体 RSS（25 家，全量抓取后由 AI 筛出 AI 硬件相关）
+
+**国外（16 家）**：The Verge、TechCrunch、Engadget、9to5Mac、9to5Google、XDA、Wired、Ars Technica、CNET、Digital Trends、TechRadar、Tom's Guide、Android Authority、Android Central、MacRumors、ZDNet
+
+**国内（9 家）**：爱范儿、量子位、IT之家、雷峰网、钛媒体、少数派、36氪、机器之心、极客公园
+
+> 注：36氪、机器之心、极客公园的官方 RSS 已失效，改用 Google News 的 `site:域名` 搜索替代。
+
+### ② Google News 关键词（19 组，按 `when:1y` 近一年检索）
+
+用于**广撒网发现新产品**：
+
+- 英文：AI hardware、AI smart glasses、AI earbuds、AI smart ring、AI companion robot、AI wearable、AI recorder、AI translator、AI toy、AI pendant
+- 中文：AI 眼镜、AI 耳机、智能戒指、AI 机器人、AI 硬件、AI 录音、AI 翻译机、AI 玩具、AI 陪伴
+
+### ③ 众筹平台（8 组，Google News `site:` 搜索，近 180 天）
+
+概念 / 新品的主要来源：
+
+- **Kickstarter**（7 组）：AI glasses / ring / robot / translator / recorder / earbuds / wearable
+- **Indiegogo**（1 组）：AI glasses OR wearable OR robot
+
+> 注：Kickstarter 官方 RSS 被 Cloudflare 拦截（返回 403），同样改用 Google News 的 `site:kickstarter.com` 搜索。
+
+## 分类体系
+
+采集时 AI 按下面两套标准给产品打标（也在 `collect.py` 的提示词里）。
+
+### 开发者类型（4 类，一个公司只归一类，按「主业基因」判断）
 
 | key | 名称 | 判断标准 |
 |---|---|---|
-| `platform` | 模型/平台大厂 | 主业是大模型/AI 平台，硬件是模型入口（OpenAI、字节豆包、百度、阿里、Google、讯飞、Meta） |
-| `consumer` | 消费电子/硬件厂商 | 主业是硬件，AI 赋能现有产品（苹果、三星、小米、华为、索尼、Anker、韶音、漫步者） |
-| `venture` | AI 明星创业公司 | 为 AI 硬件而生的新公司，创始人有大厂/知名背景或大额融资（Humane、Rabbit、Limitless、Friend） |
-| `indie` | 独立新锐/众筹起家 | 为 AI 硬件而生的草根团队，靠众筹/社媒让单品出圈（Plaud、时空壶、Omi、LOOI） |
+| `platform` | 模型 / 平台大厂 | 主业是大模型 / AI 平台（OpenAI、字节豆包、百度、阿里、Google、讯飞、Meta） |
+| `consumer` | 消费电子 / 硬件厂商 | 主业是硬件（苹果、三星、小米、华为、索尼、Anker、韶音、漫步者） |
+| `venture` | AI 明星创业公司 | 为 AI 硬件而生的新公司，创始人知名或大额融资（Humane、Rabbit、Limitless、Friend） |
+| `indie` | 独立新锐 / 众筹起家 | 草根团队，靠众筹 / 社媒出圈（Plaud、时空壶、Omi、LOOI） |
 
-> 打标时边界产品（Meta、讯飞、小米等）按产品母体的主业判断，必要时人工纠偏。
+### 产品类型（10 类，按市场主流品类）
 
-### 产品类型 productType（按市场主流品类，不强制统一维度）
-
-- `glasses` AI 眼镜 · `earbuds` AI 耳机 · `recorder` AI 录音 · `translator` AI 翻译 · `ring` 智能戒指 · `pendant` AI 挂件/随身助手 · `robot` AI 机器人 · `toy` AI 玩具/教育 · `other` 其他
+`glasses` AI 眼镜 · `earbuds` AI 耳机 · `recorder` AI 录音 · `translator` AI 翻译 · `ring` 智能戒指 · `pendant` AI 挂件 · `robot` AI 机器人 · `toy` AI 玩具 / 教育 · `wearable` 手表手环 · `other` 其他
 
 ## 本地开发
 
 ```bash
-npm install
-npm run dev      # http://localhost:4321
-npm run build    # 产出 dist/
+npm install       # 安装依赖
+npm run dev       # 本地预览 http://localhost:4321
+npm run build     # 构建静态产物到 dist/
 ```
 
-## 数据说明
-
-当前 products.json / news.json 为**示例数据**（真实产品与事件，约截止 2025 年），新闻 URL 使用媒体主题页作为可信占位，采集管道上线后会自动填充精确文章链接并持续更新。
-
-## 下一步（规划中）
-
-- [ ] 采集管道：GitHub Actions cron 抓 RSS / Kickstarter / 新闻源
-- [ ] Grok 接入：xAI API 翻译成中文、打标、去重、摘要、状态变更检测
-- [ ] 部署：GitHub Pages + 自动构建
+数据结构：产品在 `src/data/products.json`，新闻在 `src/data/news.json`，最新更新时间在 `src/data/meta.json`——Git 即数据库，采集脚本直接写回这几个 JSON。

@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urljoin, urlparse
 
 import requests
@@ -520,23 +521,27 @@ def main():
     print(f"待补封面 {len(todo)} 个")
 
     ok, fail = 0, 0
-    for i, p in enumerate(todo, 1):
-        name = p.get("name", "")
-        try:
-            url, src = find_cover(p)
-            if url:
-                p["cover"] = url
-                ok += 1
-                print(f"  [{i}/{len(todo)}] {name} → [{src}] {url[:85]}")
-            else:
+    workers = int(os.environ.get("COVERS_WORKERS", "6"))
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        futs = {ex.submit(find_cover, p): (i, p) for i, p in enumerate(todo, 1)}
+        for fut in as_completed(futs):
+            i, p = futs[fut]
+            name = p.get("name", "")
+            try:
+                url, src = fut.result()
+                if url:
+                    p["cover"] = url
+                    ok += 1
+                    print(f"  [{i}/{len(todo)}] {name} → [{src}] {url[:85]}")
+                else:
+                    fail += 1
+                    print(f"  [{i}/{len(todo)}] {name} 未找到")
+            except Exception as e:
                 fail += 1
-                print(f"  [{i}/{len(todo)}] {name} 未找到")
-        except Exception as e:
-            fail += 1
-            print(f"  [{i}/{len(todo)}] {name} 失败: {e}")
-        time.sleep(0.4)
-        if i % 20 == 0:
-            json.dump(products, open(PRODUCTS_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+                print(f"  [{i}/{len(todo)}] {name} 失败: {e}")
+            done = ok + fail
+            if done and done % 20 == 0:
+                json.dump(products, open(PRODUCTS_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
     json.dump(products, open(PRODUCTS_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"完成：补 {ok} 个，失败/未找到 {fail} 个")

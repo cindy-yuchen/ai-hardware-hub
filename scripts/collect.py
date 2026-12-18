@@ -43,33 +43,48 @@ def _gn(query, hl="en-US", gl="US", ceid="US:en"):
     return f"https://news.google.com/rss/search?q={quote(query)}&hl={hl}&gl={gl}&ceid={ceid}"
 
 # 核心媒体 RSS（轨道 A：全量抓后筛）
-# 注：36氪、机器之心的官方 RSS 已失效（返回 HTML），改用 Google News 的 site: 搜索
+# 注：36氪、机器之心、极客公园、雷科技、智东西的官方 RSS 已失效，改用 Google News 的 site: 搜索
 MEDIA_RSS = [
+    # —— 国外（RSS 直抓）——
     ("The Verge", "https://www.theverge.com/rss/index.xml"),
     ("TechCrunch", "https://techcrunch.com/feed/"),
     ("Engadget", "https://www.engadget.com/rss.xml"),
     ("9to5Mac", "https://9to5mac.com/feed/"),
+    ("9to5Google", "https://9to5google.com/feed/"),
     ("XDA", "https://www.xda-developers.com/feed/"),
     ("Wired", "https://www.wired.com/feed/rss"),
     ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index"),
     ("CNET", "https://www.cnet.com/rss/news/"),
     ("Digital Trends", "https://www.digitaltrends.com/feed/"),
-    ("36氪", _gn("site:36kr.com AI 硬件 OR 智能眼镜 OR AI 耳机", "zh-CN", "CN", "CN:zh-Hans")),
-    ("爱范儿", "https://www.ifanr.com/feed"),
-    ("量子位", "https://www.qbitai.com/feed"),
-    ("机器之心", _gn("site:jiqizhixin.com AI 硬件 OR 具身智能 OR 可穿戴", "zh-CN", "CN", "CN:zh-Hans")),
-    ("IT之家", "https://www.ithome.com/rss/"),
-    ("雷峰网", "https://www.leiphone.com/feed"),
-    ("钛媒体", "https://www.tmtpost.com/rss.xml"),
-    ("少数派", "https://sspai.com/feed"),
-    ("9to5Google", "https://9to5google.com/feed/"),
     ("TechRadar", "https://www.techradar.com/feeds.xml"),
     ("Tom's Guide", "https://www.tomsguide.com/feeds.xml"),
+    ("Tom's Hardware", "https://www.tomshardware.com/feeds/all"),
     ("Android Authority", "https://www.androidauthority.com/feed/"),
     ("Android Central", "https://www.androidcentral.com/feeds.xml"),
     ("MacRumors", "https://feeds.macrumors.com/MacRumors-All"),
     ("ZDNet", "https://www.zdnet.com/news/rss.xml"),
+    ("VentureBeat", "https://venturebeat.com/feed/"),
+    ("Gizmodo", "https://gizmodo.com/rss"),
+    ("Mashable", "https://mashable.com/feed"),
+    ("SlashGear", "https://www.slashgear.com/feed/"),
+    ("PhoneArena", "https://www.phonearena.com/feed"),
+    ("Hackaday", "https://hackaday.com/blog/feed/"),
+    ("Liliputing", "https://liliputing.com/feed/"),
+    ("The Information", "https://www.theinformation.com/feed"),
+    # —— 国内（RSS 直抓）——
+    ("爱范儿", "https://www.ifanr.com/feed"),
+    ("量子位", "https://www.qbitai.com/feed"),
+    ("IT之家", "https://www.ithome.com/rss/"),
+    ("雷峰网", "https://www.leiphone.com/feed"),
+    ("钛媒体", "https://www.tmtpost.com/rss.xml"),
+    ("少数派", "https://sspai.com/feed"),
+    ("InfoQ", "https://www.infoq.cn/feed"),
+    # —— 国内（RSS 失效，改用 Google News site: 搜索）——
+    ("36氪", _gn("site:36kr.com AI 硬件 OR 智能眼镜 OR AI 耳机", "zh-CN", "CN", "CN:zh-Hans")),
+    ("机器之心", _gn("site:jiqizhixin.com AI 硬件 OR 具身智能 OR 可穿戴", "zh-CN", "CN", "CN:zh-Hans")),
     ("极客公园", _gn("site:geekpark.net AI 硬件 OR AI 眼镜 OR AI 耳机", "zh-CN", "CN", "CN:zh-Hans")),
+    ("雷科技", _gn("site:leikeji.com AI OR 智能硬件 OR 可穿戴", "zh-CN", "CN", "CN:zh-Hans")),
+    ("智东西", _gn("site:zhidx.com AI OR 智能硬件", "zh-CN", "CN", "CN:zh-Hans")),
 ]
 
 DISCOVERY_QUERIES = [

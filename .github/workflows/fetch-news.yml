@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
+    inputs:
+      backfill:
+        description: '是否补采历史产品（--backfill）'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
 
 permissions:
   contents: write
@@ -24,7 +33,12 @@ jobs:
       - name: Fetch and process news
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-        run: python scripts/collect.py
+        run: |
+          if [ "${{ inputs.backfill }}" = "true" ]; then
+            python scripts/collect.py --backfill
+          else
+            python scripts/collect.py
+          fi
       - name: Commit and push if changed
         env:
           GH_TOKEN: ${{ github.token }}

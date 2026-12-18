@@ -55,17 +55,17 @@
 
 采集脚本从三类来源抓数据，全部是公开 RSS / 搜索，不需要爬虫。
 
-### ① 媒体 RSS（25 家，全量抓取后由 AI 筛出 AI 硬件相关）
+### ① 媒体 RSS（37 家，全量抓取后由 AI 筛出 AI 硬件相关）
 
-**国外（16 家）**
+**国外（25 家）**
 
-The Verge · TechCrunch · Engadget · 9to5Mac · 9to5Google · XDA · Wired · Ars Technica · CNET · Digital Trends · TechRadar · Tom's Guide · Android Authority · Android Central · MacRumors · ZDNet
+The Verge · TechCrunch · Engadget · 9to5Mac · 9to5Google · XDA · Wired · Ars Technica · CNET · Digital Trends · TechRadar · Tom's Guide · Tom's Hardware · Android Authority · Android Central · MacRumors · ZDNet · VentureBeat · Gizmodo · Mashable · SlashGear · PhoneArena · Hackaday · Liliputing · The Information
 
-**国内（9 家）**
+**国内（12 家）**
 
-爱范儿 · 量子位 · IT之家 · 雷峰网 · 钛媒体 · 少数派 · 36氪 · 机器之心 · 极客公园
+爱范儿 · 量子位 · IT之家 · 雷峰网 · 钛媒体 · 少数派 · InfoQ · 36氪 · 机器之心 · 极客公园 · 雷科技 · 智东西
 
-> 36氪、机器之心、极客公园的官方 RSS 已失效，改用 Google News 的 `site:域名` 搜索替代。
+> 36氪、机器之心、极客公园、雷科技、智东西的官方 RSS 已失效，改用 Google News 的 `site:域名` 搜索替代。
 
 ### ② Google News 关键词（19 组，按 `when:1y` 近一年检索）
 

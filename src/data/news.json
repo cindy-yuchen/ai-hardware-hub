@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-89872af387",
+    "title": "科大讯飞推出AI鼠标AM60，到手657元",
+    "date": "2026-12-19",
+    "source": "凤凰网科技",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZUWxJX2dOdWllQjd0QXFfRTU1QzE4OE0xQzVBNkRuUEowUjFFekUzdk5DMUxxQXU3c3RqT1NqeDA1VU1hQjd2ZS1aZXk?oc=5",
+    "product": "ai----am60",
+    "type": "发布",
+    "summary": "科大讯飞发布AI鼠标AM60，到手价657元。"
+  },
+  {
     "id": "n-31436666b4",
     "title": "RingConn Gen 3：振动提醒、血管健康、电池、价格与规格",
     "date": "2026-12-18",
@@ -108,6 +118,46 @@
     "product": "fitbit-inspire-3",
     "type": "舆论",
     "summary": "Android Headlines 报道称 Fitbit Inspire 3 手环降价至 70 美元以下，性价比突出。"
+  },
+  {
+    "id": "n-6f9700988e",
+    "title": "Macworld：Apple HomeView 是对一个无人提出的问题的混乱回答",
+    "date": "2026-12-18",
+    "source": "Macworld",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHd0V01GX0pGSkVpcnlsQ0xxZDBJcUh5WFg0blFhdEZRaXYtMFdKNjRCU2Z4cFBieXdqZUgtSEI5NHhfLW1sdjloYlhYYnFMX05NSGFNbW1XQWJPZTJBVHl6UHhoT3g0RThFbWFLMU5oNmhCY2tjUUlHX2lJMXFnVF9wQmpyWENHRl9PeUtrUHhpd2s?oc=5",
+    "product": "apple-homeview",
+    "type": "舆论",
+    "summary": "Macworld 评论认为，Apple 的 HomeView 产品定位混乱，回应了一个用户并未提出的需求。"
+  },
+  {
+    "id": "n-200d61d7e9",
+    "title": "HomeView 是出色的 HomePod 替代品，但有一点不足",
+    "date": "2026-12-18",
+    "source": "9to5Mac",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZWRtalpVaGVpalE5VzZrc2lWbHJDQXNEZGZ1cnE3YkVacXBhVGgxdUN4Nnp1X1FnSzFqV0JVSkJ5d212Nnpjel9QbDZubnFhc05SWERGY3huRDhJTEJkV1JkS0hpeWpYMjZwXzdwcjVBakRvZTBWOHl6VVJSWGNTLVJ5VWtvQ0ZLbXlSeXV5c01uZHNsZWJkNVZWX0I?oc=5",
+    "product": "apple-homeview",
+    "type": "评测",
+    "summary": "9to5Mac 评测称 Apple HomeView 是极佳的 HomePod 替代品，但存在一处明显短板。"
+  },
+  {
+    "id": "n-ae10f5fb4d",
+    "title": "AppleInsider 播客：HomeView 更新、Siri AI 传闻与 Apple TV 困境",
+    "date": "2026-12-18",
+    "source": "AppleInsider",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXpKRHo3d0tFM1dXcDZMdUdiOTFFTnFOUDdBV0h0OVhKalFkenlQbVlCdFpGcjhEbzV1STdSRG1ycm4tZTd0UFFXc09oZDJrX2JKeklNVk15S0g3Q3BvdWd3Ul9BakxyVDdGZTZCYVZGRkljdWJVWW44QWdQVmN5RVBHbDJERHVEWUlyUXY1MWVtWV9GUl81SHR3NkI5R1FHMGFkWTdRTWhfU1BCelZRME1uQUJrRHRMVWhYMA?oc=5",
+    "product": "apple-homeview",
+    "type": "更新",
+    "summary": "AppleInsider 播客讨论了 Apple HomeView 的最新更新，以及 Siri AI 传闻和 Apple TV 的相关问题。"
+  },
+  {
+    "id": "n-27715ad2fa",
+    "title": "限时优惠让 Pixel Buds Pro 2 成为 Pixel 粉丝的福利",
+    "date": "2026-12-18",
+    "source": "PhoneArena",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94NFBsZEFkcU1mWGZIUUNaTi11dXVKUG44TGZKUXUtS0NpaTE3bFZEZWliR3V2NUw4RHlsM3NLVWNrc0w2bzZ6QkwzYlRxaDU1dmR0eEZBeG5xMDh1ZS1rOWdGQjJBaEo3TlBiTjVHcF9VMEVlclJRbg?oc=5",
+    "product": "google-pixel-buds-pro-2",
+    "type": "舆论",
+    "summary": "PhoneArena 报道 Google Pixel Buds Pro 2 正在限时促销，对 Pixel 用户颇具吸引力。"
   },
   {
     "id": "n-d7c377fa11",
@@ -3230,6 +3280,16 @@
     "summary": "ACTRA Mag 4G 正式发布，定位为始终联网的 AI 可穿戴设备。"
   },
   {
+    "id": "n-e56ba2734c",
+    "title": "三星 Galaxy Buds 3 Pro/4 Pro 将获助听器功能，已获美韩批准，明年初推送",
+    "date": "2026-11-04",
+    "source": "Sohu",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05WWNqR0taZHcyVWE4MWhQN3VlSktXSXdMcldDWGZRamQxcmtRWWVfNzZ3UGFXNEY2MTBlU3p6eGdRMVAtTURVd0psZThySkZaa1FybGNB?oc=5",
+    "product": "galaxy-buds3-pro",
+    "type": "更新",
+    "summary": "三星 Galaxy Buds 3 Pro 与 Buds 4 Pro 耳机将新增助听器功能，该功能已获美国和韩国批准，预计明年初推送。"
+  },
+  {
     "id": "n-2a5a9ff779",
     "title": "Amazfit 被遗忘的智能戒指迎来意外的大幅升级",
     "date": "2026-11-02",
@@ -3990,6 +4050,16 @@
     "summary": "小彼恩与儿童阅读专家吴敏兰合作，围绕家庭阅读场景推出专业服务，推动家庭阅读生态建设。"
   },
   {
+    "id": "n-d29c204873",
+    "title": "Vbot 在 IFA 2026 欧洲发布售价 3000 美元的 AI 机器人伴侣 SuperDog",
+    "date": "2026-09-17",
+    "source": "Ubergizmo",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemx4LUMtUGIwYWhBNl9oVzkyeE5vdjBEYjYwTC1sbld4UHFtUHIybEljdFEzYWQ2aUEzUms4SHIxRm1Na3RuVlFvSGRuTFRIb2VFeFhFVDdRMHJHaC1Relc0RGNSR2ZvanN3X0VzemcwOEkwa1dIMHlEbFVJcmx1SlNYSkhLaEE1Z3FRRDhTVTF3ZnJrXzEya2ZyN2c5REduZVdTTXZiY2c?oc=5",
+    "product": "vbot-superdog",
+    "type": "发布",
+    "summary": "Vbot 在 IFA 2026 上于欧洲推出售价 3000 美元的 AI 机器人伴侣 SuperDog。"
+  },
+  {
     "id": "n-9fe3e97d44",
     "title": "讯飞双屏翻译机同传导览版正式上线",
     "date": "2026-09-16",
@@ -4108,6 +4178,16 @@
     "product": "ai-1fdc23",
     "type": "发布",
     "summary": "百度旗下“搭子”与小度合作，探索为AI Agent赋予实体形态，涉及小度AI硬件产品线。"
+  },
+  {
+    "id": "n-1a55d48a0f",
+    "title": "Vbot在IFA 2026获超5000台四足机器人订单，全球销量突破1.3万台",
+    "date": "2026-09-08",
+    "source": "Yahoo Finance Singapore",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3ZVZWlQOWhyRndodjI3dWtQVjlxTnpWX0pVM2J6X1lxRDRvSXJ6SnRacDhzMkVzUjN3Q25ZWUstR25zSXRvZ3RkR0ZWdlZoMXZkcnN3NENyNTJkb1dFbG1Ud0d1MXhvQXp0eTJEaG01cnVMRjcwc2dER28wcjktaQ?oc=5",
+    "product": "vbot-superdog",
+    "type": "发布",
+    "summary": "Vbot在IFA 2026上获得超过5000台四足机器人订单，全球累计销量已突破1.3万台。"
   },
   {
     "id": "n-f0213e1188",
@@ -6078,6 +6158,16 @@
     "product": "ai-9bef06",
     "type": "舆论",
     "summary": "21财经年终策划分析阿里与百度在AI眼镜赛道的超级终端争夺，涉及百度小度AI眼镜的竞争格局。"
+  },
+  {
+    "id": "n-f9d3c9f069",
+    "title": "Super Dog 来了：帮你拎购物袋、跳舞，还会闯进你的梦里",
+    "date": "2026-01-09",
+    "source": "The Ambient",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2FJampYYTRNTDlCMkd1cGZIM2lCTjRmQTlYZ3lOOXFuOEgtT2huUS1jb241MVFnbGsxZHQ1RW1CU0xaNHUxYWQ0U3hmNUhqbzBwQ3ZqN2gxMkFKeUhsRTVYY1huM2FOZXhwNUxWRjFFWm5BQmxUQXhOQ2E1a1U2Q3pDVXZ5VXFveFFMTGFlMkJFRW43d3lrTDJySndOYmQ1d0hLcVRLRDBnQQ?oc=5",
+    "product": "vbot-superdog",
+    "type": "评测",
+    "summary": "The Ambient 报道了 Vbot SuperDog 机器狗，称其能帮用户拎购物袋、跳舞，外形也颇具“惊悚”感。"
   },
   {
     "id": "n-446445b8a5",

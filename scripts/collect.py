@@ -225,6 +225,11 @@ def normalize(s):
     return re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]+", "", (s or "").lower())
 
 
+def slugify(name):
+    """生成 URL slug：小写，连续非字母数字（含中文/空格/标点）压成一个连字符，去首尾"""
+    return re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-")
+
+
 def is_chinese(s):
     return any("一" <= ch <= "鿿" for ch in (s or ""))
 
@@ -573,7 +578,7 @@ def discover_products(products, news, seen_models, product_slugs, dry_run):
                 print(f"  [跳过] 已收录：{name}（{seen_models[key]}）")
                 continue
 
-            slug = re.sub(r"[^a-z0-9-]", "-", (name or "").lower()).strip("-")
+            slug = slugify(name)
             if not slug or slug in product_slugs:
                 slug = f"{slug or 'product'}-{hashlib.md5(name.encode()).hexdigest()[:6]}"
             price = (data.get("price") or "").strip() or "未公布"
@@ -988,7 +993,7 @@ def backfill_products(products, seen_models, product_slugs, dry_run):
                         if p["slug"] == existing_slug and not p.get("releaseDate"):
                             p["releaseDate"] = norm_release_date(item.get("release_date", ""))
                     continue
-                slug = re.sub(r"[^a-z0-9-]", "-", name.lower()).strip("-")
+                slug = slugify(name)
                 if not slug or slug in product_slugs:
                     slug = f"{slug or 'product'}-{hashlib.md5(name.encode()).hexdigest()[:6]}"
                 product = {

@@ -4,15 +4,29 @@ interface Props {
 }
 const { news } = Astro.props;
 const base = import.meta.env.BASE_URL;
+// 清理可能残留的 HTML 标签，避免历史脏数据显示成一串链接（两步：先去完整标签，再处理被截断的不完整标签）
+const strip = (s: string) => {
+  let t = (s || "").replace(/<[^>]*>/g, "");
+  if (t.includes("<")) t = t.split("<")[0];
+  return t
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .trim();
+};
+const title = strip(news.title);
+const summary = strip(news.summary);
 ---
 
 <article class="news-item" data-date={news.date}>
   <div class="news-date">{news.date}</div>
   <div class="news-main">
     <h3 class="news-title">
-      <a href={news.url} target="_blank" rel="noopener noreferrer">{news.title}</a>
+      <a href={news.url} target="_blank" rel="noopener noreferrer">{title}</a>
     </h3>
-    <p class="news-summary">{news.summary}</p>
+    {summary && <p class="news-summary">{summary}</p>}
     <div class="news-meta">
       <span class="tag tag-news">{news.type}</span>
       <span class="news-source">{news.source}</span>

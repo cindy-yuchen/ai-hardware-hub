@@ -376,6 +376,17 @@ def find_placeholder_match(name, developer, products):
     return None
 
 
+def strip_html(s):
+    """去掉 HTML 标签与常见实体，返回纯文本（Google News RSS 的 title/summary 常带 <a> 等标签，且可能被截断成不完整标签）"""
+    s = s or ""
+    s = re.sub(r"<[^>]*>", "", s)  # 去掉完整标签
+    if "<" in s:                    # 残留被截断的不完整标签，只保留 < 之前的内容
+        s = s.split("<")[0]
+    s = (s.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+          .replace("&quot;", '"').replace("&#39;", "'").replace("&nbsp;", " "))
+    return s.strip()
+
+
 def clean_date(entry):
     t = entry.get("published_parsed") or entry.get("updated_parsed")
     if t:
@@ -446,8 +457,8 @@ def fetch_entries(rss_sources, per_source=8):
                 continue
             entries.append({
                 "source": entry_source(entry, source_name),
-                "title": entry.get("title", ""),
-                "summary": (entry.get("summary", "") or "")[:1500],
+                "title": strip_html(entry.get("title", "")),
+                "summary": strip_html(entry.get("summary", "") or "")[:1500],
                 "link": link,
                 "date": clean_date(entry),
             })
@@ -682,11 +693,11 @@ def track_products(products, news, product_slugs, dry_run):
         count = 0
         for entry in feed.entries[:3]:
             link = entry.get("link", "")
-            title = entry.get("title", "")
+            title = strip_html(entry.get("title", "") or "")
             # 双重去重：同 url（同源同文）或同标题（跨源转载）都跳过
             if not link or link in existing_urls or title in existing_titles:
                 continue
-            summary = (entry.get("summary", "") or "")[:1200]
+            summary = strip_html(entry.get("summary", "") or "")[:1200]
             # 快速路径：中文标题直接含产品名核心词 → 跳过 DeepSeek，直接采（省成本、防漏判）
             if quick_hit(p, title):
                 new_news.append({

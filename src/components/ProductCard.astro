@@ -27,7 +27,10 @@ const base = import.meta.env.BASE_URL;
     </span>
   </div>
   <div class="card-body">
-    <div class="card-dev">{product.developer}</div>
+    <div class="card-dev">
+      {product.developer}
+      {product.releaseDate && <span class="card-date">· {product.releaseDate}</span>}
+    </div>
     <h3 class="card-name">{product.name}</h3>
     <p class="card-summary">{product.summary}</p>
     <div class="card-meta">

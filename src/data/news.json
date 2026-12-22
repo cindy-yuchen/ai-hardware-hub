@@ -60,6 +60,46 @@
     "summary": "Kotaku 报道称，WHOOP 5.0/MG 无屏健身追踪器在圣诞节前降至历史最低价，并称其可替代 Google Fitbit。"
   },
   {
+    "id": "n-a36d8e0a62",
+    "title": "摩托罗拉以巧妙方案再战AI Pin，但真有人愿意佩戴吗？",
+    "date": "2026-12-21",
+    "source": "Digital Trends",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTGlPY0NiQmY2SkY0WS1INVc3clBCMC1iMml4UWFSNEJEbGpNbmFKU3FFOHB4dXpKOWV3bDBVbVFNU1pJMTJnaEdDWWRIRXBKYlp2U0ZpcW02Nm5yamJCQVpTNWVLX0stclg4aGNabkE5YjllWnM5ajVNQVA2dFNMT1BYVWdCWFRQRkdhWXNB?oc=5",
+    "product": "moto-ai-pin",
+    "type": "发布",
+    "summary": "Digital Trends报道称，摩托罗拉正以巧妙方案再次尝试AI Pin类可穿戴设备，但市场是否接受仍存疑问。"
+  },
+  {
+    "id": "n-daf781922c",
+    "title": "独家：摩托罗拉 Moto AI Pin 曝光，可穿戴 4K 摄像头，不使用时自动遮盖镜头",
+    "date": "2026-12-21",
+    "source": "MIXED News",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NY2RteFJRdVRRTnlwdUlrRGp6RFJhV1pDSEM3ZERBMTltQnVHVmhqcDdpMXZSOGJ5NUU5OHZpXzFlQXdaZC1yQUJEV1FmZEpvN2s2OHNKOWZMSUg5TTFocTFXX0liX0VMNHV5SFRRNnJzeXdrRnc?oc=5",
+    "product": "moto-ai-pin",
+    "type": "发布",
+    "summary": "MIXED News 独家曝光摩托罗拉 Moto AI Pin，这是一款配备 4K 摄像头、闲置时自动遮盖镜头的可穿戴设备。"
+  },
+  {
+    "id": "n-4df17545ee",
+    "title": "Meta智能眼镜Muse上手体验：既实用又令人不安",
+    "date": "2026-12-21",
+    "source": "Gizmodo",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qT0d2N2V2Znhscl9XYjhOMExoNk1pM203SDlXb2QtTWFrZGhYcDNpNDVWT1ZJejU3SVBHY05VamN6MVlzWUp3SnhBdXcteldaM3JUSXBYOVdzNXh1bjlTT01yS1BvZjZfUVI0TGNNM2pFY2Z5U2NfcVFPaw?oc=5",
+    "product": "meta-smart-glasses-muse",
+    "type": "评测",
+    "summary": "Gizmodo对Meta智能眼镜上的Muse功能进行了上手体验，认为其既实用又令人不安。"
+  },
+  {
+    "id": "n-549c8c981d",
+    "title": "ADR Studio 构想 AiPod Clip：一款适用于 iPhone 和 Mac 的可穿戴 AI 钥匙",
+    "date": "2026-12-21",
+    "source": "iPhone in Canada",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON09jVHByYkxmUi1JMFd0MURXejc2SW02cTFkeGFjcjVpN0NOVmpBcV8wdDE1ZlhfT0VaMVpHSTFybWd3Zi05eWlfVTdqNDNVNUtaQnRmUmt5cG5hSmFBOTItWW1yODFfVEREU1J5bXJTZUMtN0hwRDllZzVEaVZweTY4VXhzUlhiX29mYUhmaFV0c1F5ZU5vM09ZZDlhcmZRcU1jd05WaklFZ28ycFE?oc=5",
+    "product": "aipod-clip",
+    "type": "发布",
+    "summary": "ADR Studio 展示了名为 AiPod Clip 的可穿戴 AI 钥匙概念产品，可搭配 iPhone 和 Mac 使用。"
+  },
+  {
     "id": "n-8b7c7e1b3d",
     "title": "Oura Ring 5 仍维持黑五价格，这款时尚健身追踪器可省 100 美元",
     "date": "2026-12-20",
@@ -148,6 +188,16 @@
     "product": "apple-watch-ultra-3",
     "type": "舆论",
     "summary": "Woot 平台对 Apple Watch Ultra 3 提供 149 美元折扣，使其成为更划算的选择。"
+  },
+  {
+    "id": "n-6294ec06d2",
+    "title": "Muse正式上线Meta智能眼镜",
+    "date": "2026-12-20",
+    "source": "证券之星",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sVi1JSDNCRVJ5OTNucFlaODgwS3ZkczBROHN3WjQ3UWpKMWRRQURtcWpWTmFiZHdVdzF0aVd4Q2lUV3g5VjZuLW11TVYwUUZ4WkpNeC1UNF8yTGZIMHBjdjlB?oc=5",
+    "product": "meta-muse-bc16b1",
+    "type": "发布",
+    "summary": "行业研究指出Muse已正式上线Meta智能眼镜，同时两轮车降幅收窄、底部修复。"
   },
   {
     "id": "n-89872af387",
@@ -1118,6 +1168,16 @@
     "product": "garmin-fenix-8",
     "type": "更新",
     "summary": "Notebookcheck 报道，Garmin 一款高端智能手表的新固件更新已开始推送。"
+  },
+  {
+    "id": "n-c3962352ca",
+    "title": "喊一声就干活，“成都造”工作AI眼镜下个月“上岗”",
+    "date": "2026-12-17",
+    "source": "每日经济新闻",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wX3JDd3Q1eWxMYmNoRHk5bzlSai1vRXZFSVFMWFZoTHRETVd3VElYOXZmVkRHSWt4c3NUQUVuVGFTd0Ywc0ZsR0c0MXRQdllna1NNXzdwRGNfUFB0MjdEZUN3X05adw?oc=5",
+    "product": "ai-01a7e5",
+    "type": "发布",
+    "summary": "“成都造”工作AI眼镜支持语音指令操作，预计下个月正式上岗投入使用。"
   },
   {
     "id": "n-e7fd9e814e",
@@ -4100,6 +4160,16 @@
     "summary": "TechGearLab 发布三星 Galaxy Fit3 智能手环的评测文章。"
   },
   {
+    "id": "n-e03c479ab3",
+    "title": "Garmin Venu 4 评测：TechGearLab 实测与评分",
+    "date": "2026-11-26",
+    "source": "TechGearLab",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRG5ZNDJUdnRYNGFmeVJMSEhUVFRwcEx0N080ODNwVkYzYkFHVDJVa1JQQUhxS0hDekdQLTE0a1FOdXlnTGhMU1dJQ2NYUG81ZXYtY2VaakpDazM1WENHU0N3RTM2LTkxQThLWjhCLXB3Z0dvOHdKajJSYkYwSUw4aFBkN0JWSDg?oc=5",
+    "product": "garmin-venu-4",
+    "type": "评测",
+    "summary": "TechGearLab 发布 Garmin Venu 4 智能手表的实测评测与评分。"
+  },
+  {
     "id": "n-5209208525",
     "title": "Nothing 全面展示其 AI 耳机及充电盒",
     "date": "2026-11-25",
@@ -4378,6 +4448,16 @@
     "product": "comu-note-pro",
     "type": "评测",
     "summary": "ZDNET 对 Flowtica Verso 与 Comulytic Note Pro 两款产品进行对比评测，指出其中一款在速度和价格上更胜一筹。"
+  },
+  {
+    "id": "n-b156870e59",
+    "title": "Suunto 在夏季前推出澳大利亚黑色星期五促销",
+    "date": "2026-11-20",
+    "source": "Plataforma Media",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3A1b1luRzVvRGQ1UGh3azFaeWJMVGxiTWx1R1FldmtnRUg3VUdLNEp6VEpicWJmUkZEa0ZHWmNOSktsSVk1QVRiTzE3RDhqZUNRQkdLMDdUdkhocGFLOHFWUllxMkR5UUtVWExwdzVkTF9tN083dlNhbllVY3BLeTRLaWlnTFVjcDZrOVhnaHVvazNGZnFmdFJ5by04Zmp4bTBhY0FCM2ZaV1hfLTljM0xR?oc=5",
+    "product": "suunto-ocean",
+    "type": "舆论",
+    "summary": "Suunto 在澳大利亚推出黑色星期五促销活动，为夏季户外季预热。"
   },
   {
     "id": "n-a920059ec1",
@@ -5230,6 +5310,16 @@
     "summary": "Maison et Domotique 对 Boya Notra Neo AI 录音笔进行了为期两个月的长期评测，分享其替代传统笔记本的实际使用体验。"
   },
   {
+    "id": "n-f80536ccae",
+    "title": "抢先看：Coros Dura 2 Solar 如何完善 GPS 自行车码表",
+    "date": "2026-10-22",
+    "source": "Bike Magazine",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pQ2VLTzBINEx1UkJhS1B6MGZKQm1jOVZmbTNJMXBkTHdTTDU2bUxjVWp6aDM5MlEtVXNZME5GR0NBSU9UNTNyRER2X2VIdW1xWC1tOUI3RFVtX3pka0VlMDhIQ2FfQUZsa3E2c0pVREJLUXNnUHlQd0NmbF9EZw?oc=5",
+    "product": "coros-dura",
+    "type": "评测",
+    "summary": "Bike Magazine 抢先体验 Coros Dura 2 Solar 太阳能 GPS 自行车码表，介绍其改进之处。"
+  },
+  {
     "id": "n-2f7d1fa3bd",
     "title": "Timekettle 为 X1 会议实时翻译新增自定义术语支持，提升翻译准确度",
     "date": "2026-10-21",
@@ -5920,6 +6010,16 @@
     "summary": "AndroidGuys 发布 COROS PACE 4 Pro 运动手表的评测文章。"
   },
   {
+    "id": "n-4449e04f39",
+    "title": "Meta抢先OpenAI进入消费级AI设备市场，但扎克伯格策略仍待验证",
+    "date": "2026-09-24",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWFoS2dEa29qdy14MkFpekZ4aXdWME1URHhNZDlMNGVWUC1TQmMxUFZsTkJXbFF2WXdNeWc1U3Y4a2Ezd2JLZ282ME5JSDk2a2FXc0doUFkwM2F1V3laSFlwV2VfNEd4RFpQdWtXWm1odnZMZVpLeDhUZ1FLeHZwRHl6QjN2ZDhv0gGOAUFVX3lxTE43amNmdENubU9qV3NheHc5SzI5b1JsVkhURjZ5dTVUdi10eDlJaDh2aFg4TkhVY1VrVUY4ZkJ1cFM0MWF1LVA5b0pRVGZ4a1ppTHFwNHdneExRRFlSSnBWaUJadmdJWE41ZXhqLTFCTHhyQmhRajBLWFpiU1FjUHlYdUlrdjFfLVA4c2gwQ3c?oc=5",
+    "product": "openai-ai-pendant",
+    "type": "舆论",
+    "summary": "CNBC报道Meta先于OpenAI推出消费级AI设备，但扎克伯格的策略尚未得到验证。"
+  },
+  {
     "id": "n-7ba1f0c40a",
     "title": "Halliday G2 智能眼镜专为会议设计，而非摄像头",
     "date": "2026-09-23",
@@ -6028,6 +6128,16 @@
     "product": "coros-pace-pro",
     "type": "评测",
     "summary": "Road Trail Run 多位测试者对 Coros Pace 4 Pro 运动手表进行了评测。"
+  },
+  {
+    "id": "n-61aed64cf0",
+    "title": "OPPO AI心力球亮相：全天候主动式AI硬件 先行者体验价499元 - 新浪财经",
+    "date": "2026-09-22",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbVM4M0drYU1sRzNKRC11SUtUSS1xWlBNY3dNNGllOW5tbzhkNE1uejF4djRISjFsbjRwSDdTeHNyeFA1NkRlOWNhbHJIN2R2SzQzWUtvS3BqVWpYUmVIQmlQUzhXYXNTckc5bkthdVVKdXhnLWNrWHdaT005SC0tR1haUFpkZw?oc=5",
+    "product": "oppo-xinliqiu",
+    "type": "发布",
+    "summary": "OPPO AI心力球亮相：全天候主动式AI硬件 先行者体验价499元  新浪财经"
   },
   {
     "id": "n-05840aceb1",
@@ -6188,6 +6298,16 @@
     "product": "ai-c33d9a",
     "type": "发布",
     "summary": "安克联合飞书发布安克AI会议耳机，定价1799元。"
+  },
+  {
+    "id": "n-29a5410c83",
+    "title": "Digital Trends 评测：Comulytic Note Pro AI 录音笔",
+    "date": "2026-09-14",
+    "source": "Digital Trends",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2VqTmI3VHYwemxYWHRRVDI0aFNoSXJzRkhhTG52bHVTRlAwUlM1UlJ6RkNGVVRDNHk4OFZEMk5ud052aVdOZUFrTVgyUU9GN3VrRnhObW5feWxkdGFRNEFuemt0TF9RZTRDR3JUUWhyV1FiUmx4XzRqSG9rQWd6VEVrSnVCWlF6TWl6eTBUMDlPOWo2OURWamdzRHZXVTdGUDVZckdzbHp3Z1Bsck1Pd2g5VFVYZzFQSDB0Rw?oc=5",
+    "product": "comu-note-pro",
+    "type": "评测",
+    "summary": "Digital Trends 编辑体验 Comulytic Note Pro 后表示，这款 AI 录音笔出乎意料地实用。"
   },
   {
     "id": "n-8cf116c793",
@@ -6728,6 +6848,16 @@
     "product": "ai-9d23d1",
     "type": "舆论",
     "summary": "36氪报道闪极AI眼镜从999元到2699元的产品与定价变化，并探讨创始人张波能否借此实现翻盘。"
+  },
+  {
+    "id": "n-043cdcb90c",
+    "title": "拆解报告：Mobvoi出门问问TicNote企微版AI Note",
+    "date": "2026-08-19",
+    "source": "电子技术设计",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04SEFmaVFBeFU0MndQalNHZFdWUks4ejdEbGRZVkRhTW1wTHNaeHVxVk10c0NVcGl3NFZCZWNCdHc2akxPZEJjbUVsRm10Z2tJWlJnb2xmRQ?oc=5",
+    "product": "ticnote",
+    "type": "评测",
+    "summary": "电子技术设计发布出门问问TicNote企微版AI Note的拆解报告，展示其内部结构与硬件设计。"
   },
   {
     "id": "n-732d4ebe2b",
@@ -7408,6 +7538,16 @@
     "product": "ringconn",
     "type": "发布",
     "summary": "RingConn宣布与《指环王》IP联名推出智能戒指，被视为中国智能戒指品类领跑实力的体现。"
+  },
+  {
+    "id": "n-1cbd6d189d",
+    "title": "三星确认 Galaxy Ring 2 即将推出，或支持 iOS",
+    "date": "2026-06-30",
+    "source": "Tom's Guide",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2VyR1dfVmUwdmxhcXBFd0YxRHBfN2t6aVJNVlVIVFRyWDJ2VlMyN1dJU3NqXzFUb09UT0tGTkU1Y3h4bU9ieVg3LUxIQWdVR3pkekFGTWs4MUpTTjRlcDJid2FCdW0tdXdWblJTQWVfckg5QXY2endYT2wtTDlmU3FmcTUxOWc0TkpGQmREZ1BnQ2RObUcteEYwcEZHYnFBMFlUSXpvZXE5SDZ3YmdRNHpNcDkya2xUbkt3?oc=5",
+    "product": "samsung-galaxy-ring-2",
+    "type": "发布",
+    "summary": "三星官方确认 Galaxy Ring 2 即将推出，并暗示其可能兼容 iOS 设备。"
   },
   {
     "id": "n-ca254fc1e5",
@@ -9658,6 +9798,16 @@
     "product": "code27-character-livehouse",
     "type": "发布",
     "summary": "PC Gamer 报道了 CES 上展示的迷你动漫少女赛博监狱装置，即 CODE27 Character Livehouse。"
+  },
+  {
+    "id": "n-527585b478",
+    "title": "CES 2025开展！未来智能“viaim”品牌北美首秀",
+    "date": "2025-01-08",
+    "source": "TOM科技",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PMUxKRXBtVGFJR2RHRUlpaWtWOWtGLW1iUUhnSUN4aklLZDJZZm1sNnltZFN1ZU9Wenh0V0YzZElhM09QX2RpTnhDTUhQQkczSUxTX3p3?oc=5",
+    "product": "viaim-recdot",
+    "type": "发布",
+    "summary": "未来智能旗下viaim品牌在CES 2025完成北美首秀。"
   },
   {
     "id": "n-011",

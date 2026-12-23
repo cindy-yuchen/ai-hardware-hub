@@ -25,6 +25,32 @@ def normalize(s):
     return re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]+", "", (s or "").lower())
 
 
+GENERIC_HINTS = ["智能眼镜", "ai眼镜", "ai耳机", "智能戒指", "ai戒指", "录音耳机", "翻译机",
+                 "陪伴机器人", "ai挂件", "随身设备", "ai硬件", "智能手环", "智能手表", "词典笔",
+                 "玩具", "学习机", "故事机", "闹钟", "早教机", "儿童手表", "学伴机", "随身助手",
+                 "录音笔", "录音卡", "录音豆", "翻译", "耳机", "眼镜", "戒指", "手表", "手环",
+                 "挂件", "机器人", "音箱", "鼠标",
+                 "小度", "天猫精灵", "豆包", "夸克", "小爱", "星火", "文心", "通义", "混元", "讯飞", "iflytek"]
+
+
+def is_brand_category_generic(name, developer, product_type):
+    """「品牌+AI+品类」泛称：去品牌+子品牌+AI+品类词后只剩代际/纯数字/空（AI 眼镜除外）"""
+    if product_type == "glasses":
+        return False
+    s = normalize(name)
+    d = normalize(developer)
+    if d:
+        s = s.replace(d, "", 1)
+    s = re.sub(r"ai|smart|智能", "", s)
+    for w in GENERIC_HINTS:
+        s = s.replace(normalize(w), "")
+    s = re.sub(r"第[一二三四五六七八九十\d]+代", "", s)
+    s = re.sub(r"[2-9]\s*代", "", s)
+    s = re.sub(r"f\d+$", "", s)
+    s = re.sub(r"[\s\-_.]+", "", s)
+    return not s or re.fullmatch(r"\d+", s)
+
+
 def main():
     ps = json.load(open(PRODUCTS_PATH, encoding="utf-8"))
     issues = defaultdict(list)
@@ -35,6 +61,10 @@ def main():
             issues["描述性泛称名"].append(name)
         if re.search(r"观影|巨幕|投屏|头显|birdbath|vision\s*pro|quest", low):
             issues["疑似非 AI（AR/VR 观影）"].append(name)
+        if re.search(r"f\d{1,2}$", low):
+            issues["代际编号编造(F后缀)"].append(name)
+        if is_brand_category_generic(name, p.get("developer") or "", p.get("productType") or ""):
+            issues["品牌+AI+品类泛称"].append(name)
         if not (p.get("developer") or "").strip():
             issues["缺厂商"].append(name)
         if not (p.get("cover") or "").startswith("http"):
@@ -53,6 +83,14 @@ def main():
         dup[normalize(p.get("name") or "")].append(p.get("name") or "")
     dups = [v for v in dup.values() if len(v) > 1]
 
+    # 同型号前缀出现多个 F 代际 → 批量编造
+    gen_groups = defaultdict(list)
+    for p in ps:
+        m = re.search(r"^(.*?)f\d{1,2}$", (p.get("name") or "").lower())
+        if m:
+            gen_groups[m.group(1)].append(p.get("name") or "")
+    fabric = {k: v for k, v in gen_groups.items() if len(v) >= 3}
+
     print(f"产品总数 {len(ps)}")
     for k, v in issues.items():
         print(f"- {k}: {len(v)}")
@@ -61,6 +99,9 @@ def main():
     print(f"- 重复产品名: {len(dups)}")
     for d in dups[:5]:
         print("    " + " / ".join(d))
+    print(f"- 同型号批量代际编造: {len(fabric)} 组")
+    for k, v in list(fabric.items())[:5]:
+        print("    " + f"{k}…: " + "、".join(v[:3]) + (f"（共{len(v)}个）" if len(v) > 3 else ""))
 
 
 if __name__ == "__main__":

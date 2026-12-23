@@ -213,8 +213,10 @@ BACKFILL_SYSTEM = (
     "venture=AI明星创业公司(知名创始人/大额融资)，indie=独立新锐/众筹起家。\n"
     "硬标准：只列「具备明确 AI 能力」的产品（接入大模型/语音助手/摄像头多模态识别/AI 转写翻译/AI 健康/陪伴等）；"
     "排除纯 AR 观影/投屏眼镜（如雷鸟 Air、XREAL Air、Rokid Max、魅族 StarV View）、普通蓝牙耳机、普通智能手表、VR 头显。\n"
-    "产品名必须具体到型号/系列名，不要泛称；价格与日期不确定就留空，不要编造。\n"
-    "只列真实存在的、知名的产品，不要编造。"
+    "产品名必须具体到官方型号/系列名（如「小米 AI 眼镜」「讯飞 SR702」「索尼 ICD-TX660」），严禁「品牌+品类」式泛称。\n"
+    "严禁以下编造模式：① 给同一品牌按品类批量凑数（如「OpenAI AI 耳机/录音/玩具/翻译」各一个、日期价格全相同）；"
+    "② 给同一型号编造连续代际（如「ICD-TX660F1/F2/…/F20」「学习机 1代/2代/3代」）；③ 统一日期统一价格的模板化批量输出。\n"
+    "价格与日期不确定就留空，不要编造。只列真实存在、有据可查的产品，宁可少列也不要凑数。"
 )
 
 
@@ -251,6 +253,11 @@ RUMOR_HINTS = ["传闻", "据传", "爆料", "疑似", "rumor", "reportedly", "�
 GENERIC_CATEGORY_HINTS = [
     "智能眼镜", "ai眼镜", "ai耳机", "智能戒指", "ai戒指", "录音耳机", "翻译机",
     "陪伴机器人", "ai挂件", "随身设备", "ai硬件", "智能手环", "智能手表", "词典笔",
+    "玩具", "学习机", "故事机", "闹钟", "早教机", "儿童手表", "学伴机", "随身助手",
+    "录音笔", "录音卡", "录音豆", "翻译", "耳机", "眼镜", "戒指", "手表", "手环",
+    "挂件", "机器人", "音箱", "鼠标",
+    # 子品牌/助手词（去掉不影响具体型号判断）
+    "小度", "天猫精灵", "豆包", "夸克", "小爱", "星火", "文心", "通义", "混元", "讯飞", "iflytek",
 ]
 
 VALID_PRODUCT_TYPES = {
@@ -283,6 +290,9 @@ def validate_product(name, developer, product_type, developer_type, summary=""):
     # 2.7 描述性名称含「的」（如「带摄像头的AI耳机」）
     if "的" in name:
         return False, "泛称（描述性名称）"
+    # 2.8 代际编号编造：型号带 F1~F20 / 第N代 / N代 等批量代际后缀
+    if re.search(r"f\d{1,2}$", low) or re.search(r"第[一二三四五六七八九十\d]+代", name) or re.search(r"[2-9]\s*代$", name):
+        return False, "代际编号编造"
     # 3. 无品牌（developer 是"未知/未披露"等）
     if any(w in developer for w in ("未知", "未披露", "Unknown", "未提及")):
         return False, "无品牌"
@@ -294,8 +304,8 @@ def validate_product(name, developer, product_type, developer_type, summary=""):
     stripped = re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]", "", stripped)
     if len(stripped) <= 1:
         return False, "泛称（纯品类词）"
-    if stripped and stripped in normalize(developer):
-        return False, "泛称（品牌+品类）"
+    # 注：「品牌+品类」泛称（如「小米AI玩具」「影目科技智能眼镜」）不在此硬拦——因为「小米AI眼镜」「Vilo智能戒指」
+    # 「讯飞翻译机4.0」这类品牌+品类命名也是真实官方名，硬拦会误杀；这类问题由 audit.py 定期扫描提示、人工判断。
     # 5. 字段合法性
     if product_type not in VALID_PRODUCT_TYPES:
         return False, f"非法产品类型 {product_type}"

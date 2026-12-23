@@ -80,6 +80,86 @@
     "summary": "Cybernews报道称，网上出现了一份教人自制售价350美元的Oura智能戒指的指南。"
   },
   {
+    "id": "n-50b5907aae",
+    "title": "Siri迎来新对手：一款售价99美元的iPhone保护壳内置AI助手",
+    "date": "2026-12-23",
+    "source": "Digital Trends",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbmJoRkwwRFJmSTFCbERGbDVuelNDOW1zOS14bzB0b0tUUFN1U1hKNzlyOGRnYTdmZ3hsMVhFNEwyYmZfazl6RGtUMDN0amR5Z2hjejNjUVhxQnRnSFRQU3BaUzNUdldiWXNfbTRjZUI2UlBoUGYyTlNSZFJrdUVUN21ZNFFMeWtweWM2NEZfd29vdjlGWjhmc0pn?oc=5",
+    "product": "jarvis-iphone-case",
+    "type": "发布",
+    "summary": "Digital Trends报道称，一款售价99美元的iPhone保护壳内置了可与Siri竞争的AI助手。"
+  },
+  {
+    "id": "n-c15a39a7c1",
+    "title": "Google 与三星再次推送智能眼镜更新",
+    "date": "2026-12-23",
+    "source": "Droid Life",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2VfZVRJRllRQUtQQmVSenFJVEhLb2VndC1USDBjXzZqb3dSYTUtNnA4WVdrQ201NXhFTzZPZTJUSHBRZ1hRX3pXTjhGTnZLSjg5RXQ2VVhEcEpGZnZrT1p1V1pWYjRIX0pyb2cyMVcxVjNUQWVjSHdyOTR4OWpZZ1lNM1pHVVZpMFN5alJDMHZ4TUR3YzRn?oc=5",
+    "product": "google-intelligent-eyewear",
+    "type": "更新",
+    "summary": "Google 与三星为智能眼镜产品推送了新一轮软件更新。"
+  },
+  {
+    "id": "n-ec42eeefb8",
+    "title": "我佩戴谷歌智能眼镜一个月：它有力地证明了把 AI 戴在脸上的价值",
+    "date": "2026-12-23",
+    "source": "Mashable",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFBnNkFQMm1Xc29fdVoxMHc1NEROLVlraTk1S1hsV1JnNnVqQ08zbVZyZTdZVFY4ZGotcEtHNFJIa05zSkNQWjVCQW1mTnZXRzM5a2pJUTFBX0ZrYVdzc0lnZ29SOUpLUnRSWUZIS2VRWmZKYm5PZkFOMHhPR2ZIcndWamgtN090S0Y4U29ZbnQ1WUYzclYzb1ZmY1p1RklvWkRn?oc=5",
+    "product": "google-intelligent-eyewear",
+    "type": "评测",
+    "summary": "Mashable 记者佩戴谷歌智能眼镜一个月后，认为这款产品有力地证明了将 AI 戴在脸上的价值。"
+  },
+  {
+    "id": "n-174084ba7f",
+    "title": "TCL AiMe 机器人在 CES 2027 亮相：AI 寓教于乐伴侣详解",
+    "date": "2026-12-23",
+    "source": "stupidDOPE",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jS1U3cG82TmlxTlhibjZJeWo4ZDQ2TWRPeURlVm53WFFoYm5NaWFZazItTG5ISnRsdXNBUEMwYkI3MGlnelQ1Z3REc2R2eDdXSnhIVkxLa01xbWhWcUpscjVXNWxQcFRrNnJXWUhFQUpnY1BRdGxmaGlR?oc=5",
+    "product": "tcl-ai-me",
+    "type": "发布",
+    "summary": "TCL 在 CES 2027 上展示 AiMe 机器人，定位为 AI 寓教于乐伴侣，stupidDOPE 对其功能进行了解读。"
+  },
+  {
+    "id": "n-0bac4843b9",
+    "title": "2026年最佳AR眼镜榜单：显示眼镜排名与价格",
+    "date": "2026-12-23",
+    "source": "https://vr.org/",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1aTjNjUTJzcGlESkJtQ0RwdEFoelpSSzF3UGVwMWlzYW1kNVpfamhCbkUzeTdwd0ZQLXBKZ2x3?oc=5",
+    "product": "xreal-one",
+    "type": "评测",
+    "summary": "vr.org发布2026年最佳AR眼镜榜单，对显示类眼镜进行排名并列出价格，XREAL One位列其中。"
+  },
+  {
+    "id": "n-8a2669344e",
+    "title": "如何选择适合你的 Meta 智能眼镜",
+    "date": "2026-12-23",
+    "source": "www.meta.com",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMlhEQ3B0M24waU4xR1kyQzFKS1V6bDhLWHZEVFU3cVVDS0Q2M2doSnJfRERFdl84ZmVRUjhEdHFiR21hV2Y2VWFwQndnTWF2Z1gxWDZHN0pyOTh1SzZ0NFZ2UlVLQWFoNF9YdUFIa3VjUXdaalVDVUdhN1RxUkQ5SHM1YXM?oc=5",
+    "product": "oakley-meta-hstn",
+    "type": "更新",
+    "summary": "Meta 官方商店发布选购指南，帮助用户在不同 Meta 智能眼镜型号之间做出选择。"
+  },
+  {
+    "id": "n-0265f92b42",
+    "title": "Oakley Meta Vanguard 智能眼镜降价 75 美元，适合跑步和骑行",
+    "date": "2026-12-23",
+    "source": "Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NMElvT1M2dVVIeXJKQk1WTFg5TXc5SXI5Mm1QY0wzTjZULUxLX0Q0N0k3dWpvZnl2eDJLb0tObUJIc1ZhVzBFUTEySmIxTkM0SFJFYkJBUDhWWHlhWVhNVkpmTzF2dWN6dkJfRS1lVzAtMEtjcGc?oc=5",
+    "product": "oakley-meta-vanguard",
+    "type": "舆论",
+    "summary": "Android Authority 报道，Oakley Meta Vanguard 智能眼镜面向跑步和骑行场景，现降价 75 美元。"
+  },
+  {
+    "id": "n-7e8a7fea1a",
+    "title": "小米AI眼镜Pro与Meta Muse Charm：AI穿戴设备新篇章",
+    "date": "2026-12-23",
+    "source": "潮起网",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jWURMX0hDdTVFUElsdHZwa2JMUHV4elhEMnZ6dzdhM2NZQVROdFRoRHNIcjRQb0txSWtYdV9Dc0FfYlhON2k3Z3c1c1R2aTZpRFlHdDNiSXgzWFRiZmcyR2VQX1F5S3M?oc=5",
+    "product": "ai",
+    "type": "发布",
+    "summary": "潮起网新品汇栏目介绍小米AI眼镜Pro与Meta Muse Charm，称其开启AI穿戴设备新篇章。"
+  },
+  {
     "id": "n-841102e36b",
     "title": "Innovative Eyewear 的 Lucyd Armor AI 智能安全眼镜现已上线 Lowes.com",
     "date": "2026-12-22",
@@ -198,6 +278,26 @@
     "product": "heypcb-aura",
     "type": "发布",
     "summary": "HeyPCB 推出 Aura 智能戒指，采用开放硬件设计，支持可定制电子元件和无线充电。"
+  },
+  {
+    "id": "n-5aa6acc169",
+    "title": "Meta 为 Ray-Ban Display 视频通话引入逼真“全息”虚拟形象",
+    "date": "2026-12-22",
+    "source": "Road to VR",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXloRHVTUWNoQk50Z1Zad2JDYUJpdHNFMWZ5WUhBVXl0dTZnTnozYW5KbzBrU1lwOHhwUzVtOElaSmxMUGZ4OXBOREVtRmlmdkllaUJjbDViYlB0NkM4T05STFpGV1VXVURlWE9WU09nWTc0Q21ocTRHRE1qMEZEaUZn?oc=5",
+    "product": "ray-ban-display",
+    "type": "更新",
+    "summary": "Meta 在 Ray-Ban Display 的视频通话功能中加入了照片级逼真的“全息”虚拟形象。"
+  },
+  {
+    "id": "n-ce5f849a76",
+    "title": "Halliday G2 评测 - AndroidGuys",
+    "date": "2026-12-22",
+    "source": "AndroidGuys",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWEQxT0xqS3BOTGo0M0Z6VEVjaUtFRjBDcS1FbFFGYlRCbVFoZ3NqVWZEaUZ5d3ktU2pZbV9OSFVxMl9JNGNMSHhnUFlfVXJvREVWbnBvOHBVWlVWWmZISFdMcUVtSVVEdDlQUy1B?oc=5",
+    "product": "halliday-glasses",
+    "type": "评测",
+    "summary": "AndroidGuys 发布了对 Halliday G2 智能眼镜的评测。"
   },
   {
     "id": "n-f915f00f9c",
@@ -440,6 +540,16 @@
     "summary": "惠普在PC之外布局Poly、HyperX、OneWorkplace、Vyopta及Humane AI相关资产，涉及Humane AI Pin所属的Humane AI业务。"
   },
   {
+    "id": "n-c5de3057d0",
+    "title": "Halliday 发布 599 美元第二代 AI 眼镜，可实时追踪会议决策",
+    "date": "2026-12-20",
+    "source": "finance.biggo.com",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FeERLYVdMdFBNSDhYTzJXV0VLTU0wRVU4VjV6RHNTc21XRE00b1BtZl9MbFJoOENWenVISU9ybmo0MHVwcFc4d1F5bGVYNGNWR1pkcFZJSElaMG1RTV95U19HaUlZd1E3VHc3cnpDNDd1YUFIT1E?oc=5",
+    "product": "halliday-glasses",
+    "type": "发布",
+    "summary": "Halliday 推出售价 599 美元的第二代 AI 眼镜，主打实时追踪会议决策功能。"
+  },
+  {
     "id": "n-89872af387",
     "title": "科大讯飞推出AI鼠标AM60，到手657元",
     "date": "2026-12-19",
@@ -578,6 +688,26 @@
     "product": "ringconn-gen3",
     "type": "评测",
     "summary": "TechSpective 发布了对 RingConn Gen 3 智能戒指的评测。"
+  },
+  {
+    "id": "n-d1b0a8dbff",
+    "title": "华为智能眼镜2实测：399元配镜，898元拿下钛空飞行员款",
+    "date": "2026-12-19",
+    "source": "手机新浪网",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9obWl6SzhDUHRoMHBSNTNUZkVyMVFPRGhBMktvZ1ZoUTM2V19FcVdNaEZQOG11enIzTnJMUFRJVVVtRTZpNTMzOFRJMDFaa0dLRjF4TTg5UUxCeXhxMHIwREJadw?oc=5",
+    "product": "2",
+    "type": "评测",
+    "summary": "新浪实测华为智能眼镜2的配镜方案，介绍399元配镜及898元钛空飞行员款等选择。"
+  },
+  {
+    "id": "n-bcd03977b6",
+    "title": "司徕柏×华为智能无框镜：低调有质感的智能穿搭单品",
+    "date": "2026-12-19",
+    "source": "微博",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PdS1sX01aZEpReUxwNnhxU05hQzdzUzl3aDd6LVdXZ0ZYbFJLSkR3RTZsQnpSb1BMNi1tSFROQzJJNGFQZGdCQjBvSDFMNzYxNHJVRXVDZ2w0WFY2RGFrUnhEM0J2dFp3YU5KZV9iMA?oc=5",
+    "product": "2",
+    "type": "发布",
+    "summary": "司徕柏与华为合作推出智能无框眼镜，主打低调有质感的智能穿搭风格。"
   },
   {
     "id": "n-31436666b4",
@@ -2800,6 +2930,16 @@
     "summary": "Android Central 报道小米最新智能音箱，其外观设计被形容为像《机器人总动员》中的可爱机器人。"
   },
   {
+    "id": "n-3384cb0647",
+    "title": "Intuition Robotics 的 ElliQ 将在 CES 2027 展示面向老年人的主动式 AI 陪伴机器人",
+    "date": "2026-12-14",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWdyTlpIRjgxTV84ODZNOGF6Q3VYb2libkoxSVFiM1pxT0lEaGNvc3pYSllLdkpWMmZ3ZlNnZEhrcGZ2Zlo5amplVGJSLUQwY0xiMkdLR2lsVk1FRmc4S0xMTDVjMTFDN2Z2OHd2U3ZvWnZBdlVkT0FtYjFZa3RXSE5WcVJtMjZ3Nk5ka2RaWnpJbnNyNkFtUDlITkVtdDFHaTdLWGp5dTZXZzg?oc=5",
+    "product": "elliq",
+    "type": "发布",
+    "summary": "Intuition Robotics 宣布其面向老年人的主动式 AI 陪伴产品 ElliQ 将在 CES 2027 上亮相展示。"
+  },
+  {
     "id": "n-1d8255399e",
     "title": "Rokid Color全彩AI眼镜即将登陆Kickstarter：双眼全彩显示，配智能戒指手势操控",
     "date": "2026-12-13",
@@ -3438,6 +3578,26 @@
     "product": "li-auto-ai-glasses",
     "type": "融资",
     "summary": "据雷峰网独家消息，理想AI眼镜业务或将独立融资，并由范皓宇担任负责人。"
+  },
+  {
+    "id": "n-2dd2b3223a",
+    "title": "戴上Google Lens：一周体验“智能眼镜”",
+    "date": "2026-12-10",
+    "source": "WIRED",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmEwR0plUHBmYXhhVDdmdnBCVDRGRFJaVDVJMVNRWkFaLTBnVGd4S2MxdXk2a1o4V3h2ZHdCelhwNmNEbGV5eVpBeHJ3dFY4ZzhSTk96bWVNZlVMQjRmVDZjZ3JlQlFCVk5MUWZzUkpLOVMzWTVjalBJMW1HQ2VMN2RmUWdSZ0Y4bEFLbWJWZGpCTFlMTHFYdDFlU1k?oc=5",
+    "product": "google-intelligent-eyewear",
+    "type": "评测",
+    "summary": "WIRED记者用一周时间体验了Google的智能眼镜，将Google Lens直接呈现在眼前。"
+  },
+  {
+    "id": "n-f9a370ecc4",
+    "title": "雷鸟第四代全彩光学系统即将亮相，全彩智能眼镜迎关键技术突破",
+    "date": "2026-12-10",
+    "source": "DoNews",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUzhWOVlyZkphVlpnZmpZSWJ0a25UN3JHdkhVVXFFSndoZnJkNDVPMnhSTDkxaTJNajFCdUZRdS1ndHdMbTZmTlVjODJqWFQySnRWR29EQnZDVUtxWGc?oc=5",
+    "product": "x3-pro",
+    "type": "发布",
+    "summary": "雷鸟宣布第四代全彩光学系统即将亮相，被视为全彩智能眼镜领域的关键技术突破。"
   },
   {
     "id": "n-4fff717fb0",
@@ -4290,6 +4450,16 @@
     "summary": "SwitchBot在成立十周年之际发布AI机器人伴侣KATA Friends mini，起售价17,980日元。"
   },
   {
+    "id": "n-7a3a882db4",
+    "title": "雷鸟创新携手德国电信联合推出代理式AI智能眼镜",
+    "date": "2026-11-30",
+    "source": "SEMI大半导体产业网",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1feExIUUFnY29GUmpkWXFtV0F1dzlCMnVHWWNoYnNsMk9rbHB2eWg3VjA0Tk5sOHFzaTYzSU9zdFVPbWtybnF3NWZlX1pQUVFQMkx3Z3B3VXk?oc=5",
+    "product": "x3-pro",
+    "type": "发布",
+    "summary": "雷鸟创新与德国电信合作推出代理式AI智能眼镜，拓展海外市场。"
+  },
+  {
     "id": "n-0462421d88",
     "title": "Plaud 可穿戴 AI 录音转录器降至历史最低价，支持 112 种语言",
     "date": "2026-11-29",
@@ -5138,6 +5308,16 @@
     "product": "oneplus-watch-2",
     "type": "评测",
     "summary": "Engadget 盘点了使用一加智能手表的优点与不足，涉及 OnePlus Watch 系列的整体使用体验。"
+  },
+  {
+    "id": "n-cbcfcc500b",
+    "title": "Aina 智能戒指发布：在你与 AI 代理之间加入屏幕和摇杆 - remio",
+    "date": "2026-11-09",
+    "source": "remio",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMktranAtc09MQWtHaU5NOEhtYVFvRzQ5TFo2TS15QTlCU1FGMmRJQW4wOF9FanoyY1FBSG5pTGFlMW5jcUJCT0haMEhmUWpzTHVLYm9yUzVKdXMzaDdoVnNrU0ZPYUY3TFdsQzR0U2lGYUExbkhKZTRoZmQ0Z2FSb2NaaDgtdHVncW9CYmFORWRTR0Rkb2tidGE5czdDelNkb25qbUNsU2JLVXM?oc=5",
+    "product": "aina-smart-ring",
+    "type": "发布",
+    "summary": "Aina 智能戒指发布：在你与 AI 代理之间加入屏幕和摇杆  remio"
   },
   {
     "id": "n-65f747691f",
@@ -6288,6 +6468,26 @@
     "product": "polar-vantage-m3",
     "type": "更新",
     "summary": "Polar 向包括 Vantage M3 在内的六款手表推送 6.0.18 固件更新。"
+  },
+  {
+    "id": "n-ad197d9d22",
+    "title": "智能眼镜“影目科技”致歉：发热与第三方应用有关，国内用户不受影响",
+    "date": "2026-09-30",
+    "source": "ThePaper.cn",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwZjk5anRHOWZYUVlpWllMSEI0RzRQUDFyN2EyNV9LRGdlT3JXUDZRUnBKWjljdHh0VlpGMnNyUzVTellXTDREVlBRRlVFcWNETVlrZlkwRjVrTXFkMEZzSQ?oc=5",
+    "product": "inmo-air-3",
+    "type": "舆论",
+    "summary": "影目科技就智能眼镜发热问题致歉，称发热与第三方应用有关，国内用户不受影响，并将持续完善内容生态安全机制。"
+  },
+  {
+    "id": "n-2586a903fa",
+    "title": "影目INMO AIR3在美国被召回：CPSC披露10起过热报告，涉及1643副眼镜",
+    "date": "2026-09-30",
+    "source": "凤凰网",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kWVBvLWI1aWdNeDM3bDFndDJ1VG9LdlNaMHIxS2xWTjhmSFA0YXZYSW1vaUZpT1RvS2hLOTlJcGg3Q1pVZklkNHYxY3Y1eUFMcnc?oc=5",
+    "product": "inmo-air-3",
+    "type": "舆论",
+    "summary": "美国消费品安全委员会（CPSC）披露影目INMO AIR3智能眼镜存在过热风险，已收到10起过热报告，涉及1643副眼镜被召回。"
   },
   {
     "id": "n-44a2f18ccf",
@@ -11170,6 +11370,16 @@
     "summary": "我爱音频网在CES 2024期间对时空壶进行专访，介绍其翻译产品并称其为翻译史上的“集大成之作”。"
   },
   {
+    "id": "n-32190cbe2e",
+    "title": "Vuzix 推出超轻 Z100 智能眼镜开发者版，面向希望优化员工效率的企业客户",
+    "date": "2024-01-12",
+    "source": "Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZU1mTFlNaEdUSUZrbURucjV2STN1OWZfUGcyRFdhTTZWaml2TkVxVEFOVTJrRHh5NnVaWm0ySlhzUHRkanpVRWhqUjZrUkJDbWUxa2Q4M3VIUUQ1bzR6MjZKeW9HaHNjS3NOTTBFZlJQTTJWZ05pd0RBQ0ZkZGRsS3dVX3FQX2Rybkx2UDg4dlpwT3BUSV94THdrTGNjX0lxZ1ItQXZUdDBXbFBzZTRMS0JmZjNDTV9WU3pvd0NQakJELThoQmNabG9Cd1ZRU1RnZUtJa2hIUWV6NzFxMWpDeG55N2UyVlpXRUg3aTRYQkVCWnM?oc=5",
+    "product": "vuzix-z100",
+    "type": "发布",
+    "summary": "Vuzix 发布超轻量 Z100 智能眼镜开发者版，面向希望提升员工工作效率的企业客户。"
+  },
+  {
     "id": "n-007",
     "title": "时空壶 X1 获 CES 2024 创新奖：40 种语言的 AI 同声传译",
     "date": "2024-01-09",
@@ -11328,6 +11538,16 @@
     "product": "withings-scanwatch-light",
     "type": "评测",
     "summary": "Tech Advisor 对 Withings ScanWatch Light 混合智能手表进行了评测，称赞其外观设计。"
+  },
+  {
+    "id": "n-2cbe3bea11",
+    "title": "中国首款一体式人工智能AR眼镜李未可Meta Lens S3发布",
+    "date": "2023-11-01",
+    "source": "品玩",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RU3RNTkxwTmtPYTR5YkhlcExlam9VU09NSDQ2X3N1YzU3R3NmN1lneTBhc2t5QWY4Z241WEp6YXVKeUlzRFI5Zg?oc=5",
+    "product": "meta-lens-s3",
+    "type": "发布",
+    "summary": "李未可科技发布中国首款一体式人工智能AR眼镜Meta Lens S3。"
   },
   {
     "id": "n-507b101d1d",

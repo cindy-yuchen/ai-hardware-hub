@@ -63,6 +63,8 @@ def main():
             issues["疑似非 AI（AR/VR 观影）"].append(name)
         if re.search(r"f\d{1,2}$", low):
             issues["代际编号编造(F后缀)"].append(name)
+        if re.search(r"(教育版|海外版|消费版|国内版|国际版|充电盒\s*AI\s*版)$", name):
+            issues["版本变体后缀(疑似编造)"].append(name)
         if is_brand_category_generic(name, p.get("developer") or "", p.get("productType") or ""):
             issues["品牌+AI+品类泛称"].append(name)
         if not (p.get("developer") or "").strip():

@@ -7991,24 +7991,6 @@
     "lastTracked": "2026-12-20"
   },
   {
-    "slug": "v3-ai",
-    "name": "雷鸟 V3 AI 眼镜",
-    "developer": "雷鸟创新（RayNeo）",
-    "developerType": "consumer",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "¥1799",
-    "cover": "https://img0.baidu.com/it/u=3751362340,318004389&fm=253&fmt=auto&app=138&f=JPEG?w=695&h=500",
-    "website": "https://www.rayneo.cn",
-    "crowdfunding": "",
-    "summary": "雷鸟创新发布的 V3 AI 眼镜，主打 AI 语音助手与多模态识别，对标 Meta Ray-Ban 智能眼镜。",
-    "description": "雷鸟创新（RayNeo）推出 V3 AI 眼镜，定位为面向大众的 AI 智能眼镜，直接对标 Meta 与雷朋合作的 Ray-Ban Meta 智能眼镜。作为国内 AR 眼镜厂商向 AI 眼镜赛道延伸的代表产品，V3 试图在轻量化佩戴与 AI 能力之间取得平衡。\n\n产品采用接近普通眼镜的日常化外观设计，强调轻便佩戴与时尚属性，而非此前 BirdBath 巨幕眼镜的观影投屏路线。眼镜集成摄像头与麦克风，支持第一视角拍摄与语音交互，让用户在不占用双手的情况下完成信息获取与记录。\n\n核心能力围绕 AI 语音助手展开，支持接入大模型进行对话问答、实时翻译与多模态视觉识别，可通过摄像头识别眼前物体、文字与场景并给出反馈。相比纯蓝牙音频眼镜，V3 的 AI 交互与视觉理解是其关键差异点。\n\n使用场景覆盖日常出行、旅行翻译、会议记录、第一视角拍摄等，用户可通过语音指令完成拍照、提问与信息查询，减少对手机的依赖。眼镜形态也使其在运动、通勤等场景下更易被接受。\n\n雷鸟 V3 的发布被视为国产 AI 眼镜对标 Meta 的重要一步，市场关注点集中在 AI 响应速度、续航与佩戴舒适度能否达到 Ray-Ban Meta 的水准。具体售价与上市时间以官方公布为准。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-20"
-  },
-  {
     "slug": "ai-5cc681",
     "name": "讯飞 AI 翻译耳机",
     "developer": "科大讯飞",
@@ -8058,7 +8040,7 @@
     "productType": "glasses",
     "status": "released",
     "releaseDate": "",
-    "price": "$2.40",
+    "price": "349元起",
     "cover": "https://img1.baidu.com/it/u=1654781341,552047026&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=625",
     "website": "https://www.meta.com",
     "crowdfunding": "",
@@ -8089,27 +8071,6 @@
     "insight": {
       "sentiment": "中性",
       "summary": "Muse AI 助手开始向 Ray-Ban Meta 智能眼镜推送，被视为产品 AI 能力升级的重要一步，但初期功能受限引发部分用户对实用性和落地节奏的质疑。整体舆论以观望为主，关注点集中在后续功能开放速度与实际体验提升上。"
-    },
-    "lastTracked": "2026-12-20"
-  },
-  {
-    "slug": "ray-ban-meta-gen-2-bfc872",
-    "name": "Ray-Ban Meta (Gen 2)",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$284",
-    "cover": "https://img2.baidu.com/it/u=1035916720,511152404&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 与 Ray-Ban 合作的第二代 AI 智能眼镜，内置摄像头与语音助手，支持多模态识别与实时对话。",
-    "description": "Meta 正加大在 AI 智能眼镜领域的投入，Ray-Ban Meta 系列是其与眼镜品牌 Ray-Ban 母公司依视路陆逊梯卡合作推出的消费级 AI 眼镜产品线。此次新闻聚焦第二代 Ray-Ban Meta（Gen 2）在假日清仓期间创下历史低价，反映出 Meta 正通过促销扩大 AI 眼镜的用户基数。\n\n产品延续经典 Ray-Ban 太阳镜造型，镜框内集成摄像头、麦克风与开放式扬声器，外观接近普通眼镜，日常佩戴不显突兀。第二代在影像与音频硬件上有所升级，并支持与手机端 Meta AI 应用联动。\n\n核心能力在于内置 Meta AI 语音助手，用户可通过语音唤醒进行实时对话、拍照识别物体、翻译与信息查询，摄像头提供多模态视觉输入，实现“看到什么问什么”的交互体验。同时支持免提拍摄、音乐播放与通话。\n\n使用场景覆盖日常出行、旅行翻译、随手记录与社交分享，佩戴者无需掏出手机即可完成拍摄与问答。开放式音频设计让用户在听内容的同时保持对环境的感知。\n\n市场层面，Meta 将 AI 眼镜视为下一代个人计算入口，持续加码投入；本次假日清仓使 Ray-Ban Meta（Gen 2）价格降至历史低点，被视为推动销量与普及的重要举措。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "近期舆论主要围绕 Best Buy 对 Ray-Ban Meta Gen 2 降价 95 美元的促销展开，整体评价偏正面，消费者对价格下探后的性价比认可度提升。当前讨论焦点集中在促销力度与购买时机，而非产品功能争议，显示该产品已进入以价格驱动销量的成熟阶段。"
     },
     "lastTracked": "2026-12-20"
   },
@@ -10189,24 +10150,6 @@
     "lastTracked": "2026-12-20"
   },
   {
-    "slug": "t1",
-    "name": "时空壶 T1",
-    "developer": "Timekettle",
-    "developerType": "venture",
-    "productType": "translator",
-    "status": "released",
-    "releaseDate": "2024-01-01",
-    "price": "¥1299",
-    "cover": "http://t15.baidu.com/it/u=3898375913,1335992561&fm=224&app=112&f=JPEG?w=500&h=500",
-    "website": "https://www.timekettle.co",
-    "crowdfunding": "",
-    "summary": "时空壶推出的手持AI翻译机，支持多语言语音翻译与拍照翻译，面向旅行与商务沟通场景。",
-    "description": "时空壶 T1 是 Timekettle 推出的手持式AI翻译设备，定位在出境旅行与商务沟通场景。时空壶以翻译硬件为核心业务，T1 作为其手持翻译机产品，面向需要面对面跨语言交流的用户，提供语音与拍照两种翻译方式。\n\n产品为手持式机身，配备屏幕显示翻译结果，操作以语音输入和触屏为主。设计面向随身携带，适合在旅途中随时取出使用，交互围绕对话翻译的即时流程展开。\n\n核心功能包括多语言语音翻译与拍照翻译。语音翻译用于面对面交流，拍照翻译则针对菜单、路牌、文档等文字内容，两种方式互补，覆盖了旅行中常见的翻译需求。\n\n实际使用中，用户可在对话场景下轮流说话获取译文，也可对准外文文本拍照识别翻译。手持形态让它在移动场景中便于取用，适合旅行、出差等需要频繁跨语言沟通的场合。\n\n价格定在1299元，处于翻译机品类的中端区间。时空壶在翻译硬件领域有产品线积累，T1 面向对语音与拍照翻译均有需求的旅行及商务用户，产品定位强调实用性与场景覆盖。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-19"
-  },
-  {
     "slug": "product-361302",
     "name": "讯飞智能翻译耳机",
     "developer": "科大讯飞",
@@ -10711,24 +10654,6 @@
     "lastTracked": "2026-12-20"
   },
   {
-    "slug": "ray-ban-meta-muse-ai-265b74",
-    "name": "Ray-Ban Meta 智能眼镜（Muse AI 测试版）",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "https://img2.baidu.com/it/u=1694483040,546057890&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 在美国为 Ray-Ban Meta 智能眼镜推送 Muse AI 测试版，新增 AI 助手能力。",
-    "description": "Meta 宣布在美国市场为旗下 Ray-Ban Meta 智能眼镜推出 Muse AI 测试版，将生成式 AI 助手能力直接带入日常佩戴的眼镜形态。这是 Meta 在可穿戴 AI 硬件上的又一次功能升级，延续了其把大模型能力嵌入消费级眼镜的产品路线。\n\n产品延续 Ray-Ban 经典太阳镜造型，镜框内置摄像头、麦克风与开放式扬声器，外观与普通眼镜接近，用户可全天佩戴。硬件本身不依赖手机屏幕，交互主要通过语音与镜腿触控完成。\n\nMuse AI 测试版的核心是语音驱动的 AI 助手，用户可通过语音唤醒进行提问、获取信息与实时对话，结合眼镜摄像头实现多模态视觉识别，例如识别眼前物体、读取文字或描述场景，并借助扬声器以语音形式返回结果。\n\n使用场景覆盖日常出行、旅行导览、购物比价与即时信息查询等，用户无需掏出手机即可完成交互，双手保持自由。测试版先在美国开放，意味着功能仍在迭代，覆盖范围与语言支持将逐步扩展。\n\nMeta 的智能眼镜是目前少数实现规模化销售的 AI 眼镜产品，此次 Muse AI 测试版被视为其强化 AI 差异化、提升用户粘性的关键一步，市场关注点在于语音助手的响应速度、识别准确度与隐私处理方式。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-20"
-  },
-  {
     "slug": "google-ai",
     "name": "Google AI 智能眼镜",
     "developer": "Google",
@@ -10779,7 +10704,7 @@
     "productType": "glasses",
     "status": "released",
     "releaseDate": "",
-    "price": "未公布",
+    "price": "$284",
     "cover": "https://img1.baidu.com/it/u=2101906342,865691489&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=500",
     "website": "https://www.meta.com",
     "crowdfunding": "",
@@ -11078,24 +11003,6 @@
       "summary": "讯飞AI鼠标AM60以657元到手价发布，主打AI语音交互与办公场景，媒体关注点集中在“AI鼠标”这一品类的实用性与溢价是否匹配。舆论对讯飞语音技术积累持认可态度，但对鼠标形态承载AI功能的必要性、以及相对普通鼠标数倍的价格存在观望和质疑。整体处于新品初期，评价尚未形成明显倾向，后续取决于实际语音识别体验与生态联动表现。"
     },
     "lastTracked": "2026-12-19"
-  },
-  {
-    "slug": "ai-am60-602ac5",
-    "name": "科大讯飞 AI 鼠标 AM60",
-    "developer": "科大讯飞",
-    "developerType": "platform",
-    "productType": "other",
-    "status": "released",
-    "releaseDate": "",
-    "price": "657 元",
-    "cover": "https://img2.baidu.com/it/u=3799769161,2499628066&fm=253&fmt=auto&app=120&f=PNG?w=456&h=456",
-    "website": "https://www.iflytek.com",
-    "crowdfunding": "",
-    "summary": "科大讯飞推出的 AI 鼠标 AM60，集成磁吸录音与数字激光演示器，到手价 657 元。",
-    "description": "科大讯飞在办公外设领域推出 AI 鼠标 AM60，将 AI 语音能力与鼠标形态结合，面向会议记录、演示汇报等办公场景，主打「一鼠多用」的轻量化 AI 硬件定位。\n\n产品采用磁吸式设计，可拆卸的磁吸模块承担录音功能，同时内置数字激光演示器，方便在会议或演讲中直接进行翻页与指示，兼顾日常鼠标操作与演示需求。\n\n核心亮点在于 AI 录音与转写能力，依托科大讯飞的语音识别与大模型技术，可将会议语音转为文字并做整理，配合数字激光演示器实现演示与记录一体化。\n\n使用场景集中在商务办公、远程会议与线下汇报，用户无需额外携带录音笔或演示器，通过鼠标即可完成录音、转写与演示控制，减少设备切换。\n\n产品已正式开售，到手价 657 元，定位中高端办公外设，主要面向有会议记录与演示需求的职场用户。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-20"
   },
   {
     "slug": "ringconn-air-ultra-thin-smart-ring-2",
@@ -11439,24 +11346,6 @@
     "lastTracked": "2026-12-20"
   },
   {
-    "slug": "sleep-4-e16b6c",
-    "name": "安克睡眠耳机 Sleep 4",
-    "developer": "安克（Anker）",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "",
-    "price": "1299 元",
-    "cover": "https://img1.baidu.com/it/u=2088747075,2777236740&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=667",
-    "website": "https://www.anker.com",
-    "crowdfunding": "",
-    "summary": "安克推出的睡眠耳机 Sleep 4，主打 AI 动态掩鼾与侧睡不压耳设计，首发补贴价 1299 元。",
-    "description": "安克（Anker）在睡眠音频领域持续布局，Sleep 4 是其面向睡眠场景推出的新一代智能睡眠耳机。产品聚焦夜间助眠与鼾声干扰问题，以 AI 动态掩鼾为核心卖点，定位为可长期佩戴的睡眠专用耳机。\n\nSleep 4 采用贴合耳廓的入耳式形态，强调侧睡不压耳，针对侧卧睡眠时耳机压迫耳道的不适感做了结构优化，力求在整夜佩戴中保持舒适与稳固。\n\n功能上，Sleep 4 搭载 AI 动态掩鼾能力，可根据环境鼾声动态调整掩蔽音效，帮助用户在伴侣打鼾时维持睡眠；同时延续睡眠耳机的助眠音频与降噪体验，兼顾夜间听音需求。\n\n使用场景主要围绕夜间睡眠、伴侣同床、差旅住宿等易受鼾声干扰的环境，用户可在入睡前佩戴并整夜使用，减少外界噪声对睡眠连续性的影响。\n\n产品已正式开售，首发补贴价为 1299 元，面向有睡眠质量改善需求的消费人群，属于安克睡眠耳机产品线的迭代新品。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-20"
-  },
-  {
     "slug": "earweiss-sport-quiet",
     "name": "EARWEISS SPORT QUIET",
     "developer": "EARWEISS",
@@ -11782,27 +11671,6 @@
     "insight": null,
     "lastTracked": "2026-12-20",
     "lastWebsiteTracked": "2026-12-20"
-  },
-  {
-    "slug": "flowopen-ai-7b9e0b",
-    "name": "联想来酷 FlowOpen 挂耳式 AI 耳机",
-    "developer": "联想来酷",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "",
-    "price": "¥599",
-    "cover": "https://img2.baidu.com/it/u=3115413016,3379881809&fm=253&fmt=auto&app=120&f=PNG?w=500&h=500",
-    "website": "https://www.lenovo.com",
-    "crowdfunding": "",
-    "summary": "联想来酷推出的挂耳式开放式 AI 耳机，首发价 599 元，主打 AI 语音交互与开放式佩戴体验。",
-    "description": "联想来酷推出 FlowOpen 挂耳式 AI 耳机，定位为面向日常通勤与办公场景的开放式 AI 音频产品。作为联想旗下消费电子品牌的新品，它把 AI 语音能力与不入耳的挂耳形态结合，首发定价 599 元，主打性价比路线。\n\n产品采用挂耳式开放式设计，耳挂结构贴合耳廓，不入耳道，长时间佩戴更舒适，同时保留对周围环境的感知，适合通勤、运动与办公等需要兼顾安全的场景。\n\n核心卖点在于 AI 能力，耳机支持 AI 语音助手交互，可进行语音问答、信息查询与日常指令操作，并配合开放式声学结构提供清晰通话与音频播放体验。\n\n使用上，用户可通过语音直接唤起 AI 功能，无需掏出手机即可完成查询与操作，适合步行、骑行或双手忙碌时的轻量交互需求。\n\n该产品已在电商渠道开售，首发价 599 元，面向追求 AI 功能与舒适佩戴的年轻消费群体，是联想来酷在 AI 耳机品类的一次布局。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "联想来酷FlowOpen挂耳式AI耳机以599元首发价开售，目前舆论主要围绕其“AI耳机”定位与挂耳式形态的性价比展开讨论，尚未形成大规模口碑。由于上市时间短、评测与用户反馈有限，市场对其AI功能实际体验和佩戴舒适度仍持观望态度，整体评价偏中性。"
-    },
-    "lastTracked": "2026-12-20"
   },
   {
     "slug": "glow-46ab61",
@@ -12144,27 +12012,6 @@
     "lastTracked": "2026-12-22"
   },
   {
-    "slug": "meta-muse-bc16b1",
-    "name": "Meta Muse 智能眼镜",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "349元起",
-    "cover": "",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 为其智能眼镜推出 Muse 功能，通过语音与多模态交互提供 AI 助手体验。",
-    "description": "Meta 正在为其智能眼镜产品线推送名为 Muse 的新功能，这是 Meta 在可穿戴 AI 硬件领域持续投入的延续。此前 Ray-Ban Meta 智能眼镜已凭借内置摄像头与语音助手获得市场关注，Muse 的推出意味着 Meta 希望进一步强化眼镜作为随身 AI 入口的定位。\n\n从形态上看，Muse 依托 Meta 现有的智能眼镜硬件，保持日常眼镜的外观与佩戴方式，不额外增加独立设备负担。用户通过镜框上的摄像头、麦克风与扬声器与 AI 交互，实现免手持的信息获取与内容记录。\n\n核心能力围绕 AI 语音助手与多模态识别展开。Muse 可响应语音指令，结合摄像头画面理解用户所处环境，提供问答、识别与辅助信息。相比早期版本，Muse 强调更自然的对话体验与更主动的 AI 介入，让眼镜从拍摄工具升级为随身智能助手。\n\n使用场景覆盖日常出行、信息查询、内容记录与社交分享等。用户在双手不便时可通过语音唤起 AI，快速获取答案或记录所见内容，眼镜的轻量化形态使其适合长时间佩戴，减少对手机的依赖。\n\n市场层面，Meta 智能眼镜已成为消费级 AI 眼镜的代表产品之一，Muse 的推送被视为其软件能力的重要升级。此次更新能否提升用户留存与使用频率，将影响 Meta 在 AI 可穿戴赛道的竞争位置。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "目前关于 Meta Muse 智能眼镜的公开信息极少，仅有行业研究提及该产品已正式上线，缺乏用户评价、媒体评测与销量数据支撑。舆论尚未形成明确的正负面倾向，后续走向将取决于实际佩戴体验、隐私争议与生态应用落地情况。"
-    },
-    "lastTracked": "2026-12-22"
-  },
-  {
     "slug": "aipod-clip",
     "name": "AiPod Clip",
     "developer": "ADR Studio",
@@ -12464,28 +12311,6 @@
     "lastTracked": "2026-12-23"
   },
   {
-    "slug": "friend-ai",
-    "name": "Friend AI 吊坠",
-    "developer": "Friend",
-    "developerType": "venture",
-    "productType": "pendant",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$999/月",
-    "cover": "",
-    "website": "https://friend.com",
-    "crowdfunding": "",
-    "summary": "Friend 推出的 AI 陪伴吊坠，主打随身 AI 陪伴，现已重新设计为更高端体验，订阅价格高达每月 999 美元。",
-    "description": "Friend 是一家以 AI 陪伴硬件为卖点的初创公司，曾因在纽约地铁投放 11,000 块广告而广为人知。其核心产品是一款可佩戴的 AI 吊坠，定位为随身 AI 陪伴设备，而非工具型硬件。\n\n产品形态为吊坠式可穿戴设备，可挂在胸前随身携带。新闻提到该产品已重新设计，官方称其为「更加高端的体验」，但未披露具体外观与材质细节。\n\n核心能力围绕 AI 陪伴展开，通过语音与用户持续互动，提供情感陪伴式对话。新闻未提及具体模型、麦克风阵列或续航等技术参数。\n\n使用场景偏向日常随身陪伴，用户可长时间佩戴并与 AI 对话。由于采用订阅制，其使用成本显著高于同类产品。\n\n市场层面，Friend 以高调营销著称，但此次订阅价格定为每月 999 美元，被媒体视为 AI 可穿戴设备订阅定价的新高。新闻未提及销量或用户评价数据。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏负面",
-      "summary": "舆论对 Friend AI 吊坠的 999 美元月费普遍持质疑态度，认为定价过高、性价比存疑。陪聊功能未能打开市场后转向代下单功能，被视为产品定位摇摆、商业模式尚未验证的信号。公司宣布重建 AI 伴侣并计划重新推出吊坠，短期内舆论以观望和批评为主。"
-    },
-    "lastTracked": "2026-12-24",
-    "lastWebsiteTracked": "2026-12-24"
-  },
-  {
     "slug": "apple-homepod-mini-2",
     "name": "Apple HomePod mini 2",
     "developer": "Apple",
@@ -12529,28 +12354,6 @@
     "lastWebsiteTracked": "2026-12-24"
   },
   {
-    "slug": "friend-ai-cf90fd",
-    "name": "Friend AI 挂件",
-    "developer": "Friend",
-    "developerType": "venture",
-    "productType": "pendant",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$999/月",
-    "cover": "https://img2.baidu.com/it/u=3844841597,1688921108&fm=253&fmt=auto&app=120&f=JPEG?w=666&h=500",
-    "website": "https://friend.com",
-    "crowdfunding": "",
-    "summary": "Friend 是一款可佩戴的 AI 挂件，通过语音与用户持续对话，主打 AI 陪伴与情感交互。",
-    "description": "Friend 是一款主打 AI 陪伴的可穿戴挂件，由同名创业公司 Friend 推出。产品定位为随身 AI 伙伴，通过持续聆听与语音交互，为用户提供聊天、陪伴和情感回应，而非工具型助手。\n\n产品采用挂坠式形态，可佩戴在颈部或衣物上，整体设计简洁小巧。它没有屏幕，交互以语音为主，强调低干扰的常驻陪伴体验。\n\n核心能力基于大模型驱动的对话系统，能够记住用户对话内容并形成个性化回应。设备通过蓝牙与手机连接，由手机端完成网络与模型调用，挂件本身负责拾音与语音输出。\n\n使用场景集中在日常独处、通勤和情绪倾诉等时刻，用户可随时与挂件对话。其定位更接近情感陪伴而非效率工具，也因此引发关于隐私与社交礼仪的讨论。\n\n该产品因营销方式和定价受到媒体批评，Gizmodo 将其称为“年度最蠢 gadget”，并指出其价格进一步上涨、且不再提供亲友优惠价，市场评价整体偏负面。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏负面",
-      "summary": "Friend AI 挂件宣布调整产品方向并推出高定价智能体服务，年费高达 12,000 美元，被媒体直指比维系真人友谊还昂贵，引发广泛质疑。舆论焦点集中在定价与价值不匹配、产品定位摇摆，认为其从可穿戴 AI 挂件转向高价智能体服务的转型缺乏说服力。整体评价偏负面，市场对其商业化路径的可持续性持怀疑态度。"
-    },
-    "lastTracked": "2026-12-24",
-    "lastWebsiteTracked": "2026-12-24"
-  },
-  {
     "slug": "motorola-ai-necklace",
     "name": "Motorola AI Necklace",
     "developer": "Motorola",
@@ -12570,28 +12373,6 @@
       "summary": "摩托罗拉 Moto AI Pin 的曝光引发关注，4K 摄像头与自动镜头盖被视为在隐私保护上的针对性设计，回应了可穿戴 AI 设备长期存在的偷拍担忧。但当前信息仅为泄露，缺乏功能、续航与定价等关键细节，舆论整体以观望和好奇为主，尚未形成明确评价。"
     },
     "lastTracked": "2026-12-24"
-  },
-  {
-    "slug": "friend-ai-pendant",
-    "name": "Friend AI Pendant",
-    "developer": "Friend",
-    "developerType": "venture",
-    "productType": "pendant",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$999/月",
-    "cover": "https://img0.baidu.com/it/u=1077928960,850653618&fm=253&fmt=auto&app=138&f=JPEG?w=862&h=500",
-    "website": "https://friend.com",
-    "crowdfunding": "",
-    "summary": "Friend 推出的 AI 挂件，可佩戴在胸前，通过语音与 AI 伴侣对话，现以每月 999 美元订阅制提供。",
-    "description": "Friend 是一家主打 AI 陪伴概念的创业公司，其核心产品是一款可穿戴的 AI 挂件。该产品定位为随身 AI 伴侣，通过持续佩戴与语音交互，为用户提供陪伴式对话体验，区别于以效率工具为导向的录音笔或翻译设备。\n\n产品形态为小型圆形挂件，可挂在项链或衣物上佩戴于胸前，机身配备麦克风与扬声器，用于采集语音并播放 AI 回复。整体设计强调低调、常驻佩戴，而非屏幕交互，用户主要通过说话与设备沟通。\n\n功能上，Friend 挂件以接入大模型的语音对话为核心，围绕情感陪伴与日常闲聊构建体验，而非任务执行或生产力工具。设备通过蓝牙与手机配合使用，AI 回复由云端模型生成，强调拟人化的人格设定。\n\n使用场景集中在日常随身陪伴，例如独处、通勤或居家时的对话互动。由于采用常驻佩戴与持续语音输入的设计，产品也引发了关于隐私与数据采集的讨论，这也是该类 AI 挂件普遍面临的争议点。\n\n市场层面，该产品最初以约 99 美元的硬件价格面向早期用户发售，而本次新闻的焦点是其订阅模式调整为每月 999 美元，价格大幅提升引发广泛关注与争议，被视为 AI 陪伴硬件商业模式探索中的一个极端案例。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏负面",
-      "summary": "Friend AI 吊坠近期因每月 999 美元的订阅定价引发强烈负面舆论，媒体普遍将其与房租相提并论，质疑其性价比。尽管产品新增了跑腿代办功能，但高昂价格成为讨论焦点，用户和评论者对其定价合理性持怀疑态度。整体来看，舆论对 Friend 的商业模式和定价策略持批评立场，短期内负面情绪可能持续。"
-    },
-    "lastTracked": "2026-12-24",
-    "lastWebsiteTracked": "2026-12-24"
   },
   {
     "slug": "amazon-ai-powered-glasses",

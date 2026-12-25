@@ -15,7 +15,7 @@
     "date": "2026-12-24",
     "source": "CNET",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1RHcjVucHJTWDBoSkZRbm1oRUxnR0piRlhId1ByTWNQV29oaEZudnRPNDNJbDJRRk9PUjZCS1ozbVo0S3RyVnA4OXNYbEhtMlI1Q2VNaHNuYi01T2FpZ01DVUhiQXdEU2MtY1NUSnB0bDBYdlIxWVB3Y0FsakxWMVNmLVZRanZiZ1R5OVdodTZyZE9VRXk4dXVhUTE?oc=5",
-    "product": "friend-ai-pendant",
+    "product": "friend",
     "type": "舆论",
     "summary": "CNET 报道称，Friend 的 AI 吊坠月度订阅计划定价 999 美元，费用几乎与房租相当。"
   },
@@ -255,7 +255,7 @@
     "date": "2026-12-23",
     "source": "Meteora Web",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDBqeE5POEw3WTI1cDY5aEY4ZzQ0aV84X09qbmtlTGRhSk8xWHZHeDVzV18xUllUeDNFTkh3cHJNSkpkQ0RWZlZ2YW5tdERpb0tNSW9hc0RyYThDaGg4MFM4X01MOEZFamhZMEJOWFpJMzAtY1VVd2p0ZVlJVEVQYTBYRkxVUFF5RjlXeXEyRWhVT3QtUUxMOW9VbGQ?oc=5",
-    "product": "friend-ai",
+    "product": "friend",
     "type": "舆论",
     "summary": "Friend AI 吊坠月费 999 美元，值得买吗  Meteora Web"
   },
@@ -275,7 +275,7 @@
     "date": "2026-12-23",
     "source": "品玩",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEUVF1LXhOVkFIZlJFcGJvWU1hd0JuVnVBeDhqMHJLOHlFc2lrc0FPWGwwZVk1MDNNREI2a0lzTlVZOVZ1TXVKYg?oc=5",
-    "product": "friend-ai-cf90fd",
+    "product": "friend",
     "type": "更新",
     "summary": "AI挂件Friend宣布调整产品方向，并推出高定价的智能体服务。"
   },
@@ -285,7 +285,7 @@
     "date": "2026-12-23",
     "source": "Notebookcheck CN",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNaElCYjVPeE5naFlXS1RvWGNGTkZzR2gwNlg0cjZwWWdNSEFQa1pfc3VhOG9MLWotbFltQWRVMjNBVEk0OGVsNTQtZEwteXVLdkJCTjdVekp5MzZUTmVNQUkzYjNiZ3E0aHN1WGtZR0x6dw?oc=5",
-    "product": "friend-ai-cf90fd",
+    "product": "friend",
     "type": "舆论",
     "summary": "Notebookcheck 报道称 Friend AI 挂件的年度使用成本高达12,000美元，比维系真人友谊还昂贵。"
   },
@@ -305,7 +305,7 @@
     "date": "2026-12-23",
     "source": "The Verge",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkktVllRaVQ4ZFdNZjBObll2QzZQd1VrUS1pT0VEU2piVzdISGlUclNna3RwTmFTbnVydHQ2SGNJUDkzT1QwVWV5MW55TElTcm5QaF9qWGZjSlB4YW9BZzFORXp3b2pPeUhlX2RsOUduVXRzb2N3UFhZRXQxWWZlWjFvVUpSc3p2?oc=5",
-    "product": "friend-ai-pendant",
+    "product": "friend",
     "type": "更新",
     "summary": "Friend 的 AI 吊坠定价调整为每月 999 美元。"
   },
@@ -395,16 +395,6 @@
     "date": "2026-12-22",
     "source": "搜狐网",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EWVJrUFIycnJGU2tMdGxxZlJDWTlURWVWSVZHZ0tsdG1HdHVCZG82bExYUFFwT0YySEZUMjRaRkVBNVFIV3RBVGtVSHZFYXktRXc?oc=5",
-    "product": "airpods-pro",
-    "type": "发布",
-    "summary": "苹果推出首款带感知摄像头的AirPods Pro，使耳机具备感知周围环境的能力。"
-  },
-  {
-    "id": "n-41db6747ae",
-    "title": "苹果首款带感知摄像头AirPods Pro，耳机也能“看见”周围世界",
-    "date": "2026-12-22",
-    "source": "凤凰网",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WT2lNc2RVUjlKYnVHMUotV0xFd0VMbmtHeHk5VmhDbkE1MlFaOUVzTlowUTJsUGJqaTNadlNJZG5QMEVXTTFsZkdINEk?oc=5",
     "product": "airpods-pro",
     "type": "发布",
     "summary": "苹果推出首款带感知摄像头的AirPods Pro，使耳机具备感知周围环境的能力。"
@@ -505,7 +495,7 @@
     "date": "2026-12-22",
     "source": "Unite.AI",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUThONGJRWGt0aEd6cHhFZldmQkxranpxZHRjUnJlZjQzQjhFS2QyNGZiekxQWkpBdFJEVzRWLVJxOU5PS0R2eEV0eVRCN1lnZ05OUlNucC02MEl6dDB6Z3FRWjhVQ3dtcGhlZ2F6N01QelM2YXhEd3NYSnowM2lJVnVDZnhmd1FfMTFN?oc=5",
-    "product": "friend-ai",
+    "product": "friend",
     "type": "更新",
     "summary": "AI 伴侣公司 Friend 正在重建其 AI 伴侣产品，并计划重新推出吊坠设备。"
   },
@@ -515,7 +505,7 @@
     "date": "2026-12-22",
     "source": "华人头条",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xMG85LXNrMXhWTVByRHdvOHp4LUtETmNEanA3VXhMRUMzM3FEcGgzVFdoN2JhYnZrUjBmZ3h5TFFsQm9EUkRWbTUwMGd0ZnJiNEFUcmJRWFdXUHZoQWNXdw?oc=5",
-    "product": "friend-ai",
+    "product": "friend",
     "type": "更新",
     "summary": "美国AI初创公司Friend的智能吊坠在陪聊功能未打开市场后，推出代下单新功能，月费高达999美元。"
   },
@@ -535,7 +525,7 @@
     "date": "2026-12-22",
     "source": "TechCrunch",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWpqM3RiWmg3d3huZWJUb3Eybk80cVNPWkt3RWdVRzJuZlZMTHY0RkFFNXR4aENMbGdfOGtzNG1aYlU3T1BjZy1tMUh5UjhlOUcxVVpYSmYyaEU1SUlneFFzWmdhMkI1aGQyNG5seVpucmdIUmJwc2pna0NvWkR3bDdidzJ0ckV1RUFHcmJoUjZoWElhaG1kWlVScnFvUQ?oc=5",
-    "product": "friend-ai-pendant",
+    "product": "friend",
     "type": "更新",
     "summary": "Friend 的 AI 吊坠新增跑腿代办功能，订阅价格高达每月 999 美元。"
   },
@@ -895,7 +885,7 @@
     "date": "2026-12-20",
     "source": "证券之星",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sVi1JSDNCRVJ5OTNucFlaODgwS3ZkczBROHN3WjQ3UWpKMWRRQURtcWpWTmFiZHdVdzF0aVd4Q2lUV3g5VjZuLW11TVYwUUZ4WkpNeC1UNF8yTGZIMHBjdjlB?oc=5",
-    "product": "meta-muse-bc16b1",
+    "product": "meta-muse",
     "type": "发布",
     "summary": "行业研究指出Muse已正式上线Meta智能眼镜，同时两轮车降幅收窄、底部修复。"
   },
@@ -1770,16 +1760,6 @@
     "summary": "Ultrahuman发布《沙丘3》联名款智能戒指，采用定制沙漠金配色。"
   },
   {
-    "id": "n-025a4e54f3",
-    "title": "Ultrahuman推出《沙丘3》电影联名款智能戒指，定制沙漠金配色",
-    "date": "2026-12-17",
-    "source": "凤凰网科技",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVX09HRnNHUmVrVlFWZG12S3FsdEdfSWlqbXctdmZEZDg3b2MtYmdmSEJPLUtfT0hWakg0VWZsV1RwaG10WHduc0JxSkQ?oc=5",
-    "product": "ultrahuman-ring-3",
-    "type": "发布",
-    "summary": "Ultrahuman发布《沙丘3》联名款智能戒指，采用定制沙漠金配色。"
-  },
-  {
     "id": "n-5f88099522",
     "title": "《沙丘3》官方钛金属智能戒指无需订阅",
     "date": "2026-12-17",
@@ -1788,16 +1768,6 @@
     "product": "ultrahuman-ring-pro-desert-gold-dune-part-three",
     "type": "发布",
     "summary": "Notebookcheck 报道《沙丘3》官方联名钛金属智能戒指，强调其无需订阅费。"
-  },
-  {
-    "id": "n-9ff115c299",
-    "title": "Meta将Muse接入智能眼镜，支持后台执行任务",
-    "date": "2026-12-17",
-    "source": "VR陀螺",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hZ3J3WU9EckNPOWQzMFRtei1FMExwcmhsQUxuMTN6THhKb3VrZWU5aG90OHdob3ZGcHRQRjdLclJTT3hLNlE?oc=5",
-    "product": "ray-ban-meta-muse-ai-agent",
-    "type": "更新",
-    "summary": "Meta将Muse AI代理接入智能眼镜，使其能够支持后台执行任务。"
   },
   {
     "id": "n-7567d7a93d",
@@ -1968,16 +1938,6 @@
     "product": "clip-on-ai-display",
     "type": "发布",
     "summary": "Scouter Lab推出可夹在普通眼镜上的AI镜片，支持翻译与导航显示。"
-  },
-  {
-    "id": "n-cb916d3ecf",
-    "title": "韩国初创公司Scouter Lab推出“AI镜片”：夹在普通眼镜上即可显示翻译、导航",
-    "date": "2026-12-17",
-    "source": "凤凰网科技",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sZUJJS1lfdzRuNDRXTkdoMTcyZFY3RHNEeVpNU0NFSjcwakRXZW9uTnZqdGRNTDMzRWYwRmI2eENrTHdpcGVRMnZmWVY?oc=5",
-    "product": "clip-on-ai-display",
-    "type": "发布",
-    "summary": "韩国初创公司Scouter Lab推出可夹在普通眼镜上的AI镜片，支持翻译与导航显示。"
   },
   {
     "id": "n-eb7ac51a4f",
@@ -2345,7 +2305,7 @@
     "date": "2026-12-16",
     "source": "PennLive.com",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHRJSnJBSDdPYWZaa2tmZzlUaVo3WHBPa0NVZ2ZuX1I2WjFTVFJ3US1WQ1djZGFDS3J0bW1MalF2UlEzSk12VnlXUnJfWW52NWM0MXdHM01mLXZ3UzY3NzdUb3VrOG0xNzlzSTd2WHdXRFEwVVpsbGFQMUs5QnBjVjdwS0xaYnVBVVhLWUFwbGNua201akdQa3c1U2VLVDkyS25pT2MzUHB6d0VhNGZaZVZTaVhDbjFSbEE?oc=5",
-    "product": "ray-ban-meta-gen-2-bfc872",
+    "product": "ray-ban-meta-gen-2",
     "type": "舆论",
     "summary": "Meta 的 Ray-Ban Meta Gen 2 智能眼镜在 Best Buy 促销，降价 95 美元。"
   },
@@ -3008,16 +2968,6 @@
     "product": "samsung-galaxy-ring",
     "type": "更新",
     "summary": "三星在澳大利亚为 Galaxy Ring 智能戒指上线睡眠呼吸暂停风险提醒功能。"
-  },
-  {
-    "id": "n-a6d6b42a30",
-    "title": "五款值得佩戴的智能戒指，以及那款仍需按月付费的戒指",
-    "date": "2026-12-14",
-    "source": "The Gadgeteer",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVzlURlNLR08wZkxvM1VSWHNsc2ZZa19CN2gxNG9NdE9CR3VzOUJCY21FNmpRZFVhYTRVQ0ZadlhkWWxRdGtmbDRwZi0zN0VNeExaZElRbFRsLWFGa1NvLWlNQkp0NTFzS1ZNcy14YktCRTREZld6bWdTeU5VcktzLVQ5ZlVPcktwQURvMnZva3BvYmpQY25idFRSY2NSaWMwV2hLWUxaMnEtcGctMXlR?oc=5",
-    "product": "samsung-galaxy-ring",
-    "type": "评测",
-    "summary": "The Gadgeteer 盘点了五款值得佩戴的智能戒指，并指出其中一款仍需按月订阅付费，三星 Galaxy Ring 被列入推荐名单。"
   },
   {
     "id": "n-b3e21a1375",
@@ -4000,16 +3950,6 @@
     "summary": "小米发布Xiaomi Watch 6与Xiaomi AI Glasses Pro两款新品  手机新浪网"
   },
   {
-    "id": "n-3673668833",
-    "title": "独家：理想AI眼镜或将独立融资，范皓宇担任负责人",
-    "date": "2026-12-10",
-    "source": "雷峰网",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XZmY5N2pJUlVXN0FXajhPWXhINlRYTUdWS2poOWVQRnBtMUhQQTlkTVp3MmhVRmo5UngzZjUxZnBDWUJFdXhWdVlZLU5tUWJwQk5oclF3aU9lSzhqZF9rZmcyWmtKdENiTVcyTnhDVkxFSXlJSGhV?oc=5",
-    "product": "li-auto-ai-glasses",
-    "type": "融资",
-    "summary": "据雷峰网独家消息，理想AI眼镜业务或将独立融资，并由范皓宇担任负责人。"
-  },
-  {
     "id": "n-2dd2b3223a",
     "title": "戴上Google Lens：一周体验“智能眼镜”",
     "date": "2026-12-10",
@@ -4270,16 +4210,6 @@
     "summary": "联想来酷 FlowOp"
   },
   {
-    "id": "n-245641a583",
-    "title": "联想来酷FlowOpen挂耳式AI耳机开售，首发599元",
-    "date": "2026-12-08",
-    "source": "新浪财经_金融信息服务商",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGX3c5UHZFcVlWMHl3UTFZYzdMVXdYaXNNcXQ2dXloRXR2VTBfRzk5YVFucDNOeFBTS3d5bmo1a1d2ZUxTME9QTFBCMm9jSG1HZ00tMVdnN3VrU19tc3RxSVNuVy13U21kdkxuZGJR?oc=5",
-    "product": "flowopen-ai-7b9e0b",
-    "type": "发布",
-    "summary": "联想来酷FlowOpen挂耳式AI耳机正式开售，首发价599元。"
-  },
-  {
     "id": "n-ff287c56da",
     "title": "Nothing 发布 Ear (note) 与 Essential：耳机搭配 AI 别针式设备，起售价 199 美元",
     "date": "2026-12-08",
@@ -4398,16 +4328,6 @@
     "product": "ai-0f39f5",
     "type": "发布",
     "summary": "36氪报道称，在PICO发布Space Pro的背景下，大朋（DPVR）也正式进入AI眼镜领域。"
-  },
-  {
-    "id": "n-707fafdc6d",
-    "title": "夏普Poketomo口袋同萌聊天陪伴AI机器人上新，拥有“傲娇嘴硬”个性",
-    "date": "2026-12-07",
-    "source": "新浪财经",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2FYR1p6OWRoZDAzb29uTWRYNkFTSk9zaVlWekpCdVE5QmhEQUhVdVoyZ2c4MlN5QWJMRFQtS3BwVVhYaUYxTlVPREFlZzlwZGpfakxpMVpHN3ZYNXRfajlqNzdoWnNJbUdjLTR6Zkh1RzdNclpfZ05hVUNXcmtFb2x6MzYwc3Vfc3hR?oc=5",
-    "product": "sharp-poketomo",
-    "type": "发布",
-    "summary": "夏普推出Poketomo口袋同萌聊天陪伴AI机器人新品，主打“傲娇嘴硬”个性设定。"
   },
   {
     "id": "n-b06ea53cad",
@@ -5690,16 +5610,6 @@
     "summary": "Tom's Guide 作者表示，Withings ScanWatch Light 的外观设计优雅百搭，愿意每天佩戴并搭配各种服装。"
   },
   {
-    "id": "n-7b87ebceea",
-    "title": "“小澎友新闻”正式入驻华为儿童手表",
-    "date": "2026-11-13",
-    "source": "ThePaper.cn",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WQXZ1LVJTSXdQbG5wNC1mckV6T1FCb2t5ZFhhMnpLTGlnTXRlRlprbi1PWXRvZDBDRnpVXzlqVmZiTk1wZ09YN2liYU1SWm1rMjU5VTViRFM5Wmp5NWJHNA?oc=5",
-    "product": "ai-638574",
-    "type": "更新",
-    "summary": "“小澎友新闻”内容服务正式上线华为儿童手表，用户可通过手表收听新闻内容。"
-  },
-  {
     "id": "n-569dae41a7",
     "title": "缺失的 Zepp OS 6 启动器终于登陆 Amazfit T-Rex 3",
     "date": "2026-11-13",
@@ -5888,16 +5798,6 @@
     "product": "aina-smart-ring",
     "type": "发布",
     "summary": "Aina 发布一款造型厚实的 AI 智能戒指，内置屏幕、摇杆和麦克风。"
-  },
-  {
-    "id": "n-168ceedb26",
-    "title": "不追健康追AI！Aina戒指带屏幕摇杆卖399美元",
-    "date": "2026-11-06",
-    "source": "驱动之家",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTV0R1bEN0eGJOY3AyT3oyUmdBSDBEbHNET21nVjM4RnpvdUJ3ZFR6Tl9LTVVmS1lBakwwZ3dxTDdfOGJOMWdjXzNFOVpjZUJDSHNvc3h6cEw?oc=5",
-    "product": "aina-smart-ring",
-    "type": "发布",
-    "summary": "Aina智能戒指主打AI功能而非健康监测，配备屏幕与摇杆，售价399美元。"
   },
   {
     "id": "n-0fdadd3c75",
@@ -6728,16 +6628,6 @@
     "product": "ai-c33d9a",
     "type": "发布",
     "summary": "安克与飞书联合发布 AI 会议耳机，搭载 Thus™ AI 芯片，主打办公会议场景体验升级。"
-  },
-  {
-    "id": "n-6de01b7d3b",
-    "title": "安克联合飞书推出 AI 会议耳机：Thus™ AI 芯片驱动，重构办公新体验",
-    "date": "2026-10-12",
-    "source": "品玩",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FV2dwcTZhSW5EUFhIRHcxdjVlQUw2OEdJS2cyOTkzLWhSQ1V5bzRadzlMYldGajNPcXJFSTlpd28zUDBKekRYaw?oc=5",
-    "product": "ai-c33d9a",
-    "type": "发布",
-    "summary": "安克与飞书联合发布 AI 会议耳机，搭载 Thus™ AI 芯片，主打办公会议场景的新体验。"
   },
   {
     "id": "n-0a6994adbb",
@@ -7910,16 +7800,6 @@
     "summary": "Lifehacker 整理了 Amazfit T-Rex 3 Pro 智能手表的五个实用使用技巧。"
   },
   {
-    "id": "n-83ea6c99b3",
-    "title": "汤姆猫AI硬件系列产品卖了数千万元，新品“汤姆猫AI抱抱”切入低龄儿童陪伴场景",
-    "date": "2026-08-25",
-    "source": "Sohu",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLVEVlTm1iYXZONHR6VjFKTkdxTmY0MDBYc0tmNUc4cXFYMW1lbVJwY1hPYnc0WDl2RUFUU05ubzNwSXlFd0t4WHloM0pzQ2ZuRktr?oc=5",
-    "product": "ai-0acbe7",
-    "type": "发布",
-    "summary": "汤姆猫AI硬件系列产品已售出数千万元，并推出新品“汤姆猫AI抱抱”，面向低龄儿童陪伴场景。"
-  },
-  {
     "id": "n-6cf208d477",
     "title": "售价69.99美元，Boya Notra Neo 成为学生负担得起的AI笔记设备",
     "date": "2026-08-25",
@@ -8348,16 +8228,6 @@
     "product": "jibo",
     "type": "发布",
     "summary": "Forbes 报道称，即将推出的可穿戴设备 iKairos 被视为 2017 年 Jibo 的继任者。"
-  },
-  {
-    "id": "n-ad7c8fe4db",
-    "title": "即将推出的可穿戴设备 iKairos 是 2017 年 Jibo 的继任者",
-    "date": "2026-07-23",
-    "source": "Yahoo Tech",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFJNcjdUaVhyeUN0SC1mblBwajhUejJ3Tm1KUk84eWE2RlNNTV9jZmdGQmlycUxhLTdla2c5a0dFSkF4blZwUEF3V01kZ2lFeGVZMkNmVkViRzVVNVRVeFpDLXZ4M1RDTkl0ME1peFM3RS1QQnZnVl9WVS1SOW9WV3dndzJYSWxCdkpna1dCeDJYTlZBb1pLYXRrQVR1dw?oc=5",
-    "product": "jibo",
-    "type": "发布",
-    "summary": "Yahoo Tech 报道称，即将推出的可穿戴设备 iKairos 被视为 2017 年 Jibo 的继任者。"
   },
   {
     "id": "n-5383e899f1",
@@ -9300,16 +9170,6 @@
     "summary": "电子技术设计发布科大讯飞AI翻译耳机的拆解报告，展示其内部结构与硬件方案。"
   },
   {
-    "id": "n-f27696db06",
-    "title": "拆解报告：科大讯飞AI翻译耳机",
-    "date": "2026-05-14",
-    "source": "电子技术设计",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2REF1R0VTc20zaE9UaDR4dUdUTk5ybGI1X1lJTUF0VmpjQ19JNnhlMUw5SmVZVDFSUHU2NlQ1bWkzSDF3RnhBaExwellLUGNEclZlalB0aw?oc=5",
-    "product": "product-3a0d8c",
-    "type": "评测",
-    "summary": "电子技术设计发布科大讯飞AI翻译耳机的拆解报告，展示其内部结构与硬件设计。"
-  },
-  {
     "id": "n-756093cda0",
     "title": "钉钉录音卡A1 Pro真实体验：能总结能充电的“会议搭子”",
     "date": "2026-05-13",
@@ -9738,16 +9598,6 @@
     "product": "bubblepal",
     "type": "融资",
     "summary": "蚂蚁集团入股BubblePal品牌方跃然创新，该公司首家线下门店即将开业。"
-  },
-  {
-    "id": "n-c4c945128e",
-    "title": "蚂蚁集团入股跃然创新，后者首家线下门店将开业",
-    "date": "2026-03-23",
-    "source": "news.qq.com",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xREV6eUlmN21qQVNrNWc4M20tNnhObFVBYVl5SnJma0hXRjdBV3RCMERYMEQ5S3pqbUI4b1dsenpyUm94UHVCRXpnRzVvZTJ2dk9FX0l3?oc=5",
-    "product": "bubblepal",
-    "type": "融资",
-    "summary": "蚂蚁集团入股跃然创新，该公司首家线下门店即将开业。"
   },
   {
     "id": "n-94b19cad49",
@@ -11300,16 +11150,6 @@
     "summary": "多知网专访FoloToy创始人，介绍其让旧玩具接入大模型对话的产品思路，并披露C端出货量已近2万台。"
   },
   {
-    "id": "n-eaec624af5",
-    "title": "对话FoloToy创始人：让旧玩具会说话，C端出货量近2万台",
-    "date": "2024-11-14",
-    "source": "news.qq.com",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RGFtQkgyU1Vldkc4aDg5anhvZ1Z0S1VsY013UC1mWTYxTDhqYmpoNmRNb1otcUdKMUtQWHNyU2NUVVhuLVNLcFNYdnF5djd6TUdKb3dR?oc=5",
-    "product": "folotoy-6b44ee",
-    "type": "采访",
-    "summary": "FoloToy创始人接受采访，介绍让旧玩具“会说话”的产品思路，并透露C端出货量已接近2万台。"
-  },
-  {
     "id": "n-bb5d069576",
     "title": "双十一翻译机产品爆火，讯飞翻译机4.0星火版秒变“行业翻译大师”",
     "date": "2024-11-13",
@@ -11420,16 +11260,6 @@
     "summary": "索尼在国内发布 LinkBuds 系列三款新品，其中包括开放式环形真无线耳机 LinkBuds Open，售价 1499 元。"
   },
   {
-    "id": "n-008",
-    "title": "字节跳动发布 Ola Friend 耳机：把豆包大模型戴在耳朵上",
-    "date": "2024-10-10",
-    "source": "爱范儿",
-    "url": "https://www.ifanr.com",
-    "product": "ola-friend",
-    "type": "发布",
-    "summary": "字节豆包大模型团队发布首款 AI 耳机 Ola Friend，¥1199 起，接入豆包支持语音问答、实时翻译与陪聊，标志国产大厂正式下场 AI 随身硬件。"
-  },
-  {
     "id": "n-748810126d",
     "title": "字节豆包推出AI智能体耳机Ola Friend，售价1199元",
     "date": "2024-10-10",
@@ -11470,16 +11300,6 @@
     "summary": "索尼发布 LinkBuds Fit 耳机，支持通透模式，售价 1402 元起。"
   },
   {
-    "id": "n-010",
-    "title": "Meta Orion：一台「不允许你买」的 AR 眼镜，为什么是行业里程碑",
-    "date": "2024-09-26",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence",
-    "product": "meta-orion",
-    "type": "评测",
-    "summary": "媒体深度解析 Orion 原型的碳化硅镜片、神经腕带与宽视场角技术，认为它完成了度最高的 AR 眼镜形态，但制造成本过高，暂不对外销售。"
-  },
-  {
     "id": "n-36d7d0a26d",
     "title": "Meta发布豪华单品Orion，为何自称“AR眼镜之最”？",
     "date": "2024-09-26",
@@ -11518,16 +11338,6 @@
     "product": "meizu-starv-air-2",
     "type": "发布",
     "summary": "星纪魅族召开AI生态发布会，展示全场景AI生态布局，魅族StarV Air 2等产品有望亮相。"
-  },
-  {
-    "id": "n-009",
-    "title": "Meta Connect 2024：Ray-Ban 眼镜升级，Orion AR 眼镜原型首次亮相",
-    "date": "2024-09-25",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence",
-    "product": "rayban-meta",
-    "type": "更新",
-    "summary": "Meta 更新 Ray-Ban 智能眼镜，续航、音质与 AI 能力增强；同场首次公开展示 Orion AR 眼镜原型，碳化硅镜片加神经腕带，被视为 AR 眼镜的里程碑。"
   },
   {
     "id": "n-2d547b6cf6",
@@ -11660,16 +11470,6 @@
     "summary": "Avi Schiffmann 创立的 Friend AI 项链以约710元的价格走红，主打挂在脖子上的AI陪伴朋友。"
   },
   {
-    "id": "n-005",
-    "title": "Rewind 团队发布 Limitless Pendant：一枚让你「不再忘记」的 AI 挂件",
-    "date": "2024-08-01",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/category/artificial-intelligence/",
-    "product": "limitless-pendant",
-    "type": "发布",
-    "summary": "做 Rewind 记忆应用的团队发布可全天佩戴的 AI 录音挂件 Limitless Pendant，主打自动记录对话、转写与追问，$99 起售并配套订阅，将「AI 记忆」落地为硬件。"
-  },
-  {
     "id": "n-6908ad558c",
     "title": "Haivivi 推出全球首款 AI 互动玩具 BubblePal",
     "date": "2024-07-31",
@@ -11788,16 +11588,6 @@
     "product": "iflybuds-nano",
     "type": "更新",
     "summary": "36Kr报道讯飞会议耳机升级了AI能力，涉及科大讯飞会议耳机产品线的功能更新。"
-  },
-  {
-    "id": "n-004",
-    "title": "Rabbit R1 遭质疑：所谓 AI 操作实为录屏脚本，功能兑现不足",
-    "date": "2024-05-15",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence",
-    "product": "rabbit-r1",
-    "type": "舆论",
-    "summary": "多位评测者指出 R1 的核心功能并非真正的大模型自主操作，而是预设的录屏脚本；Rabbit 团队承认部分功能为自动化脚本，承诺持续改进，口碑出现明显反转。"
   },
   {
     "id": "n-8382ea5e43",
@@ -11928,16 +11718,6 @@
     "product": "redmi-watch-4",
     "type": "评测",
     "summary": "Tech Advisor 对小米 Redmi Watch 4 进行评测，评价其屏幕大、价格实惠且外观出色。"
-  },
-  {
-    "id": "n-001",
-    "title": "Humane AI Pin 评测翻车：贵、慢、烫，成了 AI 硬件泡沫的样本",
-    "date": "2024-04-12",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence",
-    "product": "humane-ai-pin",
-    "type": "评测",
-    "summary": "The Verge 给出负面评价，认为 $699 + 订阅的定价与糟糕的实际体验严重不匹配，激光投影难用、响应缓慢、机身发热，成为 AI 硬件被高估的标志性案例。"
   },
   {
     "id": "n-5b6083d458",
@@ -13178,16 +12958,6 @@
     "product": "luka",
     "type": "融资",
     "summary": "物灵科技完成1.5亿元Pre-A轮融资，创始人顾嘉唯在发布会上推出绘本阅读机器人产品。"
-  },
-  {
-    "id": "n-e9af86347e",
-    "title": "物灵获1.5亿元Pre-A轮融资，顾嘉唯现场发布绘本阅读机器人",
-    "date": "2018-07-06",
-    "source": "Sohu",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RRHdMMFRuQlZHaFQwSGU5YUtiemtTSERuN3o1YUxZeW9PaVp2YUdjQ2ozOWVUUTFjZGFUV2txQWJ2OXRvWERYS2w2bjZPLUFI?oc=5",
-    "product": "luka-hero",
-    "type": "融资",
-    "summary": "物灵科技宣布完成1.5亿元Pre-A轮融资，创始人顾嘉唯现场发布绘本阅读机器人产品。"
   },
   {
     "id": "n-bfd5f9edfc",

@@ -314,37 +314,58 @@ def validate_product(name, developer, product_type, developer_type, summary=""):
     return True, ""
 
 
-# 同款判定的「差异词」集合：两个名字去掉品牌后只差这些词 → 视为同一产品
-GENERIC_DIFF_WORDS = {
-    "智能", "ai", "smart", "眼镜", "耳机", "戒指", "手表", "手环", "挂件", "吊坠",
-    "翻译机", "录音笔", "机器人", "玩具", "音箱", "glasses", "earbuds", "ring",
-    "watch", "band", "pendant", "translator", "robot", "toy", "speaker", "科大",
-}
+# 同款判定：品牌完全相同 + 型号信号相同 → 视为同一产品。
+# 原则「宁漏勿误」：只判高置信的同款，纯中文品类词（录音卡/词典笔/学习机）不做自动合并，
+# 因为「科大讯飞 AI 录音卡」vs「讯飞 AI 录音笔」这类是不同产品，型号信号缺失时不冒进。
+_MODEL_STOPWORDS = {"ai", "smart", "open", "source", "opensource", "diy", "智能", "语音"}
+
+
+def _model_signal(name, developer):
+    """提取英文/数字型号信号（须含字母才有效），用于可靠同款判定；无则返回空字符串"""
+    s = normalize(name)
+    dev = normalize(developer)
+    if dev and dev in s:
+        s = s.replace(dev, "", 1)
+    parts = re.findall(r"[a-z]+|\d+", s)
+    parts = [p for p in parts if p not in _MODEL_STOPWORDS]
+    joined = "".join(parts)
+    # 纯数字（如「2」「40」）区分度不足，可能只是品类词里的代际数字，不可靠
+    if not re.search(r"[a-z]", joined):
+        return ""
+    return joined
 
 
 def find_duplicate_product(name, developer, product_type, products):
-    """在现有产品里找疑似同款（同产品不同写法），返回已有产品；没有返回 None"""
-    n = normalize(name)
-    devn = normalize(developer)
-    cand = n.replace(devn, "") if devn else n
-    if not cand:
-        cand = n
+    """在现有产品里找疑似同款（同产品不同写法），返回已有产品；没有返回 None。
+
+    判定顺序（宁漏勿误）：
+    1. 品牌完全相同 + 名字完全相同 → 同款
+    2. 品牌完全相同 + 一方名字就是另一方品牌（Friend vs Friend 吊坠）→ 同款
+    3. 品牌完全相同 + 英文/数字型号信号相同（HeyPCB Aura vs Aura 开源智能戒指）→ 同款
+    品牌不同（科大讯飞 vs 讯飞、小米 vs 小度）或型号信号缺失（纯中文品类词）→ 不自动合并，
+    交给 audit 软提示 + 人工兜底。
+    """
+    dev = normalize(developer)
+    nn = normalize(name)
+    sig = _model_signal(name, developer)
     for p in products:
         if p.get("productType") != product_type:
             continue
-        pn = normalize(p.get("name", ""))
-        if n == pn:
-            return p
         pdev = normalize(p.get("developer", ""))
-        c2 = pn.replace(pdev, "") if pdev else pn
-        if not c2:
-            c2 = pn
-        if cand == c2:
+        pn = normalize(p.get("name", ""))
+        # 品牌都已知且不同 → 绝不判重（防「小米AI眼镜」vs「小度AI眼镜」误判）
+        if dev and pdev and dev != pdev:
+            continue
+        # 完全同名
+        if nn == pn:
             return p
-        if cand and c2 and (cand in c2 or c2 in cand):
-            diff = c2.replace(cand, "", 1) if cand in c2 else cand.replace(c2, "", 1)
-            if diff in GENERIC_DIFF_WORDS:
-                return p
+        # 一方名字就是另一方品牌（Friend vs Friend 吊坠）
+        if (pn and pn == dev) or (nn and nn == pdev):
+            return p
+        # 英文/数字型号信号相同（HeyPCB Aura vs Aura 开源智能戒指）
+        psig = _model_signal(p.get("name", ""), p.get("developer", ""))
+        if sig and psig and sig == psig:
+            return p
     return None
 
 

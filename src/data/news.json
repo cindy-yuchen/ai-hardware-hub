@@ -20,6 +20,16 @@
     "summary": "文章以雷鸟、小米、Rokid为例，探讨AI眼镜行业在2027年爆发前夜的GEO（生成式引擎优化）启示。"
   },
   {
+    "id": "n-4bd4ed3897",
+    "title": "我把 Plaud One 可穿戴设备当作主力 AI 笔记工具用了两周——它现在是我最爱的会议、采访和电话转录器",
+    "date": "2026-12-26",
+    "source": "Tom's Guide",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMTMwLS1FZXlneWhLQmtVU2duejNDbDN6QlRJSnMtN29NLXlwYkRJSmQ3SHFIMzJDNUdQeG5fSlppQTVnc3pBRXpEclZlMFpNMllYbno0enhqb0VxZDZCbkNTUWxnbVhJbUg1MGVGZ0FDaGNsY0tNMDcxVU1DVTRJbzk5MDE1RlJTVUlqSjdlbWc1c3JvVXIxaElMZXREdDhVbUd1V1NaQUN2clRKVmdmdHp6VktBbUZ6UzY1bW5hb0w5NlZBZ2JZUGhsRVRWS2pPdXlvVjUxX0NyOG5zZlRJMFoyRk95MUJTQUlSWnpOb25OSnUwZWM1TldB?oc=5",
+    "product": "plaud-one-earbuds",
+    "type": "评测",
+    "summary": "Tom's Guide 编辑将 Plaud One 可穿戴设备作为主力 AI 笔记工具使用两周后，称其已成为自己最喜爱的会议、采访和电话转录设备。"
+  },
+  {
     "id": "n-647ae09cee",
     "title": "Esavvo发布Defy智能运动眼镜，支持32人互联与实时翻译",
     "date": "2026-12-25",
@@ -78,6 +88,26 @@
     "product": "meta-muse-charm",
     "type": "评测",
     "summary": "Gizmodo 对 Meta 的 Muse Charm AI 小工具进行评测，认为其体验令人失望，让人感觉被坑。"
+  },
+  {
+    "id": "n-8d87fb73a9",
+    "title": "科大讯飞系宠物AI创业公司PettiChat获数千万元天使轮融资",
+    "date": "2026-12-25",
+    "source": "36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IeWVUMUxoUTlQZDF2WS1Ubktna05HZzd1QVBxb2VYdDVQLXlNa09wR1JVYXJSWE1fT0F3MHVkNWRLMnE0WlVKanl5Wl9ZQ2lPXzBr?oc=5",
+    "product": "pettichat",
+    "type": "融资",
+    "summary": "36氪独家获悉，科大讯飞投资的宠物AI创业公司PettiChat完成数千万元天使轮融资。"
+  },
+  {
+    "id": "n-3a7c8bf616",
+    "title": "消息称 AI 录音设备公司 Plaud 计划退出中国市场",
+    "date": "2026-12-25",
+    "source": "QQ News",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82MWEybEduSmJueHFHOFpUQ18xZnpTUm44R1g0TG55RDlXdGpSY3lPM0xINnZ5WU1lSDhnSUhjWWJUR2FsdXNLM1RQc3lxeFZTVWh6dGZ3?oc=5",
+    "product": "plaud-ai-72f69f",
+    "type": "舆论",
+    "summary": "有消息称，AI 录音设备公司 Plaud 计划退出中国市场。"
   },
   {
     "id": "n-f1ebe79616",
@@ -288,6 +318,16 @@
     "product": "ultrahuman-ring",
     "type": "评测",
     "summary": "CTech 对 Ultrahuman Ring PRO 智能戒指进行评测，肯定其丰富的健康数据功能，但认为售价偏高。"
+  },
+  {
+    "id": "n-955c592433",
+    "title": "Meta 的 Muse Network：你的 AI 会告诉朋友们的 AI 什么",
+    "date": "2026-12-24",
+    "source": "Notebookcheck",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEI2S29kY2VITi1KLWpWRWVUbmxNcXNKc0hWdDFoMkZQUlBGeEFTYW1VSmQtWlFGdDlJWkFCYVhXeEpFM0pncURZbUhFcFRfWTlIcXYweTdMZjM3cW5fa005Vkx1cGtKM0lTSnFxY2xKT0Z5bXZWb2xOekJDUnkwcldHbnpsSzFrNzhkeXIyQ1BaQi1aRS13dzBwVmVraW1ocEE?oc=5",
+    "product": "meta-muse",
+    "type": "舆论",
+    "summary": "Notebookcheck 报道 Meta 的 Muse Network，探讨 AI 之间如何共享信息。"
   },
   {
     "id": "n-8b80757bcd",
@@ -610,6 +650,26 @@
     "summary": "《纽约时报》评测 Meta 为 Muse AI 智能体推出的手持设备，认为其手机应用体验更佳。"
   },
   {
+    "id": "n-7ef9167ce0",
+    "title": "科大讯飞投资宠物AI翻译器PettiChat天使轮",
+    "date": "2026-12-23",
+    "source": "Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX2dBdmNjOXo1aFlVbnhDVnY4WUNQYTlqSHFUcGFBNzFWaXFEeVo5OEhIV3BwTmNWbFNfTnJFSVoxb0ZRVXZLV3VLaDJrQzQ5OExvbzlNdWc5WVU2Wi1VR2tTTVh0WW1lY2RlWFp0elQ3bzd3Y3dfY0xpcTVXVmxBd19fOE1KOUFBMEtQZHBXUmtUcDlR?oc=5",
+    "product": "pettichat",
+    "type": "融资",
+    "summary": "科大讯飞参与宠物AI翻译产品PettiChat的天使轮融资。"
+  },
+  {
+    "id": "n-75ae1a4c88",
+    "title": "Plaud.AI完成7300万美元A轮融资，估值超10亿美元",
+    "date": "2026-12-23",
+    "source": "凤凰网",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Va0dSUUhpT3B0anFyVGl5TTQtY1ZzSnJfbDZpMUhyd2VodWNfN3pCRUl6NVhwM1dLNjIxbUE2ZzY1ZzY4eng0MWVSM2c?oc=5",
+    "product": "plaud-ai-72f69f",
+    "type": "融资",
+    "summary": "Plaud.AI宣布完成7300万美元A轮融资，公司估值超过10亿美元。"
+  },
+  {
     "id": "n-841102e36b",
     "title": "Innovative Eyewear 的 Lucyd Armor AI 智能安全眼镜现已上线 Lowes.com",
     "date": "2026-12-22",
@@ -878,6 +938,16 @@
     "product": "transdocia",
     "type": "发布",
     "summary": "Ambeteco 在 Kickstarter 众筹成功后正式发布 Transdocia 离线 AI 翻译器。"
+  },
+  {
+    "id": "n-73faec99e1",
+    "title": "Plaud获7300万美元A轮融资，估值超10亿美元",
+    "date": "2026-12-22",
+    "source": "品牌方舟",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSWkllS2h1ZFN3R0NXSGxoX1M1TjZZRHhjMnlHdkY3T3N0VXlvVy00MlhmVjZJdFhKZkxHNUF6eDN4cE1adjdNbVVDWQ?oc=5",
+    "product": "plaud-ai-72f69f",
+    "type": "融资",
+    "summary": "Plaud完成7300万美元A轮融资，公司估值超过10亿美元。"
   },
   {
     "id": "n-f915f00f9c",
@@ -4670,6 +4740,16 @@
     "summary": "雷鸟创新宣布完成数亿元C轮融资，其智能眼镜全球出货量已突破100万台。"
   },
   {
+    "id": "n-cbcc77edfe",
+    "title": "Anker Soundcore Sleep Earbuds 4 发布：强化降噪与 AI 自适应鼾声掩蔽",
+    "date": "2026-12-08",
+    "source": "The National Law Review",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNFgzQXA3b3dOdmh0THVNLVlXcGdLM3l1eXRqWEdtQTRCY1BwR3oxbkdrbHdnTElpaVB1M0daV2pxZkhQclNPV2RSRWlCVHAtNThTUlp5QTljVFJSTlZHeWQ2ZEJDZnZyRjBIODhreG5OU1hLOHNPUTloUjNTZy1UaVIyc1dZTVRDaExKcnFiNndMOUVCYlZndERibk9VNThWTjhwaFVMajJKLVdsb3JtRQ?oc=5",
+    "product": "anker-sleep-earbuds-f5576c",
+    "type": "发布",
+    "summary": "Anker 推出 Soundcore Sleep Earbuds 4 睡眠耳机，新增增强型噪声掩蔽与 AI 生成的自适应鼾声掩蔽功能。"
+  },
+  {
     "id": "n-6e8d6ea13c",
     "title": "Bose 2026 年促销：音箱、耳机降价数百美元",
     "date": "2026-12-07",
@@ -6150,6 +6230,16 @@
     "summary": "Tech Times报道称，Anker的AI录音笔Soundcore Work for Notta虽将数据存储在日本，但仍受中国法律管辖。"
   },
   {
+    "id": "n-84d1a4899d",
+    "title": "我试用了 TimeKettle 售价 129 美元的翻译耳机——佩戴舒适、翻译准确，但有一个小缺点",
+    "date": "2026-11-12",
+    "source": "ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOZEVrTDh6eENkcXZabkM2cmNnTWk2WUNMMGVldzhROXRkN0dyUU5wbEhILTRybHZZUUxoczVJd3dWZV9CSlVIYkpacVJSb01XSWVQSUNaUlpjRWVYemQ5QUgyT3hfSmN3LV9ERnVoS1FUZmQyeEloNHBEZTZNLWM?oc=5",
+    "product": "timekettle-livetalk-ai-translation-earbuds",
+    "type": "评测",
+    "summary": "ZDNET 评测了 TimeKettle 售价 129 美元的翻译耳机，认为其佩戴舒适、翻译准确，但存在一个缺点。"
+  },
+  {
     "id": "n-1609160845",
     "title": "四川影目科技召回4701副INMO AIR3智能眼镜",
     "date": "2026-11-11",
@@ -6258,6 +6348,16 @@
     "product": "aina-smart-ring",
     "type": "发布",
     "summary": "Aina 智能戒指发布：在你与 AI 代理之间加入屏幕和摇杆  remio"
+  },
+  {
+    "id": "n-9bd08d6dbb",
+    "title": "Timekettle LiveTalk AI 翻译耳机评测 - TechRadar",
+    "date": "2026-11-09",
+    "source": "TechRadar",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlFhc2ZxZG5RMTFRSXNoN3FWSGdtbWJzaUY4cVROY1MwZUE0ZzYzNkpyVWkxSkZuS29NWVNsVktvOVV4dnhtbjRUWmdXdjVMdzlvZU9yS09LaXlYWDFSVHFDQlltSWM0SndUQ2Z3TXg1cEc1UjZGTUJXaUdCSG5wZms3RjZJUQ?oc=5",
+    "product": "timekettle-livetalk-ai-translation-earbuds",
+    "type": "评测",
+    "summary": "TechRadar 对 Timekettle LiveTalk AI 翻译耳机进行了评测。"
   },
   {
     "id": "n-65f747691f",
@@ -6850,6 +6950,16 @@
     "summary": "Bike Magazine 抢先体验 Coros Dura 2 Solar 太阳能 GPS 自行车码表，介绍其改进之处。"
   },
   {
+    "id": "n-7ba20567aa",
+    "title": "RAYOVE 推出 AI 翻译智能手表，旨在连接世界",
+    "date": "2026-10-22",
+    "source": "Issuewire.com",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWx3UGFrRm8xX292Q2RSWmZWbEFWYUJRTUtpMmJVaG9nY3RZMW1yLTE4dWpmTm5LQlFoTWx0S1M0RW1JZG13N1U5b3RXMGlaOC1hSHZiTFp2MGVWSEthb2pvcFB1ZnZObTh0TkxQT3lnRlU2OVd4dW5OaFJRQWlJWVZMUndNSVJ2ek5DekhSdnYxMHdoNlJ2NF9mVEt3Q2NCNmxTVlRVQkNqYlB2SHNRNjh0bHF3VDg?oc=5",
+    "product": "rayove-watch",
+    "type": "发布",
+    "summary": "RAYOVE 发布一款主打 AI 翻译功能的智能手表，宣称旨在打破语言障碍、连接世界。"
+  },
+  {
     "id": "n-2f7d1fa3bd",
     "title": "Timekettle 为 X1 会议实时翻译新增自定义术语支持，提升翻译准确度",
     "date": "2026-10-21",
@@ -7200,6 +7310,16 @@
     "summary": "安克与飞书联合发布 AI 会议耳机，搭载 Thus™ AI 芯片，主打办公会议场景体验升级。"
   },
   {
+    "id": "n-6de01b7d3b",
+    "title": "安克联合飞书推出 AI 会议耳机：Thus™ AI 芯片驱动，重构办公新体验",
+    "date": "2026-10-12",
+    "source": "品玩",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FV2dwcTZhSW5EUFhIRHcxdjVlQUw2OEdJS2cyOTkzLWhSQ1V5bzRadzlMYldGajNPcXJFSTlpd28zUDBKekRYaw?oc=5",
+    "product": "ai-c33d9a",
+    "type": "发布",
+    "summary": "安克与飞书联合发布 AI 会议耳机，搭载 Thus™ AI 芯片，主打办公会议场景。"
+  },
+  {
     "id": "n-0a6994adbb",
     "title": "Amazfit 热门 GTR 智能手表怎么了？",
     "date": "2026-10-10",
@@ -7338,6 +7458,16 @@
     "product": "vasco-translator-q1",
     "type": "评测",
     "summary": "Tech Times 报道 Vasco Translator Q1 自动翻译器，称其面向全球商务场景，功能超越简单翻译。"
+  },
+  {
+    "id": "n-c0f6758d0a",
+    "title": "2026年最佳机器人伴侣盘点：Mirumi、Moflin、Loona、Ropet 与 Eilik",
+    "date": "2026-10-06",
+    "source": "TechRepublic",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jSEVnM2gwY1E0QUlnU0NXQ0laR3N3cHdHQ3RHMnFjNDZFcFd4YlNMVkpKRjBiTXBqRVRZYk1YMndZNDRGOVlmTEgyXzhJeUNKX0JWLTBzZVAyY1RzQzQ0dFpiRThyd192dHVWemFWeUdDYmFjOHF0ZA?oc=5",
+    "product": "loona-2",
+    "type": "评测",
+    "summary": "TechRepublic 盘点了 2026 年最佳机器人伴侣产品，其中包含 KEYi Tech 的 Loona。"
   },
   {
     "id": "n-c55547241d",
@@ -7850,6 +7980,16 @@
     "summary": "Viaim 推出 Rise AI Agent 耳机，采用 Bose 音频调校，并可将会议内容自动转化为笔记和任务。"
   },
   {
+    "id": "n-80dca940d0",
+    "title": "安克创新官宣首位品牌代言人张凌赫，AeroClip 2限定礼盒上线",
+    "date": "2026-09-16",
+    "source": "新湖南",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVejNpdGY3UHZraUpENGE4NzRfYWRsc2liRHVCQnVoTW9lUjVrU0J5WlVJc2c4dTVleUpjQ0lCNDBZeGtTVmJ4VmdFdlhOQWdCZHVF?oc=5",
+    "product": "aeroclip-2",
+    "type": "发布",
+    "summary": "安克创新宣布张凌赫为首位品牌代言人，并同步推出AeroClip 2限定礼盒。"
+  },
+  {
     "id": "n-1da533deb8",
     "title": "出国旅游翻译设备推荐：六大品牌横评对比",
     "date": "2026-09-15",
@@ -7890,6 +8030,16 @@
     "summary": "Gadget Flow 发布 Relay Q 按键通话麦克风的初步上手体验，介绍其面向习惯边想边说的文案写作者的使用场景。"
   },
   {
+    "id": "n-bb8b49e6af",
+    "title": "安克空气耳夹AeroClip2试听：通话降噪是最大卖点",
+    "date": "2026-09-15",
+    "source": "QQ News",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pVGVrM3UyeFpiMDZHaFV6N2ZXRm9rUlJNNS1WRDk2UkRCTWNUdzBMYmVEWlJlVlJHVkU5RzNxNWppWFhvWjZUcFRJY3diQm9yX0NHd05n?oc=5",
+    "product": "aeroclip-2",
+    "type": "评测",
+    "summary": "QQ News 发布安克空气耳夹 AeroClip2 试听体验，认为通话降噪是其最大卖点。"
+  },
+  {
     "id": "n-eeef518866",
     "title": "ANKER联合飞书推出“安克AI会议耳机”，售价1799元",
     "date": "2026-09-14",
@@ -7908,6 +8058,16 @@
     "product": "comu-note-pro",
     "type": "评测",
     "summary": "Digital Trends 编辑体验 Comulytic Note Pro 后表示，这款 AI 录音笔出乎意料地实用。"
+  },
+  {
+    "id": "n-0bf35b6d06",
+    "title": "体验一周后，我彻底被光帆AI全感穿戴设备·三体联名款“惯坏”了",
+    "date": "2026-09-14",
+    "source": "搜狐网",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LUk1GR3pRSTlLSkhQRDc3Tmdrd243NVVkOFNEZlQzY3JNakdUd05KRHpQN2dkVHlwa2lhSU5WaFE3Tmg0RGJXV2w3aW9uS1VQMjlR?oc=5",
+    "product": "ai-d832fa",
+    "type": "评测",
+    "summary": "搜狐网发布光帆AI全感穿戴设备三体联名款的一周使用体验评测。"
   },
   {
     "id": "n-3dacb1fdd2",
@@ -8138,6 +8298,16 @@
     "product": "olloni-ss",
     "type": "发布",
     "summary": "OlloBot 宣布其陪伴机器人 OlloNi SS 正式登陆欧洲市场。"
+  },
+  {
+    "id": "n-b97e12e4c5",
+    "title": "Anker Sleep 4 Pro 睡眠耳机评测：或可替代 AirPods、智能手表和手机",
+    "date": "2026-09-05",
+    "source": "MakeUseOf",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxcUZ0ZUR6cXloc1dISGlpR0NNQ2tYRmJfOWpPUC1CQ1l1NkFtQXM3aEhhZTNibVMxVDl4ZEc5UTI4N2UxMjVvTEc1ZWl3emV5alFjMm04Nm1kbThDMXF5YnhkaUxkd0lPSDA5WDRlQ1lMb0VJZTJUSQ?oc=5",
+    "product": "anker-sleep-earbuds-f5576c",
+    "type": "评测",
+    "summary": "MakeUseOf 评测 Anker Sleep 4 Pro 睡眠耳机，认为其可在睡前替代 AirPods、智能手表和手机。"
   },
   {
     "id": "n-1c7ad6242c",
@@ -10060,6 +10230,16 @@
     "summary": "智东西报道称，三星首款AI眼镜的外观和参数已全部曝光。"
   },
   {
+    "id": "n-ee081bda99",
+    "title": "智能耳环已经出现，我不确定界限该划在哪里",
+    "date": "2026-04-28",
+    "source": "Creative Bloq",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OeHlTUng1ZTU5T3FSUlZjWnFCekNDeUE5MS1VemdUX183SEtMMWI3TUpsaTgxRDNJZU80ckkxdEtvb0Y1cExiMVpQTDV1NlJleFkwUW9EUVlYZkc1ZXkzYy1aWl9QYzFCVmlrMU5meEdfTmY0U2tDSTFfUQ?oc=5",
+    "product": "lumia-2-smart-earrings",
+    "type": "舆论",
+    "summary": "Creative Bloq 评论文章讨论智能耳环这一新品类，并质疑其边界与必要性。"
+  },
+  {
     "id": "n-159916024d",
     "title": "JBL 全新音效曲线领衔旗舰 Tour 耳机与真无线耳机重大升级",
     "date": "2026-04-24",
@@ -10308,6 +10488,16 @@
     "product": "aibo",
     "type": "更新",
     "summary": "索尼发布“My aibo”应用，让用户以全新方式记录与 aibo 相处的日常生活。"
+  },
+  {
+    "id": "n-d3c923ed17",
+    "title": "OnePlus Watch 3 43mm 与 OPPO Watch X2 Mini 对比",
+    "date": "2026-03-25",
+    "source": "GSMArena.com",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaRFpzWHhrYkw5aThrdHZnS1NvaXh3czJUejNiSXNueEZ4M085MFc0TDdRN1BUYkxnTTFVODNwTnpXRXRheHVncTlhenhKSDFGWFFPYW1ackJ5UmV2UkUxMjl6UzU4T3B6RzFaa0luM1RPZHpSVGc?oc=5",
+    "product": "oppo-watch-x2",
+    "type": "评测",
+    "summary": "GSMArena 提供 OnePlus Watch 3 43mm 与 OPPO Watch X2 Mini 的规格对比页面。"
   },
   {
     "id": "n-0bda2a3094",
@@ -13408,6 +13598,16 @@
     "product": "timekettle-wt2-edge",
     "type": "评测",
     "summary": "TechRadar发布对TimeKettle WT2 Edge AI翻译耳机的评测。"
+  },
+  {
+    "id": "n-635bb85d45",
+    "title": "华纳兄弟与CircuitMess推出可自建AI蝙蝠车STEM套件",
+    "date": "2021-10-28",
+    "source": "GeekTyrant",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHdFdDZ3T0FldzF4NGxaMnpPZ2UtUGVCeWV4bmRma0Nld2F0OFE3RXppNXdLQVZ3SHZZMHhmQlpROFdhaEliNWtOQWh6aHZ2QmE2d3NXV1RLcl81TXZRMi0yRlZpSmoyTnZFTjdhUVhwVUVkUFZEY1BIQ1ZpSXpiR09ORXkyRVYtSkFtWGY1R3QyZDdjSWpZR2Y2VENSVFlPZmFuLVBfVnFkMVFlNlY1ZFpkZw?oc=5",
+    "product": "circuitmess-batmobile",
+    "type": "发布",
+    "summary": "GeekTyrant报道了华纳兄弟与CircuitMess合作推出的AI驱动蝙蝠车STEM套件，用户可自行组装。"
   },
   {
     "id": "n-21b110528a",

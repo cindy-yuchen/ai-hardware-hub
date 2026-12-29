@@ -3163,27 +3163,6 @@
     "lastTracked": "2026-12-26"
   },
   {
-    "slug": "rokid-glasses-0d2cd0",
-    "name": "Rokid Glasses (海外版)",
-    "developer": "Rokid",
-    "developerType": "venture",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2025-09-01",
-    "price": "$599",
-    "cover": "https://www.rokid.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhome-rokid-glasses-cutout-desktop.a9c973da.webp&w=3840&q=90",
-    "website": "https://www.rokid.com",
-    "crowdfunding": "",
-    "summary": "Rokid Glasses 的海外版本，支持 AI 翻译与导航，售价 599 美元，面向海外市场的智能眼镜。",
-    "description": "Rokid Glasses (海外版) 是 AI 硬件公司 Rokid 于 2025 年 9 月发布的智能眼镜海外版本。Rokid 长期深耕 AR 与智能眼镜领域，此次推出海外版，意在把其 AI 眼镜能力推向国际市场，面向海外用户与跨语言交流人群。\n\n产品为智能眼镜形态，海外版在保留核心功能的同时适配海外市场。用户按常规方式佩戴，交互结合语音与眼镜操作，整体设计围绕日常佩戴与信息辅助展开。\n\n核心能力包括 AI 翻译与导航等功能。用户可在跨语言交流中获得翻译辅助，在出行时获取导航信息，把 AI 能力融入随身场景。作为 Rokid Glasses 的海外版本，它在功能上与国内版本保持一致方向，并针对海外使用环境做了适配。\n\n典型使用场景包括旅行翻译、出行导航与日常信息辅助等。对于需要跨语言沟通或在外出时获取路线信息的用户，产品提供了一种免手持的辅助方式，上手后可在移动场景中自然使用。\n\n价格方面，海外版定价 599 美元，处于 AI 眼镜的中高端价位。产品已发布，具体销量与市场评价暂无公开依据。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "舆论整体偏正面，Rokid Glasses海外版因集成四大AI模型、获谷歌“官方认可”而被视为AI眼镜赛道的标杆产品，海外媒体关注度较高。争议点主要在于大厂混战下其能否维持差异化优势，以及海外版实际体验是否匹配宣传。趋势上，Rokid正加速加拿大等市场扩张，并将在CES 2027展示Rokid Color与Glasses 2，产品迭代与全球化节奏受到期待。"
-    },
-    "lastTracked": "2026-12-26"
-  },
-  {
     "slug": "airpods-pro-3",
     "name": "苹果 AirPods Pro 3",
     "developer": "苹果",
@@ -8344,27 +8323,6 @@
     "lastTracked": "2026-12-22"
   },
   {
-    "slug": "rokid-glasses-f5d5e0",
-    "name": "Rokid Glasses（消费版）",
-    "developer": "Rokid",
-    "developerType": "venture",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2025-06-01",
-    "price": "¥2499",
-    "cover": "https://img0.baidu.com/it/u=3879020109,2707234101&fm=253&fmt=auto&app=138&f=PNG?w=720&h=500",
-    "website": "https://www.rokid.com",
-    "crowdfunding": "",
-    "summary": "Rokid 面向消费者的 AI+AR 眼镜，支持多模态识别与实时翻译，售价 2499 元。",
-    "description": "Rokid Glasses（消费版）是 Rokid 于 2025 年 6 月推出的消费级 AI+AR 眼镜。Rokid 在 AR 眼镜领域有多年积累，该产品面向普通消费者，把多模态识别与实时翻译等 AI 能力带入日常佩戴场景。\n\n产品为眼镜形态，兼顾 AR 显示与日常佩戴需求，交互方式包括语音与触控。作为消费版，它在形态与使用流程上更贴近大众用户，而非专业开发者设备。\n\n核心功能是多模态识别与实时翻译：可对眼前所见进行识别与理解，并在跨语言交流中提供翻译辅助。AI 与 AR 的结合是其定位关键词，强调在真实场景中提供信息增强。\n\n典型使用场景包括旅行中的翻译与识别、日常信息查询，以及需要视觉辅助的各类场合。产品上手流程相对简洁，适合希望尝试 AI+AR 体验的消费者。\n\n价格方面，Rokid Glasses（消费版）售价 2499 元。产品受到较多关注，有报道称其成为《人民日报》头版唯一消费案例，市场对其后续全彩版本也有期待。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "近期舆论对Rokid Glasses整体偏正面，官方媒体背书与IFA2026的消费级、生态双线布局强化了品牌影响力，全彩AI眼镜也被看好成为潜在爆款。争议点主要在于产品能否真正兑现“爆款”预期，以及消费级AR眼镜的实用性与生态落地进度仍待验证。趋势上，Rokid正从单品热度转向生态与渠道扩张，市场关注度持续升温。"
-    },
-    "lastTracked": "2026-12-22"
-  },
-  {
     "slug": "rokid-max-ai",
     "name": "Rokid Max AI 版",
     "developer": "Rokid",
@@ -8652,27 +8610,6 @@
     "tags": [],
     "insight": null,
     "lastTracked": "2026-12-29"
-  },
-  {
-    "slug": "shokz-openfit-2",
-    "name": "Shokz OpenFit 2",
-    "developer": "韶音",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "2025-01-01",
-    "price": "¥1299",
-    "cover": "https://img2.baidu.com/it/u=2475631212,354166460&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
-    "website": "https://www.shokz.com",
-    "crowdfunding": "",
-    "summary": "韶音推出的开放式 AI 耳机，售价 1299 元，兼顾不入耳佩戴舒适性与语音助手、AI 翻译能力。",
-    "description": "Shokz OpenFit 2 是韶音于 2025 年 1 月发布的开放式 AI 耳机，定价 1299 元。韶音长期深耕开放式与骨传导音频，这款产品把品牌擅长的佩戴形态与 AI 语音能力结合，面向运动人群、长时间佩戴者以及需要保持环境感知的用户。\n\n产品延续开放式不入耳设计，声音通过定向传声方式送入耳道，佩戴时不堵塞耳道，可同时听到周围环境声。这种形态在跑步、骑行和办公场景中更安全、更舒适，也便于长时间佩戴。\n\n功能上，OpenFit 2 支持语音助手与 AI 翻译，用户可通过语音完成指令交互与跨语言沟通。开放式结构本身带来的环境感知能力，与 AI 语音功能形成互补，使其在运动与通勤场景中更实用。\n\n使用体验上，不入耳的佩戴方式减少了耳道压迫感，适合全天候使用；AI 功能则以语音交互为主，强调免手操作。对于既在意舒适度又希望获得智能辅助的用户，这是一条差异化的选择路径。\n\n1299 元的定价位于国产 AI 耳机的中高端区间。产品已有第三方拆解报告关注其内部结构与用料，说明其在行业媒体中具备一定讨论度，但公开的销量与用户口碑数据仍有限。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "近期关于 Shokz OpenFit 2 的公开信息主要是一篇拆解报告，聚焦内部结构与用料，属于技术性内容而非体验评价。目前舆论尚未形成明显的正面或负面倾向，用户口碑与使用体验类讨论仍较有限。后续走向取决于更多实测与长期佩戴反馈的积累。"
-    },
-    "lastTracked": "2026-12-23"
   },
   {
     "slug": "edifier-ai-earbuds",

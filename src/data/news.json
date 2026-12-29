@@ -595,7 +595,7 @@
     "date": "2026-12-24",
     "source": "VR陀螺",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MRFYyOUhJUkJpQzVfa0xwWFQ0UzcyTGVONWFkNE1hX1hBY0dhTnJEbW1kcHQyUHRqRVZjV2NvdXFLY0ZuN1o5aU9LYw?oc=5",
-    "product": "rokid-glasses-0d2cd0",
+    "product": "rokid-glasses",
     "type": "发布",
     "summary": "乐奇Rokid确认将参加CES 2027，并展示Rokid Color与Rokid Glasses 2等产品。"
   },
@@ -8745,7 +8745,7 @@
     "date": "2026-09-24",
     "source": "亿邦动力",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PVWZ1dXhmbVJFT3o3aldPTTROaGlBcGNtU053Nkd1X2oyRVhwRWk1bHh4T1hSV05JZ2RIN1U5SlJ4b0pick80RUpmZmFMT2JBZ29wMHpn?oc=5",
-    "product": "openfit-2",
+    "product": "openfit-2-ai",
     "type": "发布",
     "summary": "韶音在云栖大会上展示 OpenFit 2 AI 耳机，并首发 AI 实验室新功能。"
   },
@@ -9045,7 +9045,7 @@
     "date": "2026-09-16",
     "source": "Sohu",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KX01nOHVWSnE2eERjRElKYk82UjBkVERDTG1WZWZ3aVN6YW5fYzNnem4wcUkwaGlPWDZ6RWFWaVJlSG50LVktbGc3SU1RRnRZekhn?oc=5",
-    "product": "shokz-openfit-2",
+    "product": "openfit-2-ai",
     "type": "评测",
     "summary": "搜狐发布SHOKZ韶音OpenFit 2 AI开放式耳机的拆解报告，展示其内部结构与用料。"
   },
@@ -9185,7 +9185,7 @@
     "date": "2026-09-11",
     "source": "热点科技",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uZlVmR0kyZ2VmeWQwcGtKbU9tRHNiQ0lra3QwaUtBVl9aS0I5bWs5ejRmSjVmTVNZM0Nicl80eFp4N3hjcFUtUGx5SzdCYzQ?oc=5",
-    "product": "rokid-glasses-f5d5e0",
+    "product": "rokid-glasses",
     "type": "发布",
     "summary": "Rokid在IFA2026上同时推进消费级AI眼镜与生态布局，双线发力AI眼镜市场。"
   },
@@ -9625,7 +9625,7 @@
     "date": "2026-08-31",
     "source": "中华网",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tR01vUmVHdm80MXpncnk0QlJZcTRxbXZKVFhLMmZpRDB0ZnlwTS04UG9tU0tvVFFnOEd0ZWJYckFHTUdSRFRCRGJORVdSZm1PU2pNSjJZLXl2WXB2TWFtd2phcmdzX0U1QTZXYQ?oc=5",
-    "product": "openfit-2",
+    "product": "openfit-2-ai",
     "type": "发布",
     "summary": "韶音推出首款AI耳机OpenFit 2 AI，联合千问大模型主打「耳边生产力」场景。"
   },
@@ -9765,7 +9765,7 @@
     "date": "2026-08-24",
     "source": "Sohu",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54ZVRmZTJPdUZ1QWp4cmc4dEttYllxYkJyQlhPV0pBeDNfVWhlV0xXc3B1SDVHT0d4SnVTcjNQbTlVaDItZUI0TjVNeF94c2NMN21Z?oc=5",
-    "product": "rokid-glasses-f5d5e0",
+    "product": "rokid-glasses",
     "type": "舆论",
     "summary": "乐奇Rokid作为唯一消费案例登上《人民日报》头版，引发对其消费级AR眼镜产品与品牌影响力的讨论。"
   },
@@ -9805,7 +9805,7 @@
     "date": "2026-08-21",
     "source": "VR陀螺",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4MmlPei03MEVFbUFiZ0NFWklFNFYzNmNvNnRVMTlJSXFwRklBekZCdWU0NXhWckk2eUZxbWE1N3FiT2pJS3BicGEtdw?oc=5",
-    "product": "rokid-glasses-f5d5e0",
+    "product": "rokid-glasses",
     "type": "舆论",
     "summary": "VR陀螺报道Rokid全彩AI眼镜传出新消息，被看好成为下一个爆款产品。"
   },
@@ -9915,7 +9915,7 @@
     "date": "2026-08-17",
     "source": "新浪财经_金融信息服务商",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNXk5dURjZzZhMU5tMVNhUURMajBIbzRnYTFKZUl6OGlRbERNSi1iZ2dsU1l2RGlXb3k0Y0tIS2xiQzNsVVpVcTJDN1NvYlJlUEZCTVktRVczRnhHT1ROWEE4Z0tMcGtURGcxdERJVHJtS2Z5d05PVGowdk4xcXhsX2c5VFNFbzhwQlVFcXZBbFBFZw?oc=5",
-    "product": "openfit-2",
+    "product": "openfit-2-ai",
     "type": "发布",
     "summary": "韶音OpenFit 2 AI耳机在京东开启预售，首发价1398元，主打AI功能与续航。"
   },
@@ -10115,7 +10115,7 @@
     "date": "2026-08-01",
     "source": "https://www.abvr360.com/",
     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12b3paX3hOVjVJM2xMVEJoXzBJZVBNdmZPS2xEVXhsVU9ZS3BpT2daMWJYaE5acnY0M0plbEU5aEtzTHlzbXc?oc=5",
-    "product": "rokid-glasses-0d2cd0",
+    "product": "rokid-glasses",
     "type": "发布",
     "summary": "Rokid AI眼镜正式进入加拿大市场，进一步推进其全球市场扩张。"
   },
@@ -11495,7 +11495,7 @@
     "date": "2026-04-28",
     "source": "VR陀螺",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ob0ZWLVRGMTZtYlVMa3JBRm9oLVFXdkROWlo4ZURWdUlxMmpsWmJnYnJZdnFRZEtBR0xKMXhvME1WR2pFbzNKTjZJcw?oc=5",
-    "product": "rokid-glasses-0d2cd0",
+    "product": "rokid-glasses",
     "type": "舆论",
     "summary": "VR陀螺报道称，在AI眼镜大厂混战背景下，Rokid获得谷歌“官方认可”，并交出标杆答卷。"
   },
@@ -12005,7 +12005,7 @@
     "date": "2026-03-05",
     "source": "腾讯新闻",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsLVctR0pvU3pvM1dudTB3ZHYyS3NSTmR1SE9BVHNlbmVCQW90ajdhNFVUbGdRc2NVY05ab2tNaktUeFB0U3ZrYkpWc200WXhlVTcwV1ln?oc=5",
-    "product": "rokid-glasses-0d2cd0",
+    "product": "rokid-glasses",
     "type": "评测",
     "summary": "腾讯新闻对Rokid Glasses海外版进行实测，介绍其集成四大AI模型的能力及海外媒体关注度。"
   },

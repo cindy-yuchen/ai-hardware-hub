@@ -228,6 +228,57 @@ def normalize(s):
     return re.sub(r"[\s\-_()（）【】\[\]·.、,，:：/]+", "", (s or "").lower())
 
 
+# 品牌中英文归一化表：标准名 → 别名（中英文/简称，全部归一到标准名）。
+# 用途：去重前把「华为/Huawei」「科大讯飞/iFlytek/讯飞」这类写法归一，
+# 避免同一个产品因品牌中英文写法不同而漏判（backfill 与 discover 两条轨道品牌写法不一致）。
+# 只做「同一品牌的语言/简称归一」，不做子品牌归母（redmi→小米、soundcore→安克 不归，防误判）。
+BRAND_ALIASES = {
+    "华为": ["huawei"],
+    "小米": ["xiaomi"],
+    "三星": ["samsung"],
+    "苹果": ["apple"],
+    "索尼": ["sony"],
+    "谷歌": ["google"],
+    "科大讯飞": ["iflytek", "讯飞"],
+    "字节跳动": ["bytedance", "字节"],
+    "阿里巴巴": ["alibaba", "阿里", "千问", "qwen", "通义"],
+    "百度": ["baidu", "小度", "文心"],
+    "腾讯": ["tencent"],
+    "网易": ["netease", "有道", "youdao"],
+    "亚马逊": ["amazon"],
+    "微软": ["microsoft"],
+    "安克": ["anker", "安克创新"],
+    "韶音": ["shokz", "aftershokz"],
+    "漫步者": ["edifier"],
+    "时空壶": ["timekettle"],
+    "雷鸟": ["rayneo", "thunderbird"],
+    "摩托罗拉": ["motorola", "moto"],
+    "联想": ["lenovo"],
+    "魅族": ["meizu"],
+    "荣耀": ["honor"],
+    "一加": ["oneplus"],
+    "真我": ["realme"],
+    "努比亚": ["nubia"],
+}
+
+
+def canonical_developer(developer):
+    """把品牌写法归一到标准名（华为/Huawei→华为），用于去重前比较。未命中则原样返回。"""
+    d = (developer or "").strip()
+    if not d:
+        return ""
+    nd = normalize(d)
+    for std, aliases in BRAND_ALIASES.items():
+        for a in [std] + list(aliases):
+            na = normalize(a)
+            if not na:
+                continue
+            # 精确匹配，或 developer 以该品牌开头（处理「小米（Xiaomi）」「Meta × EssilorLuxottica」）
+            if nd == na or (len(na) >= 2 and nd.startswith(na)):
+                return std
+    return d
+
+
 def slugify(name):
     """生成 URL slug：小写，连续非字母数字（含中文/空格/标点）压成一个连字符，去首尾"""
     return re.sub(r"[^a-z0-9]+", "-", (name or "").lower()).strip("-")
@@ -346,15 +397,15 @@ def find_duplicate_product(name, developer, product_type, products):
     品牌不同（科大讯飞 vs 讯飞、小米 vs 小度）或型号信号缺失（纯中文品类词）→ 不自动合并，
     交给 audit 软提示 + 人工兜底。
     """
-    dev = normalize(developer)
+    dev = canonical_developer(developer)
     nn = normalize(name)
     sig = _model_signal(name, developer)
     for p in products:
         if p.get("productType") != product_type:
             continue
-        pdev = normalize(p.get("developer", ""))
+        pdev = canonical_developer(p.get("developer", ""))
         pn = normalize(p.get("name", ""))
-        # 品牌都已知且不同 → 绝不判重（防「小米AI眼镜」vs「小度AI眼镜」误判）
+        # 品牌（归一化后）都已知且不同 → 绝不判重（防「小米AI眼镜」vs「小度AI眼镜」误判）
         if dev and pdev and dev != pdev:
             continue
         # 完全同名
@@ -399,11 +450,11 @@ def is_placeholder(p):
 def find_placeholder_match(name, developer, products):
     """新发现的产品名是否就是某个占位条目（用 aliases 匹配），是则返回该条目"""
     n = normalize(name)
-    dn = normalize(developer)
+    dn = canonical_developer(developer)
     for p in products:
         if not is_placeholder(p):
             continue
-        pd = normalize(p.get("developer", ""))
+        pd = canonical_developer(p.get("developer", ""))
         if dn and pd and dn != pd:
             continue
         for a in list(p.get("aliases") or []) + [p.get("name", "")]:

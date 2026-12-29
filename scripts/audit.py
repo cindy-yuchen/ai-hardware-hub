@@ -15,10 +15,14 @@
 import json
 import os
 import re
+import sys
 from collections import defaultdict
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, BASE_DIR)
 PRODUCTS_PATH = os.path.join(BASE_DIR, "..", "src", "data", "products.json")
+
+from collect import canonical_developer, _model_signal
 
 
 def normalize(s):
@@ -85,6 +89,16 @@ def main():
         dup[normalize(p.get("name") or "")].append(p.get("name") or "")
     dups = [v for v in dup.values() if len(v) > 1]
 
+    # 中英文同款重复：品牌归一化 + 品类 + 型号信号相同（如 华为 FreeBuds Pro 4 vs Huawei FreeBuds Pro 4）
+    cn_en = defaultdict(list)
+    for p in ps:
+        dev = canonical_developer(p.get("developer") or "")
+        pt = p.get("productType") or ""
+        sig = _model_signal(p.get("name") or "", p.get("developer") or "")
+        if sig:
+            cn_en[(dev, pt, sig)].append(p.get("name") or "")
+    cn_en_dups = {k: v for k, v in cn_en.items() if len(v) > 1}
+
     # 同型号前缀出现多个 F 代际 → 批量编造
     gen_groups = defaultdict(list)
     for p in ps:
@@ -101,6 +115,9 @@ def main():
     print(f"- 重复产品名: {len(dups)}")
     for d in dups[:5]:
         print("    " + " / ".join(d))
+    print(f"- 中英文同款重复: {len(cn_en_dups)} 组")
+    for k, v in list(cn_en_dups.items())[:10]:
+        print("    " + " / ".join(v))
     print(f"- 同型号批量代际编造: {len(fabric)} 组")
     for k, v in list(fabric.items())[:5]:
         print("    " + f"{k}…: " + "、".join(v[:3]) + (f"（共{len(v)}个）" if len(v) > 3 else ""))

@@ -195,7 +195,7 @@
     "date": "2026-12-27",
     "source": "T3",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45SVE4WjNkM0dOTjNKTm5nMm5sRW5UYWpjdUY4czR1UUlPd3RoQy1fdTQ1VFFUaFNjYU5LQTA4bGFOQkJicDNrRmJsNTRxSDdqaXduUGdQdmhjUHpXNng5alRXWkF1MXpHN3c?oc=5",
-    "product": "nothing-ear-note-and-essential",
+    "product": "nothing-ear-note",
     "type": "评测",
     "summary": "T3 对 Nothing Ear (Note) 进行评测，认为其 AI 功能对部分用户有吸引力，但也可能让另一些用户反感。"
   },
@@ -375,7 +375,7 @@
     "date": "2026-12-25",
     "source": "Notebookcheck CN",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zX0d2by1KM2EzQVRrRmVfc2FtWmd5YnRIZnVaMUNfblNtQ05BYVgyeHUtOHZhTF83UWZDaTVPQldvWUhpZTQwS2VFVEhMUGpiZWxvaWZFOTV6Q0hBNjRaMkdkZ0RrQXc1ZU8wNg?oc=5",
-    "product": "ray-ban-meta-gen-2",
+    "product": "meta-ray-ban",
     "type": "舆论",
     "summary": "荷兰宣布禁止销售 Ray-Ban Meta 智能眼镜，报道解读该禁令的影响与含义。"
   },
@@ -635,7 +635,7 @@
     "date": "2026-12-24",
     "source": "VR陀螺",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqSEYyRl9kUGhuVVRNekY3RHVqUXJRYzZSRmFaVHV0Z2RxS3ZqaFJDZXl0UnFGcDItd19SV0FjU2M1NXl6VS01cXh3UQ?oc=5",
-    "product": "google-ai",
+    "product": "google-ai-glasses",
     "type": "更新",
     "summary": "谷歌与三星的AI眼镜上市不到两周即推送第二次固件更新。"
   },
@@ -805,7 +805,7 @@
     "date": "2026-12-23",
     "source": "Droid Life",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2VfZVRJRllRQUtQQmVSenFJVEhLb2VndC1USDBjXzZqb3dSYTUtNnA4WVdrQ201NXhFTzZPZTJUSHBRZ1hRX3pXTjhGTnZLSjg5RXQ2VVhEcEpGZnZrT1p1V1pWYjRIX0pyb2cyMVcxVjNUQWVjSHdyOTR4OWpZZ1lNM1pHVVZpMFN5alJDMHZ4TUR3YzRn?oc=5",
-    "product": "google-intelligent-eyewear",
+    "product": "google-ai-glasses",
     "type": "更新",
     "summary": "Google 与三星为智能眼镜产品推送了新一轮软件更新。"
   },
@@ -815,7 +815,7 @@
     "date": "2026-12-23",
     "source": "Mashable",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFBnNkFQMm1Xc29fdVoxMHc1NEROLVlraTk1S1hsV1JnNnVqQ08zbVZyZTdZVFY4ZGotcEtHNFJIa05zSkNQWjVCQW1mTnZXRzM5a2pJUTFBX0ZrYVdzc0lnZ29SOUpLUnRSWUZIS2VRWmZKYm5PZkFOMHhPR2ZIcndWamgtN090S0Y4U29ZbnQ1WUYzclYzb1ZmY1p1RklvWkRn?oc=5",
-    "product": "google-intelligent-eyewear",
+    "product": "google-ai-glasses",
     "type": "评测",
     "summary": "Mashable 记者佩戴谷歌智能眼镜一个月后，认为这款产品有力地证明了将 AI 戴在脸上的价值。"
   },
@@ -1055,7 +1055,7 @@
     "date": "2026-12-23",
     "source": "WIRED",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2s0dnBTUVpmYVdwbk1xdUk0UlBDZ3VMOVJIU2MyV1dsdGFsX295RG55VFp3OC14eGZQaUN6R2xhQVVrbmdxM0VSYW54X29uOVpmMVo1eU16bFN4YXhhekdxSTQ4VFZnWWo1M2pKVUZWN2xhTFlIRUk2RC1TRVZrS3dydw?oc=5",
-    "product": "google-gemini-smart-glasses",
+    "product": "google-ai-glasses",
     "type": "评测",
     "summary": "WIRED 记者亲身体验了 Meta 与 Google 的 AI 智能眼镜，对比两者在面部佩戴场景下的 AI 智能体表现。"
   },
@@ -1545,7 +1545,7 @@
     "date": "2026-12-21",
     "source": "Gizmodo",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qT0d2N2V2Znhscl9XYjhOMExoNk1pM203SDlXb2QtTWFrZGhYcDNpNDVWT1ZJejU3SVBHY05VamN6MVlzWUp3SnhBdXcteldaM3JUSXBYOVdzNXh1bjlTT01yS1BvZjZfUVI0TGNNM2pFY2Z5U2NfcVFPaw?oc=5",
-    "product": "meta-smart-glasses-muse",
+    "product": "meta-muse",
     "type": "评测",
     "summary": "Gizmodo对Meta智能眼镜上的Muse功能进行了上手体验，认为其既实用又令人不安。"
   },
@@ -1805,7 +1805,7 @@
     "date": "2026-12-20",
     "source": "Fast Company Middle East",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzRJbS1Dd0xjRzFVcHU0bFU5V09qbXpTZ2xpaTFXTHc1bmpFUEJlamdYdkYyUTdrTlE3NkIzUkNXV2dXU3l2VGU5Q2p1STczd09uSFRtUlN6ZDkyMEg4N0JGS0dYaTIydmdkRHRzT3VIRXJEUlIyc3RkcDllRy1pdjV1cnNOLTVMb3h3Ql9kOHJZRmFYVnozei1CWmpEd1NSTkd1SQ?oc=5",
-    "product": "google-gemini-smart-glasses",
+    "product": "google-ai-glasses",
     "type": "评测",
     "summary": "Fast Company Middle East 记者体验谷歌新款AI眼镜，认为其将对Meta构成有力竞争。"
   },
@@ -1875,7 +1875,7 @@
     "date": "2026-12-20",
     "source": "Digital Boom",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fSGRLeXNkcVlzeVFYR0RMVHVtOHhXTzBKOHpCN3ZrSklrbVR2U09UV1FiczZYMG1DMEZ6MFBlcl9pM2E4VlN2OTB6aWxSMlhTNW0yZC1CVXF1d2toZ3FvcEhLa3phMUpscjN4Nk9meTg4cjVK?oc=5",
-    "product": "nothing-ai-notetaking-earbuds",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Digital Boom 报道 Nothing Ear (note) 耳机的价格、发布日期及 AI 笔记功能。"
   },
@@ -1965,7 +1965,7 @@
     "date": "2026-12-19",
     "source": "Clarin.com",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTjZoYjFZYnByR0lMUVdQTmxBZ0RZVDNDYm00NGVIcGxTOHphR01XaGk2R0w2X2NUR0d4S0pJaVkwOTVYVVZRcUM0T2gxaXJObXJpMnFlNEhUMkYwVm1NR1JIMS1EVVpldWMtWUlUQ1AxS3RiYnI4dHRFSDNnNVFqUjZCWmlISkQzNzNtcjdCZW9yMWJqZW5jRTFjYlpXQzB6OHF2Q3JCOE9HZWVaSUZmWDV1VGE0TzFhTjhJWndLZVEzSE9abmNFaW9xNjViY2ZrX3d4YWRNNmp1bmh3czVLajcwRktPQzRnR25Wa3EyQktXMWFvWUE0SNIB_gFBVV95cUxPQTJMNGUyRnlqMEs1SHV5ZC1Pd2RDejh1T2ZtRmRRZU9mWVhzaE96TFpfMlZMVWxDbTlzWWhja1JUd0I2bC1Ya2xYbHlPZjI5ZjhQVUVkbTFieDh4eF9FYXl6SGo3aGxqUHhQQ2lYZzl5LWNEaG5IT2FQcF9jN2Z0aXlwQWpoTFZmZDhpNUp5XzRaMG5WdS1OT0tDZmstTXRsZm82c0dHYms5dkZTenpsTldjaDlFa1FmLXhXaWx0ZG1RWHpXYVdXRHRtMjRMMUt1a1FDT1dKRWdtYVF4ZEdkNXNVTWNEM19nLUlFRTBlR0h6VVd3bEZfR1BXVUpsUQ?oc=5",
-    "product": "google-gemini-smart-glasses",
+    "product": "google-ai-glasses",
     "type": "评测",
     "summary": "Clarin.com 对谷歌与三星合作的 Gemini 智能眼镜进行首次上手测试，评价为开局稳健但未达预期。"
   },
@@ -2065,7 +2065,7 @@
     "date": "2026-12-19",
     "source": "手机新浪网",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9obWl6SzhDUHRoMHBSNTNUZkVyMVFPRGhBMktvZ1ZoUTM2V19FcVdNaEZQOG11enIzTnJMUFRJVVVtRTZpNTMzOFRJMDFaa0dLRjF4TTg5UUxCeXhxMHIwREJadw?oc=5",
-    "product": "2",
+    "product": "huawei-eyewear-2",
     "type": "评测",
     "summary": "新浪实测华为智能眼镜2的配镜方案，介绍399元配镜及898元钛空飞行员款等选择。"
   },
@@ -2075,7 +2075,7 @@
     "date": "2026-12-19",
     "source": "微博",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PdS1sX01aZEpReUxwNnhxU05hQzdzUzl3aDd6LVdXZ0ZYbFJLSkR3RTZsQnpSb1BMNi1tSFROQzJJNGFQZGdCQjBvSDFMNzYxNHJVRXVDZ2w0WFY2RGFrUnhEM0J2dFp3YU5KZV9iMA?oc=5",
-    "product": "2",
+    "product": "huawei-eyewear-2",
     "type": "发布",
     "summary": "司徕柏与华为合作推出智能无框眼镜，主打低调有质感的智能穿搭风格。"
   },
@@ -2715,7 +2715,7 @@
     "date": "2026-12-17",
     "source": "微博",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FUy1IeE1PdGt6ZW5MdXFSZlhiQUYxMnRTcnhONnJBR2ZPTmVtbk5iZ1pSRmRkZ2VFMTdsa0YycktIa0U1NklYX3liZ1l1U3U4X0xyRHJPUHg4VWVZWUxtRGFGblA5OWctSUJWQ3JSRQ?oc=5",
-    "product": "2",
+    "product": "huawei-eyewear-2",
     "type": "舆论",
     "summary": "微博消息称，华为智能眼镜2搭配近视镜片的套餐价格低至898元。"
   },
@@ -2775,7 +2775,7 @@
     "date": "2026-12-17",
     "source": "Nweon",
     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fbG1aWDRqYTBTc1g5bmE5Yi1hRmhacUx4SnlmdTFrMndlOU1DQ3B3X1k0d0s4eGItNGFlanlDbDRJR0E?oc=5",
-    "product": "ray-ban-meta-muse-ai",
+    "product": "meta-muse",
     "type": "更新",
     "summary": "Meta 的 Muse AI 助手开始向 Meta 智能眼镜推送，但初期功能有所限制。"
   },
@@ -2815,7 +2815,7 @@
     "date": "2026-12-17",
     "source": "디지털투데이",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVdHNlFJVVRpaHB6a2NpdG9zRnFtRnJnejJPUEVBaVFfbFlMYUkzU1BfVmRpOTBmWmdkVVhNYUNhQy1kbTRQTXJ2VGNvMkdnekV4aVVOSFhuZm9KRmhtMDRWOWlPR3NzQ3dqUWNmWTJZZXdlRmx6cFBqbEdoNms5NWUzVEFFNktEZlozZnFYcUV6ZHpTT1Uzb2RFVGtTREhoNW91aVRjOW1NUHlCdWRodkxqeWZwZnEyYXhfWERhMmdYR004VVE?oc=5",
-    "product": "ray-ban-meta-muse-ai-agent",
+    "product": "meta-muse",
     "type": "更新",
     "summary": "Meta在美国为智能眼镜推出AI代理Muse测试版，用户需在Muse与Meta AI之间二选一。"
   },
@@ -3385,7 +3385,7 @@
     "date": "2026-12-16",
     "source": "PennLive.com",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHRJSnJBSDdPYWZaa2tmZzlUaVo3WHBPa0NVZ2ZuX1I2WjFTVFJ3US1WQ1djZGFDS3J0bW1MalF2UlEzSk12VnlXUnJfWW52NWM0MXdHM01mLXZ3UzY3NzdUb3VrOG0xNzlzSTd2WHdXRFEwVVpsbGFQMUs5QnBjVjdwS0xaYnVBVVhLWUFwbGNua201akdQa3c1U2VLVDkyS25pT2MzUHB6d0VhNGZaZVZTaVhDbjFSbEE?oc=5",
-    "product": "ray-ban-meta-gen-2",
+    "product": "meta-ray-ban",
     "type": "舆论",
     "summary": "Meta 的 Ray-Ban Meta Gen 2 智能眼镜在 Best Buy 促销，降价 95 美元。"
   },
@@ -3495,7 +3495,7 @@
     "date": "2026-12-16",
     "source": "Meteora Web",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbTlyekd2c0Rwb3JXUnMxY0x5d3IwdUwxZFpRLVppaXhLTEpNNnhjdG9JdGJaY1hkaUpsVWpMcktIZEtoNURiUjl2OFVUS0xVaDlkMkVHY1Yyd0daOHUzV2p6WjZ6VUdtR0tVUC1odERTSVFmT3ZpN1pCb0xramVqZXZ3?oc=5",
-    "product": "ray-ban-meta-gen-2",
+    "product": "meta-ray-ban",
     "type": "更新",
     "summary": "Meta智能眼镜接入Muse功能，目前仅在美国推出测试版，并存在若干功能限制。"
   },
@@ -3655,7 +3655,7 @@
     "date": "2026-12-15",
     "source": "白鲸出海",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mQ0JIY3lVN3lwU0pOM2ZxSmtodDh1eldGMHdIOUN4dGctem96czVCX0JvQThpaTB2ZVU1b0N4c3ZiVFJCSFRFOVNQaEdLeG1RY0JF?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "舆论",
     "summary": "Nothing累计营收突破10亿美元，并凭借一款AI录音耳机进军办公场景赛道。"
   },
@@ -4675,7 +4675,7 @@
     "date": "2026-12-11",
     "source": "QQ News",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82dnpGbEtCTkFVTlRmcldpWWxBMkxDN3REVXhWQi02aWdQRkNYQ01MT01JRXhNRGxTa0VvRVN0R3FUQzJMUnNYOXlrYVh5MmdHOHotTHR3?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "舆论",
     "summary": "Nothing 将 AI 硬件落地方向选在耳机品类，相关报道聚焦其 AI 耳机产品布局。"
   },
@@ -4725,7 +4725,7 @@
     "date": "2026-12-11",
     "source": "shattered.io",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkpEdGVvMWhVQmprOGgwcnVldUtKdy1neGh6VEl1MWlNS2JLOC16eWVuSmlfYU1yRVlWRnpWU3liZWF0ZGlVbjh0RGFGVVpja2RrTjhDTHZrd0kwa05zT3hUNUZJRGRvMW5QYTdVNVlsN21JNzFkazgtR0RwMDdoYW1Cb3k2TE5mdFhJ?oc=5",
-    "product": "nothing-ai-notetaking-earbuds",
+    "product": "nothing-ear-note",
     "type": "评测",
     "summary": "Nothing 的 AI 笔记耳机 Ear (note) 被拿来与四款竞品对比评测。"
   },
@@ -4825,7 +4825,7 @@
     "date": "2026-12-11",
     "source": "Maison et Domotique",
     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxObUN0RVpvYnptandDN003ZV9zaVFLNkRZYW92MTV4VnNLdzVONG9aR2FBY2JjSlJtRzBHZG1LYkFsR1FqSDl5UGtXVVAtU0VGLVJkUWlGdmdpQXpCQVkyc1lDVlJWNmxyY0JjV0JMT21FYng4NTV3QTRMV25CZlpsTFVtQnJ2ZVZlQVU5dWNKb01xclhKaFpZMzd3RGdvQUk5d3kxNU9PZzNpV0h3aW5NekJ6NFlfX2hiMC1vdjBKTGhMU1U5NWE0MXhhX3RrdW9qN1RzZWV2SnRmOEZvUExwTVBQOFZWRG1DMlZyMGhaVnNlTGRtUXByNXQwZTNYaWdBOGtXTDVUVXV5QzZXSmFfcWhZbWFyRm5TTnpEcm10bEVUWmdUVy0yaVNOSlgwM1VfREJUSzQ4eENBbzFsQWg0WDJ3M1k5Nkk3LTg3YlN1TVZ4ckZZbkFwMUVuVUV4LWhyZDUyVQ?oc=5",
-    "product": "ray-ban-meta-gen-2",
+    "product": "meta-ray-ban",
     "type": "评测",
     "summary": "Maison et Domotique 对 Ray-Ban Meta Gen 2 智能眼镜进行评测，称其即使搭配渐进多焦点镜片也令人爱不释手。"
   },
@@ -4865,7 +4865,7 @@
     "date": "2026-12-11",
     "source": "Sohu",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTW53bUZ2OEtxM1VLR05lcVAzcmhtLWdsODVaMDlKOFNaVHJ0NDBrQkZyMi1sTEhKMzk5OFQyTzBNM3l0TGpBdUZhN3RMSjdnazdEWU12Z3MzWk04RlBSdHVOTGU2Z29ZS1lTbm4wQnBCdGlKb2tzWFV6cjd1Y2NuYW9FTzllcElv?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "舆论",
     "summary": "Nothing 选择以耳机作为其 AI 硬件的落地载体，报道涉及 Nothing AI 录音耳机相关动态。"
   },
@@ -4905,7 +4905,7 @@
     "date": "2026-12-11",
     "source": "Nweon",
     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LWHVGQTVuNGRaMVhKSnNkVlczS1ZRRjNSQjFNVnlXWnotT0Q5Umo4MTg0SFBkVGRESkhLdmxqTlR1UkE?oc=5",
-    "product": "google-ai",
+    "product": "google-ai-glasses",
     "type": "评测",
     "summary": "Nweon 对谷歌 Gemini 智能眼镜进行上手体验，认为其基础扎实但尚未达到惊艳程度。"
   },
@@ -5085,7 +5085,7 @@
     "date": "2026-12-10",
     "source": "CNET",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiU2pVVlJVWUFuTk5KTlF2OWlVdHhZRGtCekxsenZ1WXRXRkJwX3oxbVBCdERHTFNYUElEUjJGblp3cGcyVWEybFRhQmt0a2dPY0p0VjExUnM3ekNVaE1MVVpRendvdWVJRFR4encwUElqQ1BSaG9zUHZ1OA?oc=5",
-    "product": "google-gemini-smart-glasses",
+    "product": "google-ai-glasses",
     "type": "评测",
     "summary": "CNET 记者上手体验谷歌 Gemini 智能眼镜，认为产品起步扎实但整体表现未达预期。"
   },
@@ -5095,7 +5095,7 @@
     "date": "2026-12-10",
     "source": "Hypebeast CN",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjYwbFB3aVRYcnhwUWZzYTBWaUNMbE13dEFjLUpwSVZOb0txUjRiUXBoVGtUbS12NlZra3ZoRi1aMVQtODc0ZjVDRlczV1JXQjBTWmlZOUtKbnJ5RmxxTEh5bmFRdllFbThsM25fdUpWa2kycnRldU1CN2RNM0hSdFp4WDY3Q0xCei1Nem5UczBRdkVGUTFRQjd0VGt3bElCM2V6dWVJRXNNelU?oc=5",
-    "product": "nothing-ai",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Nothing 推出 Ear (note) 无线耳机，并发布 Essential AI 生产力生态系统，主打 AI 录音与生产力场景。"
   },
@@ -5145,7 +5145,7 @@
     "date": "2026-12-10",
     "source": "WIRED",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmEwR0plUHBmYXhhVDdmdnBCVDRGRFJaVDVJMVNRWkFaLTBnVGd4S2MxdXk2a1o4V3h2ZHdCelhwNmNEbGV5eVpBeHJ3dFY4ZzhSTk96bWVNZlVMQjRmVDZjZ3JlQlFCVk5MUWZzUkpLOVMzWTVjalBJMW1HQ2VMN2RmUWdSZ0Y4bEFLbWJWZGpCTFlMTHFYdDFlU1k?oc=5",
-    "product": "google-intelligent-eyewear",
+    "product": "google-ai-glasses",
     "type": "评测",
     "summary": "WIRED记者用一周时间体验了Google的智能眼镜，将Google Lens直接呈现在眼前。"
   },
@@ -5185,7 +5185,7 @@
     "date": "2026-12-09",
     "source": "cnBeta.COM",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnbWtoN0lEV05PMmdHTzZyQVh2cHR3ZlFNeFJKZXVGR0NOamJiN3Fsdkc5WDhnSzkwVzFWUHg5WW9UTnpXMTFHUDEzVWE3WUo2QnVKX0w4a21uUnpjUTlESQ?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Nothing 推出 Ear (note) 录音耳机，搭配 Essential AI 应用可将对话内容自动整理为笔记和待办任务。"
   },
@@ -5375,7 +5375,7 @@
     "date": "2026-12-09",
     "source": "Hypebeast",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVng5Q3d1dTNhQkpHejhabHJZaWhmcTVjdGp0Qm1wWXBWTTYyYnpPMVd0YUtmLXdGaFlXb3BIZDhhdEVieVVMYzFKZ3VaVXVMVl8yYUIza1JISnprVU4xZC1EU3VXa293RTZueGcxdW1xQ0JrcGdIS3JteTlsWDc3NUdiTzh0NGtFa0MwNWlvMkpPdDREcVFvRmFheG04TU1ITE9ZZm1zeWRWNl96?oc=5",
-    "product": "nothing-ear-note-and-essential",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Nothing 发布 Ear (note) 耳机，并推出 Essential AI 生产力生态。"
   },
@@ -5465,7 +5465,7 @@
     "date": "2026-12-08",
     "source": "9to5Google",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaklZU0ZZNWJWWUtUM3p1UThpQU9xWDhlNXQwQ2piWDhfc094VDkzRzU2UXhNZkRsU2xNa2dRUkwtQjZEdmc2RUw5cUFrT1pLTks5b0ZKNUdFT083Z2hpc1pETzlaRXVJdXBkdG41SkN5XzUwYUVQeWlYd05wNFFIOTQ5eEp5RHh0MldiaHVfWHJUS3RQOTZua1VTTEVOdzVWamdLNnZfNVJ5RzVUOHYxYy1ZUk1RTmY0TXJ6cWwyWjItRkNJaFJ0cHhydVc?oc=5",
-    "product": "nothing-ear-note-and-essential",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Nothing 推出 Ear (note) 与 Essential 组合产品，将高品质耳机与类似 AI 别针的设备配对，起售价 199 美元。"
   },
@@ -5585,7 +5585,7 @@
     "date": "2026-12-07",
     "source": "Sohu",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zNzFURndfclcxQnRTTzRsb0ptejBkdTJxcktWQlBXeFBKeVpkZU1tRjBOLWlmTU4zWC1wTWFYTGNnT2dybGprZ0NHQWFtclFSZ0JF?oc=5",
-    "product": "2",
+    "product": "huawei-eyewear-2",
     "type": "评测",
     "summary": "搜狐发文讨论售价841元的华为智能眼镜是否值得购买。"
   },
@@ -6045,7 +6045,7 @@
     "date": "2026-12-02",
     "source": "VR陀螺",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xemtBdnN2YW5jWkpYWWN5b2ROM0YyZnpMNjdoMnRNajVHdHVEZ3RyN0xtUVRIOUtRc01ReU1McVZITmNmTl8tMkJwYw?oc=5",
-    "product": "google-ai",
+    "product": "google-ai-glasses",
     "type": "更新",
     "summary": "谷歌正式上架Android XR智能眼镜的配套应用，同时支持安卓和iOS平台。"
   },
@@ -6315,7 +6315,7 @@
     "date": "2026-11-28",
     "source": "Yahoo Tech",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmtxQzI1MTdFRHpTd2d2QWtpMU02R3RLcll6X2lyalJsT0l0amdmcXlUWUw4ZmRyTkEwbFJFZzhDdlloakRfMkIxNG9QM1NJZWl5bjRja3NUdkRYTV9rVlZiNWJnNVc3V3NEbE1pbkt3aU1KMFB6Vk1iWXVyQS10X19vODJPNV9rMHdUTDJOcFk?oc=5",
-    "product": "aibo",
+    "product": "aibo-ers-1000",
     "type": "舆论",
     "summary": "索尼Aibo机器狗正从家庭娱乐场景延伸至医院病房，在护理与陪伴领域获得新的应用价值。"
   },
@@ -6335,7 +6335,7 @@
     "date": "2026-11-27",
     "source": "至顶网",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qdHBMV0s2X0FWTkM5VmFQOEFNci10NlFlMTJDclYzczBxRjFJSENmYU5weWxwUU4xZkdoelUzUGx5TEZYd2FweWFrYmw3VEVEUERPZWxDTlpaOGpQSnkyQmhGU3M?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "更新",
     "summary": "Nothing 为其 AI 耳机及充电盒新增录音转写功能。"
   },
@@ -6355,7 +6355,7 @@
     "date": "2026-11-27",
     "source": "Fast Company",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDRtU1lmLWtGSXRyeVcxTExKNDlVMnp3OFRqMVFLYk0zUGJfVUlIbDUwT1NvVXFBN3dveXZQdVl6dzFUZFlKazdzb1ZWdnNkQkNMMm5HUHI5V083dGtuSWlTY2dhdVRDZWZiRXJSU3JIYm9EUm5TNjBGTFBQQU8zSkg4UGZKNjk1ZE5UcGFYY21Ed2c?oc=5",
-    "product": "aibo",
+    "product": "aibo-ers-1000",
     "type": "舆论",
     "summary": "Fast Company报道索尼机器狗Aibo如今在医院中获得新的应用场景，发挥陪伴与治疗作用。"
   },
@@ -6365,7 +6365,7 @@
     "date": "2026-11-27",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEQxcWpCaE9kNkw4R2Z0b3JNSndoU0JXSkR6aGs5WHpHQWZKdzBrcnhfanp0VnMwOG5NZE9HRktmRnhqbU1sMjVxSVlwZV9BcnRMUmNRaU9xZl9JQVNwZUhRSFFhWWxzZURzSmpjMmxIdG5rVXM3YUN6RG51eG1OY1VuZFlhODZMOXR1YTA1X2JtXzFIWGJDWnNqLUk?oc=5",
-    "product": "aibo",
+    "product": "aibo-ers-1000",
     "type": "舆论",
     "summary": "索尼1999年推出的Aibo机器狗玩具被重新安置到日本医院，为患者提供陪伴。"
   },
@@ -6565,7 +6565,7 @@
     "date": "2026-11-24",
     "source": "安兔兔",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1YUx1ckt5c1MwTEZsRTZGVTNLa0REZDE0MW1NS2d0UTNEcnJLd1ZrN21Yd2NiT2E0QmNXUm9WM1VSeGd6ZVQ1Mg?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Nothing宣布其首款AI原生硬件即将发布，该产品为AI录音耳机，充电盒也支持录音功能。"
   },
@@ -6575,7 +6575,7 @@
     "date": "2026-11-24",
     "source": "品玩",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmYWNIVGN5UGpNdzhBWlpXLXdJdkFHb1hNS1BCM2hOeUdJZFlsMmlxX0pfdU1CMVdYeVR3RmFTN2kyWTFNdnp1Qw?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Nothing 宣布其 AI 录音耳机 Ear (note) 将于 12 月 8 日正式发布。"
   },
@@ -6635,7 +6635,7 @@
     "date": "2026-11-24",
     "source": "动点科技",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DWHJGbktQVEpJNDJYT2RjTmhIY19GMVJGaFJUTzJ6cjE2WUdtdUl3eGhDa3hOQlZ4akw3VC1lbWgyVVoycW1WZERjUFlURzl6dURlbDdzYVVzUk9YTHBnSUVjSDY4YnhvVHNJbFUwcmZsaDBVREw4WEtR?oc=5",
-    "product": "nothing-ai",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "Nothing宣布将推出可录制会议和通话内容的AI耳机。"
   },
@@ -6645,7 +6645,7 @@
     "date": "2026-11-23",
     "source": "Google News AI earbuds",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc0FDUDJvQlJ5TXFzeUNSM1VKdjBBRGx4eEhSUGhpeXJTRjJYTFhtU0pwbi1UQmpTdXRYc2l3OVM5dExZRXliWUFKMlE0WVVqMDZBX1ZYaWxMdjhPUFB1SjFrMVJPd1RRRkhCTzlNMzkxRlNmU0hlaFhhNGM5aTBGRlN1SEdvVmlNUmNrYnh4Q3pfTlMzMVVEclZFZGxLR2ZXdkNxamp1dU5ZMnZwcmxGNmNranVTRWQ4b2xHRE5WRXNKQQ?oc=5",
-    "product": "nothing-ai-recording-earbuds",
+    "product": "nothing-ear-note",
     "type": "发布",
     "summary": "据彭博社报道，手机厂商 Nothing 计划发布具备 AI 录音功能的耳机与充电盒。"
   },
@@ -6725,7 +6725,7 @@
     "date": "2026-11-23",
     "source": "VR陀螺",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYMkxiQWtkaTRPZ3BVbU5Zd04xV2xKUnQyeTRtXzh0a0x2d2ROWFNXQzV4VlRlQUNWRXRVRFRGcVdsaEo3bFd2R1M4QQ?oc=5",
-    "product": "ray-ban-meta-gen-2",
+    "product": "meta-ray-ban",
     "type": "更新",
     "summary": "Meta在黑五期间对旗下AI眼镜（含Ray-Ban Meta系列）最高降价25%，同时Quest 3S售价跌破300美元。"
   },
@@ -7025,7 +7025,7 @@
     "date": "2026-11-15",
     "source": "The Verge",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXp0dW9mS29oNUs1YWtFNENFUU12OERIQk9LOXZMR21ITFBNNEZtdXRoWm85dlRjYmJ1WExhNnVZeG8xQ3lBSTFsRE55aU1sZTVaVkVvd2NOZFFvWUZnZ0FicU1SWUVmNWUwOURubW9iLU1kT2FNRmFiOXNQUWllRlJR?oc=5",
-    "product": "aibo",
+    "product": "aibo-ers-1000",
     "type": "舆论",
     "summary": "The Verge回顾索尼Aibo机器狗，称其是一场披着狗皮的机器人革命。"
   },
@@ -7825,7 +7825,7 @@
     "date": "2026-10-23",
     "source": "搜狐网",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80eWlSbEZhR043NnRXb3FaYi1OcHkyWFFCSzAwWllVRlVTXzdqZnR4ZXcwWFZVelRLOXdkRjFJNjlwVVpRdlIyOUtNVjNjZ2ZvVlN3?oc=5",
-    "product": "qwen-ai",
+    "product": "ai-bose",
     "type": "评测",
     "summary": "搜狐网对售价1299元的千问AI耳机进行深度评测，认为其除AI办公能力外，本身也是一款音质表现不错的耳机。"
   },
@@ -8245,7 +8245,7 @@
     "date": "2026-10-13",
     "source": "中国科技网",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JT1hYUEhUTGFjY1JkTUNuOUU0aWt0dlhhNlRGcTIzcjFMcURoTGppX3pvTHVoeXc2TW5CTVpseWhocXlGRUFNSHl1RmdEUUFONTkxcUd5MmpYYjJHZkdGekFIYjN6NmhyUlRIVmlnYzE?oc=5",
-    "product": "ai-93f40f",
+    "product": "ai-bose",
     "type": "发布",
     "summary": "阿里巴巴千问发布三款Personal Agent硬件新品，涵盖体征监测与任务交办等功能，其中包括耳夹式耳机产品。"
   },
@@ -8255,7 +8255,7 @@
     "date": "2026-10-13",
     "source": "紫牛新闻",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UWVzb0ZuVVc3blJrRHd6REU5Q2Y3Tk1TVlQ3X01xenI3Y3JwOG1FdnMtVmJXNFBPeTJTdXMwakpSSHFDOHhXblVsTjB4TlBVN0ttOEZzb2lkUkh5TFZxaXIyZWkyTi1C?oc=5",
-    "product": "ai-93f40f",
+    "product": "ai-bose",
     "type": "发布",
     "summary": "千问发布包括AI耳机在内的三款Personal Agent全新硬件产品。"
   },
@@ -8265,7 +8265,7 @@
     "date": "2026-10-13",
     "source": "驱动之家",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52aUpRbFpSWWM3U3VBNk5rUFJmMTE2ejZBaldTZ21yZ1dXR1p2eDRsS19oZDVXRncyVk5IZENUck0zQkVPSWkzVDBSUmdCcGVwOHZWeWdtU2E?oc=5",
-    "product": "qwen-ai",
+    "product": "ai-bose",
     "type": "发布",
     "summary": "千问发布全新一代AI眼镜与AI耳机，全系具备主动服务能力，售价1099元起。"
   },
@@ -8815,7 +8815,7 @@
     "date": "2026-09-24",
     "source": "36Kr",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YZkMwNEVFQkNkQnBYRGlKa1I5cWYwRjZYeWp2cVhvM3JFdHZhS0Z3bUY0UjFBS1hYMkx3OGpUekRsSkNGRy04VVYwVHMxQQ?oc=5",
-    "product": "ray-ban-meta-muse-ai-agent",
+    "product": "meta-muse",
     "type": "发布",
     "summary": "Meta发布“Muse”宇宙及仅重100克的新VR眼镜，与Ray-Ban Meta智能眼镜的Muse AI agent相关。"
   },
@@ -8965,7 +8965,7 @@
     "date": "2026-09-19",
     "source": "手机新浪网",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXWkktazcxVjFOZUtpNW1xWlJpNGd2cGpqalRNSkxZV2J2Mmt6ZzR1aWl6QnNfOXExU2NrMnlvdkpwbllrTkhQRnZrSzBaMGdmelJ0allaeWVhWXlSYzVkYmhsbw?oc=5",
-    "product": "2",
+    "product": "huawei-eyewear-2",
     "type": "舆论",
     "summary": "新浪新闻页面提及依视路、奥天光学与华为智能眼镜2，涉及该产品的镜片合作或相关动态。"
   },
@@ -10765,7 +10765,7 @@
     "date": "2026-06-26",
     "source": "The Japan Times",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWFaZzVzckZBdEQ1ZjZEdDFxTThrU2ZMZXlHN21sb094Zk45c0tERUkwVFJIRERENTIzLV9wUEVidk9ad1ppc1U4T013WE5kdDREWFlSSDhEQmw0RVo2WVhuN3FqbExXN1pqalZpYmVTckpVRmtETm5EV1d6Z1J4QnR2dGJkQ2RpRWR5eHNtMA?oc=5",
-    "product": "aibo",
+    "product": "aibo-ers-1000",
     "type": "更新",
     "summary": "索尼宣布停止在日本销售Aibo机器狗，结束该产品在日本市场的销售。"
   },
@@ -11645,7 +11645,7 @@
     "date": "2026-04-09",
     "source": "财联社",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XOVpOOEM3cmhYUjhhUGhJQ3NKeVI4MFpXanFhZzdvSGU0RC1VLWdIQ0doSUx2clRPSGtjNUp6NVJoMHgybDJZWA?oc=5",
-    "product": "2",
+    "product": "huawei-eyewear-2",
     "type": "发布",
     "summary": "财联社报道华为正式入局AI眼镜赛道，成为该领域又一重磅玩家。"
   },
@@ -11785,7 +11785,7 @@
     "date": "2026-03-25",
     "source": "Sony",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNdlJFLWRndGRqR0VobThkN3pUWWtjUXo2cmROLUxJRXBkNkpmRTdlZml0eFFvS0JNcXhOTGVEZGNHNVhyLTdoTUtkQUZMWkZBU0JBVXNuQmxkYW5ERkY4QkZqZlgwZzBhWGtN?oc=5",
-    "product": "aibo",
+    "product": "aibo-ers-1000",
     "type": "更新",
     "summary": "索尼发布“My aibo”应用，让用户以全新方式记录与 aibo 相处的日常生活。"
   },
@@ -12205,7 +12205,7 @@
     "date": "2026-01-22",
     "source": "观察者网",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOWnczTkwtdFRIa3JuWXBBd3RLM0doNXgwMHdid1AtOHJfcUZlXzRkVGZtTjBwSGZGZU0tbjY1T19NMmMyRlkwQUdqaFhtajR3U1ltVXk3ZkhiSVkzN3ZpbVpyOVk?oc=5",
-    "product": "2",
+    "product": "huawei-eyewear-2",
     "type": "发布",
     "summary": "据观察者网报道，华为AI眼镜被曝将于今年上半年发布。"
   },

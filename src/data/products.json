@@ -335,7 +335,7 @@
   },
   {
     "slug": "google-ai-glasses",
-    "name": "Google AI 眼镜",
+    "name": "Google Gemini 智能眼镜",
     "developer": "Google",
     "developerType": "platform",
     "productType": "glasses",
@@ -441,28 +441,6 @@
       "summary": "多家媒体上手评测整体评价积极，认可 Plaud One 的录音转录、AI 笔记与通话录制能力，认为其在部分场景下弥补了手机功能的不足，eSIM 充电盒等设计也获得关注。主要争议在于彭博指出其尚未兑现宣传中的免手操作体验，Engadget 也认为产品“几乎做到位”但仍有欠缺。整体舆论偏向看好其 AI 录音定位，但对功能落地与宣传一致性存在质疑。"
     },
     "lastTracked": "2026-12-23"
-  },
-  {
-    "slug": "nothing-ai-recording-earbuds",
-    "name": "Nothing AI 录音耳机（含充电盒）",
-    "developer": "Nothing",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "2025-01-01",
-    "price": "$199",
-    "cover": "https://cdn.sanity.io/images/gtd4w1cq/production/5aa0cea03d493da0ac84c160d0f52edda5a99075-4096x2305.webp?auto=format&fit=max&w=1080",
-    "website": "https://nothing.tech",
-    "crowdfunding": "",
-    "summary": "Nothing 推出的 AI 录音耳机及配套充电盒，售价 199 美元，充电盒亦可录音，配合 Essential AI 应用将对话转为笔记。",
-    "description": "Nothing AI 录音耳机（Ear (note)）是 Nothing 面向办公与生产力场景推出的 AI 原生硬件，售价 199 美元。在累计营收突破 10 亿美元的背景下，Nothing 选择以耳机切入 AI 硬件落地，配合 Essential AI 应用把对话转化为笔记和任务。\n\n产品由耳机与配套充电盒组成，其特色在于充电盒同样具备录音能力，使录音不再局限于佩戴耳机时。这一设计让用户在不同场景下都能启动记录，扩展了产品的使用边界。\n\n核心功能是录音与转写：耳机与充电盒均可采集语音，配合 Essential AI 应用完成转录，并将对话整理为笔记与待办任务。这使产品从单纯的听音设备转变为办公记录工具。\n\n典型用法包括会议记录、访谈整理与日常对话留存。充电盒录音的设计让用户在未佩戴耳机时也能记录，上手方式与常规耳机接近，AI 能力则通过应用侧体现。\n\n市场层面，Nothing 以 199 美元定价推出该产品，被视为其首款 AI 原生硬件，媒体关注点在于“AI 硬件如何落地”以及 Nothing 借耳机杀入办公赛道，评价多聚焦于录音转写这一实用功能。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "Nothing 以 Ear (note) 录音耳机切入办公场景，配合 Essential AI 应用实现对话转笔记与任务，充电盒也支持录音转写，被视为其 AI 硬件落地的首个具体载体。舆论普遍将其与 Nothing 累计营收破 10 亿美元的增长势头关联，认为这是从手机向 AI 原生硬件延伸的合理路径。目前评价以期待和正面解读为主，争议点集中在录音隐私与 AI 转写实际可用性，尚待产品上市后验证。"
-    },
-    "lastTracked": "2026-12-23",
-    "lastWebsiteTracked": "2026-12-17"
   },
   {
     "slug": "vilo-smart-ring",
@@ -766,28 +744,6 @@
     "insight": {
       "sentiment": "偏正面",
       "summary": "舆论整体对雷鸟 X3 Pro 持正面态度，核心关注点集中在第四代全彩光学系统的技术突破、与德国电信的海外合作以及高德地图等生态落地，显示出其在全彩显示与开放平台生态上的推进力度。争议点相对有限，主要围绕产品实际体验与生态成熟度能否匹配宣传节奏，以及 AR 眼镜整体市场仍处早期。趋势上，雷鸟正从自研标杆转向开放平台与海外拓展，品牌声量和行业认可度持续提升。"
-    },
-    "lastTracked": "2026-12-23",
-    "lastWebsiteTracked": "2026-12-17"
-  },
-  {
-    "slug": "2",
-    "name": "华为智能眼镜 2",
-    "developer": "华为",
-    "developerType": "consumer",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2023-09-01",
-    "price": "¥1699",
-    "cover": "https://img1.baidu.com/it/u=489389781,1411261679&fm=253&fmt=auto&app=120&f=JPEG?w=1152&h=800",
-    "website": "https://consumer.huawei.com/cn/wearables/",
-    "crowdfunding": "",
-    "summary": "华为推出的开放式音频智能眼镜，支持语音助手播报、通话与健康提醒，售价 1699 元。",
-    "description": "华为智能眼镜 2 是华为于 2023 年 9 月推出的智能眼镜，定位为开放式音频产品。与带显示的 AR 眼镜不同，它不以视觉叠加为核心，而是面向希望在不遮挡视线的前提下获得音频与语音服务的用户。\n\n产品采用眼镜形态，外观接近普通眼镜，音频通过开放式方案输出，佩戴时无需入耳即可收听，交互以语音与触控为主，适合日常长时间佩戴。\n\n核心功能包括语音助手播报、通话与健康提醒，用户可通过语音获取信息、接听电话并接收提醒。开放式音频方案让用户在收听的同时保持对周围环境的感知，这是它与入耳式耳机的主要差异。\n\n典型场景包括通勤时的信息播报与通话、日常健康提醒，以及需要兼顾环境感知的音频收听。上手方式接近普通眼镜，佩戴后以语音驱动主要功能。\n\n产品定价 1699 元，属于智能眼镜的中端价位。相关报道提到依视路、奥天光学等镜片厂商与华为智能眼镜 2 的关联，也有观点讨论其价格是否值得；华为后续在 AI 眼镜方向的布局也受到关注。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "舆论整体偏正面，核心关注点是华为智能眼镜2的配镜性价比：399元配镜、898元近视套餐及841元售价被反复讨论，媒体多从“值不值”角度给出较积极评价。同时，司徕柏联名无框款与依视路、奥天光学的镜片合作强化了其时尚穿搭与专业配镜属性，华为入局AI眼镜赛道也被视为重磅信号。争议主要集中在价格是否真正划算及AI功能落地程度，趋势上产品正从智能硬件向“眼镜+配镜服务”生态延伸。"
     },
     "lastTracked": "2026-12-23",
     "lastWebsiteTracked": "2026-12-17"
@@ -2729,27 +2685,6 @@
     "lastTracked": "2026-12-25"
   },
   {
-    "slug": "aibo",
-    "name": "Aibo",
-    "developer": "Sony",
-    "developerType": "consumer",
-    "productType": "robot",
-    "status": "released",
-    "releaseDate": "1999-01-01",
-    "price": "$2,999",
-    "cover": "https://img2.baidu.com/it/u=3485200926,525031808&fm=253&fmt=auto&app=138&f=JPEG?w=643&h=500",
-    "website": "https://www.sony.com",
-    "crowdfunding": "",
-    "summary": "Aibo 是索尼推出的机器狗，具备 AI 学习与情感互动能力，定价 2,999 美元。",
-    "description": "Aibo 由索尼打造，是最具代表性的机器狗产品之一，最早可追溯至 1999 年。它面向希望获得情感陪伴与互动体验的用户，并在护理等场景中找到新的应用方向。\n\nAibo 采用机器狗形态，机身具备拟真的动作与表情，交互以语音、抚摸与视觉识别为主，强调与用户建立长期互动关系。索尼还推出“My aibo”应用，为用户提供记录生活的新方式。\n\n功能上，Aibo 具备 AI 学习与情感互动能力，能够识别用户并随互动逐渐形成个性化反应。其差异化在于长期积累的品牌认知与拟真陪伴体验，而非单一功能堆叠。\n\n使用场景上，Aibo 适合放在家中作为陪伴对象，相关报道显示它也在医院病房与护理领域找到新用途，为患者提供陪伴。上手以自然互动为主，适合各年龄段用户。\n\n市场层面，Aibo 定价 2,999 美元，属于高端定位。其市场表现经历过起伏——有报道称索尼停止在日本销售 Aibo 机器狗，但其在护理领域的应用仍受到关注。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "近期舆论聚焦Aibo从家庭娱乐转向医院护理与陪伴场景，Fast Company、The Verge等媒体给予积极评价，认为其找到了新的应用价值。尽管索尼已于6月停止在日本销售Aibo，但护理领域的落地报道与“My aibo”应用更新显示产品正以服务与情感陪伴定位延续生命力，整体舆论偏正面。"
-    },
-    "lastTracked": "2026-12-25"
-  },
-  {
     "slug": "romi",
     "name": "Romi",
     "developer": "Mixi",
@@ -3388,7 +3323,7 @@
   },
   {
     "slug": "meta-ray-ban",
-    "name": "Meta Ray-Ban 智能眼镜（第二代）",
+    "name": "Ray-Ban Meta 智能眼镜（第二代）",
     "developer": "Meta",
     "developerType": "platform",
     "productType": "glasses",
@@ -3765,12 +3700,12 @@
   },
   {
     "slug": "aibo-ers-1000",
-    "name": "Aibo (ERS-1000)",
+    "name": "Sony Aibo (ERS-1000)",
     "developer": "Sony",
     "developerType": "consumer",
     "productType": "robot",
     "status": "released",
-    "releaseDate": "2023-01-01",
+    "releaseDate": "2018-01-01",
     "price": "¥217,800",
     "cover": "",
     "website": "https://www.sony.com",
@@ -6736,24 +6671,6 @@
     "lastTracked": "2026-12-26"
   },
   {
-    "slug": "meta-ray-ban-smart-glasses-muse-ai",
-    "name": "Meta Ray-Ban Smart Glasses (Muse AI)",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "https://img1.baidu.com/it/u=1970966805,2190259825&fm=253&fmt=auto&app=138&f=JPEG?w=889&h=500",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 将自研 Muse AI 智能体接入 Ray-Ban Meta 智能眼镜，带来语音助手升级，但存在若干功能妥协。",
-    "description": "Meta 正把自研的 Muse AI 智能体引入其 Ray-Ban Meta 智能眼镜产品线，这是 Meta 在可穿戴 AI 助手方向上的重要一步。此前该系列眼镜主要依赖 Meta AI 语音助手，此次接入 Muse 智能体意味着眼镜端将获得更强的多轮对话与任务执行能力，进一步强化其作为随身 AI 入口的定位。\n\n产品形态延续 Ray-Ban Meta 智能眼镜的经典设计，外观与普通太阳镜/光学镜无异，镜腿内置摄像头、麦克风与开放式扬声器，支持拍照、录像、音乐播放与语音交互。用户无需手持设备即可通过语音唤醒 AI 助手，保持日常佩戴的自然感。\n\n核心亮点在于 Muse AI 智能体的接入，使眼镜能够处理更复杂的语音指令与上下文理解任务。不过报道指出此次升级存在几处明显妥协，例如部分功能受限、响应或可用性上的取舍，说明端侧算力、续航与隐私约束仍是智能眼镜落地 AI 智能体的现实瓶颈。\n\n使用场景覆盖日常出行、拍照记录、即时问答与免手操作的信息查询，适合希望以语音方式随时调用 AI 的用户。眼镜的开放式音频设计让用户在获取信息的同时保持对环境的感知，兼顾便利与安全。\n\n市场层面，Ray-Ban Meta 系列是当前消费级 AI 眼镜中销量与认知度较高的产品之一，Muse 智能体的加入有望提升其软件体验竞争力。但功能妥协也提示，AI 眼镜的智能体体验仍处于迭代阶段，实际表现有待用户反馈验证。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-20"
-  },
-  {
     "slug": "anker-ai-recording-bean",
     "name": "安克 AI 录音豆",
     "developer": "安克创新（Anker）× 飞书",
@@ -7716,13 +7633,13 @@
   },
   {
     "slug": "meta-muse",
-    "name": "Meta Muse",
+    "name": "Ray-Ban Meta 智能眼镜（Muse AI）",
     "developer": "Meta",
     "developerType": "platform",
     "productType": "glasses",
     "status": "released",
     "releaseDate": "",
-    "price": "349元起",
+    "price": "$299 起",
     "cover": "https://img1.baidu.com/it/u=1654781341,552047026&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=625",
     "website": "https://www.meta.com",
     "crowdfunding": "",
@@ -7732,27 +7649,6 @@
     "insight": {
       "sentiment": "偏正面",
       "summary": "舆论整体对 Meta Muse 持积极态度，重点聚焦其正式上线智能眼镜、推出实时语音功能以及定位为跨应用语音助手的进展，被视为 Meta 构建 AI 生态的重要一步。争议点在于 Muse Network 让 AI 之间共享信息，引发对隐私与数据边界的讨论，但尚未形成明显负面声量。趋势上，Muse 正从单一助手向语音入口与设备生态扩展，市场关注度持续上升。"
-    },
-    "lastTracked": "2026-12-26"
-  },
-  {
-    "slug": "ray-ban-meta-muse-ai",
-    "name": "Ray-Ban Meta 智能眼镜（Muse AI 助手）",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$299",
-    "cover": "https://img2.baidu.com/it/u=1694483040,546057890&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 将个人 AI 智能体 Muse 引入 Ray-Ban Meta 智能眼镜，提供语音对话与多模态助手体验。",
-    "description": "Meta 正把其个人 AI 智能体 Muse 带到 Ray-Ban Meta 智能眼镜上，让这款已在售的智能眼镜从语音助手升级为可长期陪伴用户的个人 AI 代理。此举延续了 Meta 在可穿戴 AI 硬件上的布局，试图把大模型能力直接嵌入日常佩戴的眼镜形态中。\n\nRay-Ban Meta 采用经典雷朋镜框设计，镜腿内置摄像头、麦克风与开放式扬声器，外观接近普通太阳镜，可日常佩戴。硬件上支持拍照、录像与音频播放，并通过触控与语音完成交互，是当前少数真正量产的消费级 AI 眼镜之一。\n\n核心亮点是 Muse 智能体的接入：用户可通过语音与 AI 对话，结合摄像头画面进行多模态识别与问答，并获得更连贯、有记忆的个性化协助。相比早期只能执行单轮指令的语音助手，Muse 强调主动性与上下文理解，让眼镜成为随身 AI 入口。\n\n使用场景覆盖日常出行、旅行翻译、信息查询、拍摄记录与即时问答等。用户无需掏出手机，即可通过眼镜完成识别与交互，适合在移动、双手不便的场景下使用，也强化了 Meta 对「AI 随身设备」的定位。\n\nRay-Ban Meta 自发布以来被视为智能眼镜品类中销量与口碑较好的产品，Muse 的加入进一步提升了其 AI 属性。市场关注点在于智能体能力能否真正提升日常使用频率，以及隐私与续航等实际体验问题。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "Muse AI 助手开始向 Ray-Ban Meta 智能眼镜推送，被视为 Meta 在可穿戴 AI 交互上的重要一步，市场对语音助手与眼镜形态结合的前景保持关注。但初期功能受限引发部分用户和评测者对实用性与落地节奏的质疑，认为体验尚未达到宣传预期。整体舆论偏观望，后续能力开放程度和实际使用体验将决定口碑走向。"
     },
     "lastTracked": "2026-12-26"
   },
@@ -7882,27 +7778,6 @@
       "summary": "Anker Sleep Earbuds 4 的发布与开售获得较多正面关注，核心卖点集中在充电盒打鼾检测、AI 自适应鼾声掩蔽和强化降噪，媒体评测也认为其具备替代 AirPods 等睡前设备的潜力。争议点主要在于 230 美元定价偏高，以及打鼾检测等新功能的实际效果尚待更多独立验证。整体舆论偏向看好其睡眠场景差异化创新，但市场接受度仍取决于功能体验与价格平衡。"
     },
     "lastTracked": "2026-12-26"
-  },
-  {
-    "slug": "nothing-ai-notetaking-earbuds",
-    "name": "Nothing AI notetaking earbuds",
-    "developer": "Nothing",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "2025-12-08",
-    "price": "$199",
-    "cover": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0070_CMF-Buds-Pro-2-case-lightgrey.png?v=1753437680&width=100&height=100&crop=center",
-    "website": "https://nothing.tech",
-    "crowdfunding": "",
-    "summary": "Nothing 推出的具备 AI 笔记与转录功能的无线耳机，将于 12 月 8 日发布。",
-    "description": "Nothing 正在扩展其音频产品线，推出主打 AI 笔记与转录功能的无线耳机。这款产品面向需要随时记录会议、访谈和灵感内容的用户，将 AI 能力直接集成到日常佩戴的耳机形态中，延续 Nothing 一贯的科技感与设计导向。\n\n产品采用真无线耳机形态，延续 Nothing 标志性的透明工业设计语言。耳机本体与充电盒均强调轻量化与便携性，适合全天候佩戴，用户无需额外携带录音笔或转录设备即可完成内容采集。\n\n核心功能围绕 AI 笔记展开：耳机可捕捉语音并进行 AI 转写与整理，将对话内容转化为结构化笔记。结合 Nothing 的软件生态，用户可在手机端查看、编辑和同步转录结果，实现从录音到笔记的闭环体验。\n\n使用场景覆盖会议记录、课堂笔记、采访整理以及个人灵感速记等。耳机形态让用户在不引人注目的情况下完成内容采集，适合通勤、办公和移动场景下的即时记录需求。\n\n该产品定于 12 月 8 日正式发布，是 Nothing 在 AI 硬件方向的重要布局。目前官方尚未公布具体售价与详细规格，市场关注点在于其 AI 转录的准确度、续航表现以及与 Nothing 手机生态的协同能力。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "Nothing Ear (note) 以 AI 笔记功能切入市场，媒体关注其定价、上市时间与功能实用性，但评测中已被拿来与四款竞品直接对比，显示该细分赛道竞争激烈。目前舆论以功能好奇和竞品比较为主，尚未形成明确的口碑倾向，后续表现取决于 AI 笔记体验能否兑现宣传。"
-    },
-    "lastTracked": "2026-12-22"
   },
   {
     "slug": "plaud-ai-72f69f",
@@ -8406,24 +8281,6 @@
     "lastTracked": "2026-12-27"
   },
   {
-    "slug": "ray-ban-meta-smart-glasses",
-    "name": "Ray-Ban Meta Smart Glasses",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "2023-10-01",
-    "price": "$299",
-    "cover": "https://img2.baidu.com/it/u=1804190419,3037135298&fm=253&fmt=auto&app=138&f=JPEG?w=904&h=500",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 与雷朋合作的智能眼镜，内置摄像头与 Meta AI 语音助手，支持拍照、直播与多模态问答，售价 299 美元。",
-    "description": "Ray-Ban Meta Smart Glasses 是 Meta 与眼镜品牌雷朋合作推出的智能眼镜，2023 年 10 月发布。它把摄像头、麦克风与扬声器集成进经典眼镜造型中，并接入 Meta AI 语音助手，面向希望在日常佩戴中随手记录、随时提问的普通消费者。\n\n产品延续雷朋的经典镜框设计，外观接近普通太阳镜或光学眼镜，提供多种镜框与镜片选择。摄像头与指示灯集成在镜框两侧，交互主要通过镜腿触控、语音指令完成，佩戴方式与普通眼镜无异，降低了智能硬件的使用心理门槛。\n\n核心功能包括第一视角拍照与短视频录制、社交平台直播，以及通过 Meta AI 进行的多模态问答——用户可对眼前所见提问并获得语音回答。扬声器与麦克风支持通话和音乐播放，语音助手是其区别于传统智能眼镜的关键卖点。\n\n典型用法是通勤、旅行或日常外出时随手拍摄、直播分享，或在看到不认识的物体、文字时直接语音提问。由于形态接近普通眼镜，上手成本低，适合长时间佩戴。\n\n价格方面，产品起售价为 299 美元，定位中高端消费电子。作为 Meta 在 AI 眼镜品类的主力产品，它在市场上获得了较高关注度，被视为智能眼镜走向大众消费的代表性产品之一。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-19"
-  },
-  {
     "slug": "xreal-one",
     "name": "XREAL One",
     "developer": "XREAL",
@@ -8572,7 +8429,7 @@
   },
   {
     "slug": "huawei-eyewear-2",
-    "name": "Huawei Eyewear 2",
+    "name": "华为智能眼镜 2",
     "developer": "华为",
     "developerType": "consumer",
     "productType": "glasses",
@@ -8957,24 +8814,6 @@
       "summary": "小米 Buds 5 Pro 发布后，舆论普遍认可其在音质和降噪上的全面升级，认为产品力较前代有明显跃升，1299 元起的定价也被视为高端化路线下的合理区间。争议主要集中在千元价位与小米一贯性价比形象的落差，以及能否真正对标同价位国际品牌旗舰。整体看，市场对其高端化尝试持观望偏正面态度，后续口碑将取决于实际降噪与音质表现。"
     },
     "lastTracked": "2026-12-23"
-  },
-  {
-    "slug": "huawei-freebuds-pro-4",
-    "name": "Huawei FreeBuds Pro 4",
-    "developer": "华为",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "2024-11-01",
-    "price": "¥1499",
-    "cover": "https://img1.baidu.com/it/u=704882041,3497546911&fm=253&fmt=auto&app=120&f=JPEG?w=551&h=413",
-    "website": "https://consumer.huawei.com",
-    "crowdfunding": "",
-    "summary": "华为于 2024 年 11 月发布的旗舰 AI 耳机，售价 1499 元，支持小艺语音助手与实时翻译。",
-    "description": "Huawei FreeBuds Pro 4 是华为于 2024 年 11 月发布的旗舰真无线耳机，定价 1499 元。它面向华为生态用户与高端耳机消费者，依托小艺语音助手与鸿蒙生态的协同能力，提供智能语音与跨语言沟通体验。\n\n产品为入耳式真无线形态，配充电盒使用，交互以触控与语音为主。作为 Pro 系列旗舰，它在佩戴贴合与功能完整度上向高端看齐，可与华为手机、平板等设备配合完成设置与功能调用。\n\n核心能力包括小艺语音助手与实时翻译：小艺负责免手操作的信息获取与设备控制，实时翻译则面向跨语言对话场景。与鸿蒙生态的深度整合，是其区别于通用型 AI 耳机的主要卖点。\n\n典型使用场景包括通勤降噪、通话会议、影音娱乐以及旅行中的跨语言交流。在华为生态内，设备连接与功能联动较为顺畅，语音交互的连贯性较好。\n\n1499 元的定价位于国产旗舰耳机的高位区间。目前公开的销量与用户口碑数据有限，尚缺乏可引用的市场表现信息。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-29"
   },
   {
     "slug": "oppo-enco-x3",
@@ -10128,27 +9967,6 @@
     "lastTracked": "2026-12-27"
   },
   {
-    "slug": "ray-ban-meta-muse-ai-agent",
-    "name": "Ray-Ban Meta 智能眼镜（Muse AI agent）",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$299",
-    "cover": "https://img2.baidu.com/it/u=1694483040,546057890&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 将 Muse AI 智能体上线 Ray-Ban Meta 智能眼镜，带来语音驱动的多模态 AI 助手体验，但初期存在若干功能取舍。",
-    "description": "Meta 正把其 AI 能力从手机端延伸到可穿戴设备。此次新闻聚焦于 Muse AI 智能体正式登陆 Ray-Ban Meta 智能眼镜，意味着用户可以直接通过眼镜与 AI 对话，而无需掏出手机。这是 Meta 在消费级 AI 硬件赛道上的又一次功能升级，也延续了其以眼镜作为 AI 入口的战略。\n\nRay-Ban Meta 采用经典雷朋太阳镜造型，镜框内置摄像头、麦克风与开放式扬声器，外观接近普通眼镜，佩戴负担较轻。它没有显示屏，交互主要依靠语音指令与音频反馈，因此 AI 体验的核心是「听与说」，而非视觉叠加。\n\n核心亮点是 Muse AI 智能体的接入。用户可通过语音唤醒助手，结合眼镜摄像头进行多模态识别，例如询问眼前物体、获取信息或进行对话式问答。新闻同时指出，当前版本存在一些取舍，部分能力尚未完全开放或体验仍有妥协，说明该功能处于逐步放量阶段。\n\n使用场景覆盖日常出行、旅行观光与随手记录：佩戴者可以在双手不便时直接提问、识别环境或获取实时信息，AI 助手以音频形式回应。相比手机，眼镜的优势在于免手持与第一视角，但受限于无屏设计，复杂信息呈现仍依赖语音。\n\n市场层面，Ray-Ban Meta 是 Meta 与雷朋合作推出的智能眼镜系列，也是目前少数真正落地 AI 助手的消费级眼镜产品之一。此次 Muse 智能体上线被视为其 AI 能力的重要补强，但初期功能取舍也引发了对体验成熟度的讨论。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "Meta 在美国上线 Muse AI 代理测试版，被视为智能眼镜从语音助手向主动式 AI 代理演进的重要一步，但强制用户在 Muse 与 Meta AI 之间二选一引发了对功能割裂和生态绑定的质疑。结合扎克伯格高调发布“Muse 宇宙”及 100 克新 VR 眼镜，舆论一方面认可其硬件轻量化和 AI 整合野心，另一方面担忧 Meta 借品牌统一推动生态锁定、隐私与可用性取舍。整体看，产品方向获关注，但二选一策略和生态封闭性是当前主要争议点。"
-    },
-    "lastTracked": "2026-12-27"
-  },
-  {
     "slug": "ultrahuman-ring-pro-dune-part-3-edition",
     "name": "Ultrahuman Ring Pro Dune Part 3 Edition",
     "developer": "Ultrahuman",
@@ -10357,27 +10175,6 @@
     "lastTracked": "2026-12-27"
   },
   {
-    "slug": "google-ai",
-    "name": "Google AI 智能眼镜",
-    "developer": "Google",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$395",
-    "cover": "",
-    "website": "https://store.google.com",
-    "crowdfunding": "",
-    "summary": "Google 推出的 AI 智能眼镜，将 Gemini 助手从手机带入眼镜，支持语音交互与多模态识别。",
-    "description": "Google 正式将其 Gemini 助手从手机端延伸到可穿戴设备，推出 AI 智能眼镜并已开售。这款产品定位为面向普通消费者的随身 AI 助手，让用户无需掏出手机即可与 Gemini 对话、获取信息，标志着 Google 在 AI 硬件领域的重要布局。\n\n产品采用眼镜形态，将摄像头、麦克风与扬声器集成于镜架之中，日常佩戴即可使用。整体设计强调轻量化与可穿戴性，外观接近普通眼镜，便于用户在通勤、步行等场景中长期佩戴。\n\n核心能力依托 Gemini 大模型，支持语音对话、实时信息查询以及基于摄像头的多模态视觉识别，可对眼前物体、文字或场景进行理解与回答。用户通过语音即可完成拍照、提问、翻译等操作，交互方式更自然。\n\n使用场景覆盖日常出行、旅行导览、学习与工作辅助等。用户可以在双手不便时直接向眼镜提问，或让 Gemini 识别眼前内容并给出解释，实现“AI 就在眼前”的随身体验。\n\n该产品已正式开售，被视为 Gemini 从口袋走向面部的标志性一步。媒体评价其意义在于把大模型能力真正带入日常佩戴场景，但具体售价与上市地区等细节需以官方信息为准。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "谷歌 Gemini 智能眼镜上市后获得“基础扎实但尚未惊艳”的评价，媒体普遍认为其完成度不错，但缺乏突破性亮点。上市不到两周即推送第二次固件更新，显示谷歌在快速迭代修复，但也引发对产品成熟度的讨论。配套 App 同时支持安卓与 iOS，被视为生态开放性的积极信号，整体舆论偏向谨慎观望。"
-    },
-    "lastTracked": "2026-12-27"
-  },
-  {
     "slug": "htc-vive-eagle",
     "name": "HTC Vive Eagle",
     "developer": "HTC",
@@ -10400,27 +10197,6 @@
     "lastTracked": "2026-12-27"
   },
   {
-    "slug": "ray-ban-meta-gen-2",
-    "name": "Ray-Ban Meta Gen 2 智能眼镜",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$284",
-    "cover": "https://img1.baidu.com/it/u=2101906342,865691489&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=500",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 与雷朋合作的第二代 AI 智能眼镜，内置摄像头与语音助手，支持多模态识别与实时对话。",
-    "description": "Ray-Ban Meta Gen 2 是 Meta 与雷朋（EssilorLuxottica）联合推出的第二代 AI 智能眼镜，定位为日常佩戴的随身 AI 助手。该产品延续了经典雷朋太阳镜造型，将摄像头、麦克风与扬声器集成在镜框中，让用户在保持普通眼镜外观的同时获得 AI 交互能力。\n\n外观上，Gen 2 采用雷朋经典镜架设计，提供多种镜框与镜片选择，重量控制接近普通太阳镜。镜腿内置开放式扬声器与麦克风阵列，右侧镜框集成摄像头，可通过触控与语音完成拍照、录像和交互操作。\n\n核心功能围绕 Meta AI 语音助手展开：用户可通过语音唤醒助手进行实时问答、翻译与信息查询；摄像头支持多模态识别，可识别眼前物体、读取文字并描述场景；同时支持免提拍摄照片与短视频，并可直接分享至社交平台。\n\n使用场景覆盖日常出行、旅行导览、语言沟通与内容创作。眼镜以开放式音频播放，不遮挡环境声，适合边走边用；配合手机端 App 可管理媒体、设置助手与查看拍摄内容，实现轻量化的随身 AI 体验。\n\n市场层面，该系列是当前 AI 眼镜品类中销量与关注度较高的产品之一。本次新闻提到 Ray-Ban Meta Gen 2 在 Best Buy 降价 95 美元促销，反映出产品已进入成熟在售阶段并借助渠道折扣扩大用户覆盖。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "舆论对 Ray-Ban Meta Gen 2 的评价整体偏正面：评测称其即使搭配渐进多焦点镜片也令人爱不释手，黑五和 Best Buy 降价 95 美元也提升了性价比吸引力。但荷兰宣布禁止销售该产品，构成明显的监管与隐私争议；Muse 功能仅在美国以测试版推出且存在功能限制，也引发对可用性的讨论。整体呈现产品口碑向好、监管风险与功能局限并存的态势。"
-    },
-    "lastTracked": "2026-12-27"
-  },
-  {
     "slug": "snap-spectacles",
     "name": "Snap Spectacles",
     "developer": "Snap",
@@ -10440,27 +10216,6 @@
       "summary": "Snap Spectacles 的舆论呈现明显两极分化：CNET 等上手评测对 AR 体验给予“托尼·斯塔克初体验”式的正面描述，但 The Verge 直接批评其为“一场灾难”。争议焦点集中在 2195 美元的高售价与单次充电仅约一小时 AR 续航的实用性落差，交付后的首批体验反馈也未能扭转负面评价。整体看，产品创新性获得一定认可，但价格与续航短板正主导舆论走向。"
     },
     "lastWebsiteTracked": "2026-12-19",
-    "lastTracked": "2026-12-27"
-  },
-  {
-    "slug": "google-gemini-smart-glasses",
-    "name": "Google Gemini Smart Glasses",
-    "developer": "Google",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "concept",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "https://img1.baidu.com/it/u=1602139824,4109676621&fm=253&fmt=auto&app=138&f=JPEG?w=888&h=500",
-    "website": "https://store.google.com",
-    "crowdfunding": "",
-    "summary": "Google 与 Gemini 深度集成的智能眼镜，支持语音交互与多模态识别，处于上手体验阶段。",
-    "description": "Google 正在推进其 Gemini 智能眼镜项目，试图把 Gemini 大模型的能力从手机延伸到可穿戴设备。CNET 记者在体验后认为这是一个扎实的开端，但整体表现仍未达到预期，说明产品尚处于早期阶段。\n\n产品延续了智能眼镜的轻量化形态，外观接近普通眼镜，强调日常佩戴的舒适性与低调感。镜腿集成麦克风、扬声器与触控区域，用于语音唤醒和交互，整体设计思路与主流 AI 眼镜一致。\n\n核心能力围绕 Gemini 展开：用户可通过语音直接提问、获取实时信息，并借助摄像头进行多模态识别，例如识别眼前物体、翻译文字或理解场景。Gemini 的对话式交互是其主要卖点，强调免手持的随身助手体验。\n\n使用场景覆盖日常出行、信息查询、实时翻译与视觉问答等。记者体验中提到，交互流畅度和响应速度是亮点，但在复杂环境下的识别准确性与实用性仍有提升空间，整体体验偏“可用但不够惊艳”。\n\n目前该产品仍处于媒体上手体验阶段，尚未公布正式发售时间与价格。CNET 的评价是“扎实的开端，但期待更多”，反映出 Google 在 AI 眼镜赛道仍处于打磨期，需在功能深度与生态整合上继续完善。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "多家媒体上手评测普遍认为谷歌 Gemini 智能眼镜开局稳健、起步扎实，并被视为对 Meta 的有力竞争者，AI 智能体在面部佩戴场景的表现获得关注。不过 CNET、Clarin 等评测也指出产品整体未达预期、期待更多功能与体验提升，评价呈现“肯定起步、期待后续”的基调。"
-    },
     "lastTracked": "2026-12-27"
   },
   {
@@ -10586,27 +10341,6 @@
     "insight": {
       "sentiment": "争议",
       "summary": "Meta 智能眼镜的 AI 能力持续升级，Muse 助手测试版上线，获得部分用户认可，他们愿意用数据换取便利；但隐私争议同步升温，荷兰法院裁定禁售该产品，并禁止用居民影像训练 AI，成为最突出的负面事件。整体舆论呈两极分化：产品创新受关注，但数据合规与隐私风险正成为影响其市场前景的关键变量。"
-    },
-    "lastTracked": "2026-12-27"
-  },
-  {
-    "slug": "nothing-ai",
-    "name": "Nothing 下一代 AI 录音耳机",
-    "developer": "Nothing",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "2026-12-10",
-    "price": "未公布",
-    "cover": "https://img1.baidu.com/it/u=1861171326,460245824&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=625",
-    "website": "https://nothing.tech",
-    "crowdfunding": "",
-    "summary": "Nothing 预告的下一代真无线耳机，充电盒内置 AI 录音功能，可自动转写与整理语音内容。",
-    "description": "Nothing 在 PCMag 报道中预告了其下一代真无线耳机产品。该产品延续 Nothing 一贯的透明工业设计语言，最大亮点在于充电盒本身集成了 AI 录音能力，将耳机从单纯的音频播放设备扩展为随身语音记录工具。\n\n产品形态上，耳机本体仍为入耳式真无线设计，但充电盒被赋予了独立录音与处理功能，用户无需掏出手机即可在盒体上触发录音，形成「耳机+录音笔」的复合形态。\n\n核心功能围绕 AI 语音处理展开：充电盒可录制环境语音，并通过 AI 完成转写、摘要与内容整理，属于典型的 AI 录音/转录类硬件能力，而非普通蓝牙耳机的常规功能。\n\n使用场景覆盖会议记录、课堂笔记、采访与灵感速记等需要快速捕捉语音并生成文本的场合，耳机形态让录音更隐蔽、更随身，充电盒则承担存储与 AI 处理中枢的角色。\n\n目前该产品仍处于预告阶段，Nothing 尚未公布具体型号、售价与上市时间，市场评价有待正式发布后观察。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "Nothing 推出 Ear (note) 耳机与 Essential AI 生产力生态，主打会议、通话录音与 AI 生产力场景，媒体关注度集中在功能创新与差异化定位上。舆论对其 AI 录音能力持观望态度，主要争议点在于隐私合规、录音场景的实用性以及生态落地程度，整体尚未形成明确口碑，趋势取决于后续实际体验与隐私政策。"
     },
     "lastTracked": "2026-12-27"
   },
@@ -11071,46 +10805,6 @@
     "lastTracked": "2026-12-28"
   },
   {
-    "slug": "ai-93f40f",
-    "name": "千问AI耳夹式耳机",
-    "developer": "阿里巴巴（千问）",
-    "developerType": "platform",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "https://www.qianwen.com",
-    "crowdfunding": "",
-    "summary": "阿里千问推出的AI耳夹式耳机，接入千问App，实现手机、电脑、耳机三端AI体验。",
-    "description": "千问AI耳夹式耳机是阿里巴巴千问团队推出的AI硬件产品，定位为随身AI语音入口。该产品接入千问App，将AI能力从手机、电脑延伸至耳机端，形成三端协同的AI体验，是千问在大模型落地消费硬件上的重要尝试。\n\n产品采用耳夹式（开放式）形态，不入耳设计兼顾长时间佩戴的舒适性与环境感知，适合通勤、办公、运动等需要保持对外界声音感知的场景。耳夹式结构也便于日常随身携带，作为全天候在线的AI助手载体。\n\n核心亮点在于与千问App的深度打通：用户可通过耳机直接唤起千问的语音助手能力，进行对话问答、信息查询与任务执行，AI交互不再局限于手机屏幕。手机、电脑、耳机三端体验互通，让AI助手在不同设备间无缝衔接。\n\n使用场景上，耳机适合在双手不便操作手机时进行语音交互，例如通勤路上查询信息、办公时快速记录与提问、运动时获取语音反馈等，开放式佩戴也便于在需要留意周围环境的场合使用。\n\n目前该产品已接入千问App并对外发布，官方尚未在新闻中披露具体售价与上市时间。作为大模型厂商自研的AI耳机，其市场表现与用户评价仍有待后续观察。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "千问AI耳夹式耳机作为三款Personal Agent硬件之一发布，舆论关注点集中在“体征监测+任务交办”的Agent定位，而非耳机本身的音质或佩戴体验。目前公开报道以官方发布信息为主，缺乏独立评测与用户反馈，市场对其能否真正落地任务交办、以及耳夹形态的续航与舒适度仍存观望。整体处于新品发布初期，评价尚未形成明显倾向。"
-    },
-    "lastWebsiteTracked": "2026-12-20",
-    "lastTracked": "2026-12-28"
-  },
-  {
-    "slug": "bose-ai",
-    "name": "千问 × Bose AI 耳夹式耳机",
-    "developer": "千问（阿里）与 Bose",
-    "developerType": "platform",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "",
-    "price": "1099元起",
-    "cover": "http://t13.baidu.com/it/u=2512507409,3352571300&fm=224&app=112&f=PNG?w=500&h=500",
-    "website": "https://www.bose.com",
-    "crowdfunding": "",
-    "summary": "千问与 Bose 联合推出的 AI 耳夹式耳机，接入千问大模型，1099元起正式开售。",
-    "description": "千问与音频厂商 Bose 联合推出 AI 耳夹式耳机，将大模型能力与开放式耳夹形态结合，定位为面向日常通勤与办公场景的随身 AI 语音助手硬件。产品以 1099 元起的价格正式开售，主打 AI 交互与舒适佩戴。\n\n产品采用耳夹式（开放式）设计，不入耳、不堵塞耳道，长时间佩戴负担更小，同时保留对周围环境的感知，适合通勤、运动与办公等需要兼顾环境声的场景。\n\n核心亮点在于接入千问大模型，支持语音唤醒与自然语言对话，可实现问答、信息查询、翻译与内容生成等 AI 能力，并借助 Bose 的声学调校保证语音播报与音乐播放的音质表现。\n\n使用上，用户可通过语音直接与 AI 助手交互，无需掏出手机即可完成查询、记录与翻译等操作，开放式形态也让对话与听音可以并行，适合移动办公与日常随身使用。\n\n该产品由大模型平台与老牌音频厂商联合打造，以 1099 元起的定价切入 AI 耳机市场，是千问在消费级 AI 硬件领域的一次落地尝试。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-20"
-  },
-  {
     "slug": "ai-ecaf08",
     "name": "摄像头AI耳机",
     "developer": "前小米员工创立的公司",
@@ -11377,27 +11071,6 @@
     "lastWebsiteTracked": "2026-12-20"
   },
   {
-    "slug": "nothing-ear-note-and-essential",
-    "name": "Nothing Ear (note) and Essential",
-    "developer": "Nothing",
-    "developerType": "consumer",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$199",
-    "cover": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Ear_note_White.webp?v=1796357637",
-    "website": "https://nothing.tech",
-    "crowdfunding": "",
-    "summary": "Nothing 推出 Ear (note) 耳机与 Essential AI 挂件组合，起售价 199 美元，主打高品质音频与 AI 随身助手。",
-    "description": "Nothing 在 9to5Google 报道中推出 Ear (note) 与 Essential 组合产品，将高品质真无线耳机与类似 AI Pin 的随身设备搭配销售，起售价 199 美元。该组合延续 Nothing 一贯的透明工业设计语言，面向希望获得 AI 随身交互能力的消费级用户。\n\n产品由两部分构成：Ear (note) 为入耳式真无线耳机，Essential 则是可佩戴的 AI 挂件形态设备，类似 AI Pin 的交互思路。两者协同工作，耳机负责音频输出与语音输入，挂件承担 AI 处理与随身助手角色。\n\n核心亮点在于将音频体验与 AI 助手能力结合，用户可通过语音与设备交互，获得 AI 对话、信息查询等随身服务。Nothing 强调耳机本身具备高品质音质，AI 功能作为增值体验而非牺牲音频表现。\n\n使用场景覆盖通勤、运动与日常随身佩戴，耳机提供音乐与通话，Essential 挂件则随时响应语音指令，形成轻量化的 AI 随身助手体验。\n\n该组合以 199 美元起售，定位中端消费市场，是 Nothing 在 AI 硬件领域的一次尝试，市场关注点在于其 AI 挂件形态能否比 AI Pin 更实用、更易被消费者接受。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "Nothing 推出 Ear (note) 与 Essential AI 别针组合，199 美元起售价被认为颇具吸引力，AI 生产力生态的整合也获得一定关注。但评测指出其 AI 功能对部分用户惊艳、对另一些用户则令人反感，AI 别针形态与隐私、实用性方面的疑虑成为主要争议点。整体舆论呈两极分化，产品能否被主流接受取决于 AI 体验的实际落地效果。"
-    },
-    "lastTracked": "2026-12-29"
-  },
-  {
     "slug": "ai-g1",
     "name": "至好AI艾灸机器人G1",
     "developer": "易启未来",
@@ -11654,45 +11327,6 @@
     "insight": {
       "sentiment": "争议",
       "summary": "摩托罗拉 Moto AI Pin 的曝光引发关注，其 4K 摄像头和闲置自动遮盖镜头的隐私设计被视为巧妙方案，获得一定正面评价。但舆论普遍质疑可穿戴 AI Pin 形态的实际需求，认为消费者是否愿意长期佩戴仍是最大不确定性。整体呈现技术亮点与市场接受度争议并存的态势。"
-    },
-    "lastTracked": "2026-12-22"
-  },
-  {
-    "slug": "muse-on-meta-smart-glasses",
-    "name": "Muse on Meta Smart Glasses",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 智能眼镜上运行的 AI 代理 Muse，可主动协助用户完成任务，但隐私与安全争议明显。",
-    "description": "Gizmodo 上手体验了运行在 Meta 智能眼镜上的 AI 代理 Muse。该产品将 AI 代理能力直接嵌入眼镜形态，让用户无需掏出手机即可获得实时协助，被视为智能眼镜从语音助手向主动式 AI 代理演进的一步。\n\n产品形态为 Meta 智能眼镜，Muse 以软件代理的形式运行其上，依托眼镜的摄像头、麦克风与扬声器与用户交互，可感知用户所处环境并给出建议或执行任务。\n\n核心亮点在于 AI 代理的主动性与实用性：它不只是被动应答，而是能结合视觉与语音上下文主动提供帮助。但报道同时指出，这种持续感知与主动介入也带来了隐私与安全方面的担忧，例如数据采集边界与代理行为的可控性。\n\n使用场景覆盖日常出行、信息查询与即时任务协助，上手体验被评价为“既有用又令人不安”，实用性得到认可，但用户对代理持续观察环境的接受度仍是关键问题。\n\n市场层面，该报道聚焦体验与争议，未披露具体售价与发售时间；其意义在于展示 AI 代理落地智能眼镜的可行性，同时把隐私与安全议题推到台前。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-22"
-  },
-  {
-    "slug": "meta-smart-glasses-muse",
-    "name": "Meta Smart Glasses (Muse)",
-    "developer": "Meta",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "$299",
-    "cover": "",
-    "website": "https://www.meta.com",
-    "crowdfunding": "",
-    "summary": "Meta 智能眼镜上线的 Muse 功能，可识别眼前内容并提供 AI 辅助，体验兼具实用性与隐私争议。",
-    "description": "Gizmodo 上手体验了 Meta 智能眼镜上的 Muse 功能。该功能依托眼镜摄像头与多模态 AI 能力，让用户通过语音询问眼前所见，获得识别、信息补充与辅助建议，是 Meta 在可穿戴 AI 助手方向上的进一步落地。\n\n产品形态延续 Meta 智能眼镜的日常眼镜外观，镜框内置摄像头、麦克风与扬声器，用户无需掏出手机即可触发交互。Muse 以语音为主要入口，结合视觉输入完成多模态理解，强调「看到什么就能问什么」的即时性。\n\n核心亮点在于视觉识别与 AI 对话的结合：眼镜可对视野中的物体、场景进行识别并给出解释或建议，同时保留语音播报的免手操作体验。Gizmodo 的体验评价是「既有用又令人不安」，指向其在便利性与隐私边界之间的张力。\n\n使用场景覆盖日常出行、信息查询、环境识别等随身辅助需求，适合希望解放双手、随时获取 AI 帮助的用户。但由于摄像头持续参与感知，公共场合使用时的社交接受度与隐私顾虑仍是体验的一部分。\n\n市场层面，Muse 作为 Meta 智能眼镜的新增 AI 能力，延续了该产品线在消费级 AI 眼镜领域的探索。媒体评价呈现两面性：功能实用性获得认可，但摄像头与 AI 结合带来的监控感也引发讨论，具体定价与上线时间新闻未提及。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "Gizmodo 的上手评测认为 Muse 功能实用，但同时也令人不安，反映出舆论对 Meta 智能眼镜在便利性与隐私边界上的双重态度。目前评价集中在功能可用性与监控担忧的张力上，尚未形成一致口碑，后续走向取决于 Meta 对隐私透明度和用户控制的回应。"
     },
     "lastTracked": "2026-12-22"
   },
@@ -11973,27 +11607,6 @@
     },
     "lastTracked": "2026-12-23",
     "lastWebsiteTracked": "2026-12-29"
-  },
-  {
-    "slug": "google-intelligent-eyewear",
-    "name": "Google Intelligent Eyewear",
-    "developer": "Google",
-    "developerType": "platform",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "https://store.google.com",
-    "crowdfunding": "",
-    "summary": "Google 基于 Android XR 平台的智能眼镜，内置 Gemini AI，支持免手拍照与语音交互。",
-    "description": "Google 推出的 Intelligent Eyewear 是一款面向消费市场的智能眼镜，运行 Android XR 平台，主打把 Gemini AI 助手直接戴在脸上。Mashable 编辑对其进行了长达一个月的实测，认为它让「AI 上脸」这件事变得更有说服力。\n\n产品采用眼镜形态，强调日常可佩戴性，镜框内集成摄像头与麦克风等传感器，可在不掏手机的情况下完成拍摄与语音交互。整体设计思路是把 AI 能力与第一视角影像采集结合，而非单纯的 AR 观影投屏。\n\n核心亮点是 Gemini AI 的深度接入，用户可通过语音唤起助手进行问答、信息查询与场景理解；同时支持免手摄影，第一视角随手记录。Android XR 平台意味着它与安卓生态的联动是产品体验的重要一环。\n\n使用场景覆盖通勤、出行、随手记录与日常信息获取等，编辑在为期一个月的体验中重点考察了 Gemini 交互与免手拍照的实际表现，认为其证明了把 AI 放在脸上的价值。\n\n目前该产品处于媒体实测阶段，新闻未披露具体售价与上市时间，市场表现与用户评价仍有待正式发售后的进一步验证。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "近期评测普遍认可谷歌智能眼镜把 AI 与 Google Lens 直接呈现在眼前的实用价值，Mashable 记者一个月体验后给出明确正面评价，WIRED 的一周体验也聚焦于其视觉识别能力。舆论关注点集中在 AI 眼镜能否真正落地日常场景，以及谷歌与三星持续推送软件更新所体现的产品迭代节奏，整体评价偏积极，但长期佩戴舒适度与隐私争议仍是潜在讨论点。"
-    },
-    "lastTracked": "2026-12-23"
   },
   {
     "slug": "apple-homepod-mini-2",
@@ -12803,28 +12416,6 @@
       "summary": "Soundcore 在 CES 2027 上发布 Liberty 5 Pro Max，主打 AI 音频可穿戴方向，媒体关注点集中在 AI 功能概念与产品定位，而非具体音质或降噪表现。由于目前仅有发布信息、缺乏实测数据与定价细节，舆论尚未形成明确评价，整体呈观望态度，后续口碑将取决于 AI 功能的实际体验与售价竞争力。"
     },
     "lastTracked": "2026-12-28"
-  },
-  {
-    "slug": "qwen-ai",
-    "name": "Qwen千问AI耳夹耳机",
-    "developer": "阿里巴巴（通义千问）",
-    "developerType": "platform",
-    "productType": "earbuds",
-    "status": "released",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "https://www.tongyi.com",
-    "crowdfunding": "",
-    "summary": "阿里巴巴通义千问推出的AI耳夹式耳机，主打AI语音助手与开放式佩戴，单耳内置12颗磁铁。",
-    "description": "该产品是阿里巴巴通义千问（Qwen）品牌推出的AI耳夹式耳机，属于千问AI硬件产品线的一员。它把大模型语音助手能力放进开放式耳夹形态，面向日常通勤、办公与运动等需要随时唤起AI的场景。\n\n产品采用耳夹式（C形桥）开放式设计，不入耳、不堵塞耳道，佩戴时耳机夹在耳廓外侧。拆解显示单个耳夹内部塞入了12颗磁铁，用于磁吸结构、发声单元与充电定位等部件，结构紧凑度较高。\n\n核心卖点是接入通义千问大模型，支持语音唤醒进行问答、信息查询、翻译与内容生成等AI交互，同时具备开放式音频播放与通话功能。耳夹形态让用户在听内容的同时保持对环境的感知。\n\n使用场景覆盖通勤路上随手提问、办公时的语音记录与查询、运动时的音乐与语音助手调用。开放式佩戴适合长时间使用，但也意味着在嘈杂环境下需要依赖AI语音交互而非沉浸式听音。\n\n目前该产品已进入拆解评测阶段，说明已量产上市。媒体关注点集中在单耳12颗磁铁的堆料与结构设计上，具体售价与上市时间新闻中未提及。",
-    "tags": [],
-    "insight": {
-      "sentiment": "偏正面",
-      "summary": "舆论整体偏正面，评测普遍认可千问AI耳机在AI办公能力之外，音质与佩戴体验也达到“好耳机”水准，主动服务能力被视为差异化亮点。定价方面，1099元起售与1299元评测机型处于中高端区间，部分讨论关注其性价比与AI功能实际使用频率。趋势上，产品正从“AI概念”向“AI+基础体验双优”演进，市场期待其主动服务能力落地效果。"
-    },
-    "lastTracked": "2026-12-28",
-    "lastWebsiteTracked": "2026-12-28"
   },
   {
     "slug": "meta-ai-pendant",

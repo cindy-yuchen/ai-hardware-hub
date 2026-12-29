@@ -1,5 +1,15 @@
 [
   {
+    "id": "n-3ecd64fadd",
+    "title": "三星更新政策：每款 Galaxy 设备及可获得的 Android 更新次数",
+    "date": "2026-12-29",
+    "source": "Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00eVRLSzBoUGVXUURnMkRwQjlSbjhNa0REeHBxQ0s0b2t5UTJoSDRRd0lPbjhtcVo3WHFwMHdBVkQ2N2Y1OXVIUURBa0dhVnc5bTVHQTQtRld0bGkxUlYxaFV5djZlbWJyMmIxQThxS3JGUGNvdHdpclp6VmdSQQ?oc=5",
+    "product": "samsung-galaxy-watch-fe",
+    "type": "更新",
+    "summary": "Android Authority 梳理三星各款 Galaxy 设备的系统更新政策，说明每款设备可获得多少次 Android 更新。"
+  },
+  {
     "id": "n-a083682f66",
     "title": "智元机器人将于明日14:30首发超拟人机器人NORA，定位“全球首个具身偶像” - TradingView",
     "date": "2026-12-28",
@@ -108,6 +118,66 @@
     "product": "apple-watch-ultra-3",
     "type": "舆论",
     "summary": "PCMag 报道 Apple Watch Ultra 3 年终促销，限时降价 31%。"
+  },
+  {
+    "id": "n-b644237e18",
+    "title": "Lawaken 智能眼镜配备可拆卸摄像头，并设有自动记录对话的功能",
+    "date": "2026-12-28",
+    "source": "https://vr.org/",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0YtZ1RqSUs0cXNvdm43akVRT2Y0MFhKaGU1eW91TDgzNUwyUDN4YXBZeFVLSmV1M2V6bUtpS2FUM1NVcHl6MHVrQmswV3lVdkd5UFdDUmdWWDU0LWJtSGNXdFJVNWNKVnctcmZ1S2xKd0t6SF8tQVhIamhTZVVQLVY3YzZUUFpvYnFobmhybmM?oc=5",
+    "product": "lawaken-smart-glasses",
+    "type": "发布",
+    "summary": "Lawaken 智能眼镜采用可拆卸摄像头设计，并具备可自动记录对话的设置功能。"
+  },
+  {
+    "id": "n-ebc8be51da",
+    "title": "Pocketalk Z 承诺支持 34 种语言的离线 AI 翻译",
+    "date": "2026-12-28",
+    "source": "TechRepublic",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJ6Q1ZrRlB1dmdLeHdxaTcwajQtYVRTYnVXb2xKMWlaX0tyUmJDeDJhdDVxaTdQcnQwdFphVHU5QU02QWg0aWpUMzFaVEZYNmZpLVhmek5kQThhYjFia3BzWjEtTVA3WUJBaTJRcUR6MUd2YXBadnM2ZEN3M1hzdHREOA?oc=5",
+    "product": "pocketalk-z",
+    "type": "发布",
+    "summary": "Pocketalk Z 宣称可在离线状态下提供 34 种语言的 AI 翻译功能。"
+  },
+  {
+    "id": "n-354fa265ab",
+    "title": "想以优惠70美元购买Galaxy Watch 8？方法在这里",
+    "date": "2026-12-28",
+    "source": "SamMobile",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXJLeVJPTkY1ZkVoeE44UDVUekt2al9qZTFqZlNKYXc2c3NrOFFDXzl1M2paaU9fVXA0ZnVaZ29jY2lRMmlDcHQzRmZMLVRlM0pnQktpMk01cG1EaldXOWhfX3ZyWFpreG1fVjlDRVBfQkV4TEpSa3ZuZXl3Mk4xZHVWUGU2T3hUeHg0?oc=5",
+    "product": "samsung-galaxy-watch8",
+    "type": "舆论",
+    "summary": "SamMobile介绍如何以优惠70美元的价格购买三星Galaxy Watch 8。"
+  },
+  {
+    "id": "n-ae9e1d4ad8",
+    "title": "关闭一项无用指标后，我的 Galaxy Watch 续航多出 6 小时",
+    "date": "2026-12-28",
+    "source": "MakeUseOf",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEVXN4Sm5YSzc0ak0teHdHUXZpd1I2bXYyd2hZdjc3Mlo0MkNUM05Ic2dkdndTWS0wUEdoeFRqS2FEZzhoRnR6aGNlQktrNVRoVUR6eTBQb1pZMl9DM1BvYWlOMHVObHlIY0dISmZyZUdwNzhhTTU1WV9kSQ?oc=5",
+    "product": "samsung-galaxy-watch8-classic",
+    "type": "评测",
+    "summary": "MakeUseOf 作者分享通过关闭 Galaxy Watch 上一项无用监测指标，使手表续航延长约 6 小时的省电技巧。"
+  },
+  {
+    "id": "n-d1d852c84f",
+    "title": "Garmin Forerunner 970 GPS手表评测（实测）",
+    "date": "2026-12-28",
+    "source": "Treeline Review",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEI1eHVZOURIM3N6WEdiZ1VqYU82NEFrNkV2RmtzU1ctSmFQamJJbVgxd2pNS2tfbHRSOGdLd1Y5UGE3R3ltdG91R1B3dWhMUzhseXFvZFVDQjJBMGdTX0ZXdExoaXVUMEU1S3ZVb2tYZFI0eGFYMlZPOVlxTDVRQy1ncnVJT0FB?oc=5",
+    "product": "garmin-forerunner-970",
+    "type": "评测",
+    "summary": "Treeline Review 对 Garmin Forerunner 970 GPS 手表进行了实测评测。"
+  },
+  {
+    "id": "n-f5e681f764",
+    "title": "Whoop 无屏 5.0/MG 追踪器搭配 12 个月会员降至 305 美元，优惠 15%",
+    "date": "2026-12-28",
+    "source": "Yahoo Tech",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3V5Q19DMDVWaUtSZEVDVHBqeUpYVmY0MzlDR1JZSHBac3BtLTUxN204VDFodGplLWgyNnl1Y3RCQXRQN1JJN1dzT0QwZEpOWTliZUVyeURzSlp0RUtEWmhnQ19RNDJPVDBwVDVfOE9YaWVaUHpGQVVhanJjTy1RWVdONlNuMzhJY09RQklyb2o?oc=5",
+    "product": "whoop-mg",
+    "type": "舆论",
+    "summary": "Yahoo Tech 报道 Whoop 无屏 5.0/MG 追踪器搭配 12 个月会员现价 305 美元，较原价优惠 15%。"
   },
   {
     "id": "n-c48b182183",
@@ -1030,6 +1100,16 @@
     "summary": "TechInsights 发布了针对 WHOOP 5.0（型号 WG50）可穿戴设备的深度拆解分析报告。"
   },
   {
+    "id": "n-ad8c2504d5",
+    "title": "Pocketalk 将在 CES 2027 展示无需 Wi-Fi 的翻译功能",
+    "date": "2026-12-23",
+    "source": "Neowin",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMlBDaGQ1RDJ3bWlmYk5XRWM2ang5NWFGQUdQZDNZV3VhcWpOUGFsTlNqVlNYWVRhQ1FTSjhNN0RsWkRVeHRJZGpQSm5xbng5Vy01V0cyVjJZRzVaLXRfM0lKd3k3VmdLV2Vndk45blhaSG82ZndBYXR6T01Scm5GVExpdWlGLXVUOFNfSUI3NWEyX1A3Y29Ocld3?oc=5",
+    "product": "pocketalk-z",
+    "type": "发布",
+    "summary": "Pocketalk 宣布将在 CES 2027 上展示无需 Wi-Fi 即可使用的翻译功能。"
+  },
+  {
     "id": "n-841102e36b",
     "title": "Innovative Eyewear 的 Lucyd Armor AI 智能安全眼镜现已上线 Lowes.com",
     "date": "2026-12-22",
@@ -1360,6 +1440,26 @@
     "summary": "文章讨论耳夹式耳机除佩戴舒适外，还需具备会议记录与翻译等AI功能，并提及来酷FlowClip耳夹式AI耳机。"
   },
   {
+    "id": "n-29b923315e",
+    "title": "三星 Galaxy Watch Ultra 的 One UI 9 Watch 更新解析",
+    "date": "2026-12-22",
+    "source": "Gadget Hacks",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVd6d05EdTB6OVI2bjdrNjdXT19yQXJRdU43c2pfTkVTX3RzZHJUNHc5YkhNQzZVOGhTdV93M1hFWTFWRFc0NlZtcHJVWnV5ZWw4blRHV3VRcGEyWlpyU3hoOTNHOFRkd09lSFdZQ0V1Rl90clVzQVAwYk5EWFYzaENXWG1mcXpVc19yQVRHZFNQVkthckJSWFcyZUY?oc=5",
+    "product": "samsung-galaxy-watch-ultra-2025",
+    "type": "更新",
+    "summary": "Gadget Hacks 解析了三星 Galaxy Watch Ultra 的 One UI 9 Watch 系统更新内容。"
+  },
+  {
+    "id": "n-8ec93bbe10",
+    "title": "Suunto 在 TRE 展会上推出新款跑步手表：Race S 与 Run 2 快速上手",
+    "date": "2026-12-22",
+    "source": "Yardbarker",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNblZ0MkRlUFEtcGhHMnYyOENuQV90TTJFYWQzNjFsd2s3b1h2eUp6bUVSQmxkcWVoaktVanVRT05BVWRQbjdWQ2NCa0NGb1k5NVBkR1ZKUEpzODVvRkM4blFZY29EWnh2QXloT0cwc3J0NDZqQ2VCZzlFbmFEbmIwWm90bDZuWkp0Um9SVVRkOVhQeXRFRlExX3ZnbVhjX09GVXdGV01uV0FJZDlGWnFJYmpiZmNRYW5KLWlJaHdBZ0pYTmZ3bnVNaURyNmx3Z0hzS3RZQjQtZ1lpajlUdDBXRnoxc3pZOFRu?oc=5",
+    "product": "suunto-race-s",
+    "type": "发布",
+    "summary": "Suunto 在 TRE 展会上发布新款跑步手表 Suunto Race S 与 Run 2，并带来快速上手评测。"
+  },
+  {
     "id": "n-f915f00f9c",
     "title": "消息称三星带屏AI眼镜代号Haean或瞄准2027年10月发布，微显示方案仍待定",
     "date": "2026-12-21",
@@ -1658,6 +1758,16 @@
     "product": "rocco-series",
     "type": "发布",
     "summary": "SmilePlanet 发布 ROCCO 系列成人 AI 陪伴设备，强调以人为本的负责任 AI 理念。"
+  },
+  {
+    "id": "n-6c08757ea9",
+    "title": "COROS 手表对比 2027：我会买哪一款以及原因",
+    "date": "2026-12-21",
+    "source": "Trail & Kale",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wc2dxXy0zMmc5U19XdUxYSjRjeWd0U0hFYWVOdHk5SVhCVGxMdUF4TGpjNnk0Smp2eFl0RDU4c1NKV1llRTBVVjAyX09pd2FDLWNWZEt5Qy12RGJSeEZrRVlNeWxTRFFpZ3M2YWJLMFFkYVlj?oc=5",
+    "product": "coros-pace-pro",
+    "type": "评测",
+    "summary": "Trail & Kale 对 COROS 多款手表进行横向对比，并给出选购建议，其中涉及 Coros Pace Pro。"
   },
   {
     "id": "n-8b7c7e1b3d",
@@ -1978,6 +2088,16 @@
     "product": "jbl-tour-pro-3",
     "type": "舆论",
     "summary": "CNET实验室获奖的JBL带触控屏耳机在超级星期六促销中降价100美元。"
+  },
+  {
+    "id": "n-48532ba6ea",
+    "title": "Garmin Forerunner 970 与 Fenix 9 对比：2027 年哪款更值得买？",
+    "date": "2026-12-19",
+    "source": "https://mountaineerjourney.com/",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IV2ZXaHplWVN2Rzg4dWVhZkRVSm5LRF9PZ2U0cnJER2FGOFJzNXAtMUc4OUI1ZVNUb3k4dEp3aVhrSUtBNjVSOWJmS0hTcl9TeXZwRjVKLWdmLUNZZC1aQjhudzhyMnU3dEhtcE9mOEVTbkUtQ09Z?oc=5",
+    "product": "garmin-forerunner-970",
+    "type": "评测",
+    "summary": "该文对 Garmin Forerunner 970 与 Fenix 9 两款 Garmin 手表进行对比，分析 2027 年哪款更值得选择。"
   },
   {
     "id": "n-31436666b4",
@@ -3810,6 +3930,16 @@
     "summary": "HTC 的 AI 吊坠已通过 FCC 认证，具备实时翻译功能，并有六种配色可选。"
   },
   {
+    "id": "n-a3b4a5d962",
+    "title": "三星为 Galaxy Watch8 系列推送 One UI 9 Watch，扩展高级健康功能",
+    "date": "2026-12-15",
+    "source": "samsung.com",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVRVZ0toRFVySU9Qb1dzQ043M0gwbDhFaWVpZy14eXVRTnZ6eV9xcFVOcmMzVmhfLWRrb1Y2ZkFIRkdmVS04Z2ZtVS1NbU53d21Ba3lRaHN1QjZhcmlvUDdSV2ZXZ1hfVm80bFFyQ2k4ekF5U2hZQ0NFZ1R6cEtRcWs0cE9GNDExYXF1UFRIRkI?oc=5",
+    "product": "samsung-galaxy-watch8",
+    "type": "更新",
+    "summary": "三星宣布通过 One UI 9 Watch 更新为 Galaxy Watch8 系列带来更多高级健康功能。"
+  },
+  {
     "id": "n-3f249c7846",
     "title": "Nothing Ear Note 评测：出色的无线耳机，平庸的 AI 设备",
     "date": "2026-12-14",
@@ -4778,6 +4908,16 @@
     "product": "google-ai",
     "type": "评测",
     "summary": "Nweon 对谷歌 Gemini 智能眼镜进行上手体验，认为其基础扎实但尚未达到惊艳程度。"
+  },
+  {
+    "id": "n-1530694053",
+    "title": "美国专利局驳回Oura专利主张，Ultrahuman Ring禁售令依据被推翻",
+    "date": "2026-12-11",
+    "source": "Garmin Rumors",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAybG9rbFdMNGV3WmZHWmtRVzlHdFFYaWFWcE5wWU1BZTFUTFNHQ2R3YVhwZGdGaGt3a0J1RjdKZzFueEpKSU8yN0dCVHA2ZkhwbjJkdE85MU0zdVpzVEFNa3BVT0NydUhGOG1qcWZMTzZSZ1RR?oc=5",
+    "product": "ultrahuman-ring-air-2",
+    "type": "舆论",
+    "summary": "美国专利局驳回了导致Ultrahuman Ring被禁售的Oura专利主张，为Ultrahuman智能戒指的销售恢复带来转机。"
   },
   {
     "id": "n-6a2044e8d6",
@@ -7770,6 +7910,16 @@
     "summary": "RAYOVE 发布一款主打 AI 翻译功能的智能手表，宣称旨在打破语言障碍、连接世界。"
   },
   {
+    "id": "n-31591bfe09",
+    "title": "Garmin Forerunner 570 与 Coros Pace 4 Pro 对比评测：该买哪一款？",
+    "date": "2026-10-22",
+    "source": "Tom's Guide",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWnVsdXVMOGw1WVJyTFZwZmlySHN1dlpZcTVoVVZwMk5pdE9wV1lvYnJTUnZubTBkWTRBbjNrZTVoV0NzbTJsWjN1OVU4eEZ0RWU3SmgwaWFXcS1CWDMwclFBanJmWk1pZUJPcXZyS19YeEQ2QlE4TXJWSEFhV1ZkcGlOU0FrMzFhOUctVFMxdGZzRGc2cTR2dmVIb1YzN2N4cS1SbUFnbUcya2VadUdYLXlPZTJWTldiWXoxakRLZlcyODA?oc=5",
+    "product": "garmin-forerunner-570",
+    "type": "评测",
+    "summary": "Tom's Guide 对 Garmin Forerunner 570 与 Coros Pace 4 Pro 进行实测对比，帮助用户判断该购买哪一款。"
+  },
+  {
     "id": "n-2f7d1fa3bd",
     "title": "Timekettle 为 X1 会议实时翻译新增自定义术语支持，提升翻译准确度",
     "date": "2026-10-21",
@@ -8260,6 +8410,16 @@
     "summary": "Natura 发布新款智能戒指，在健康监测之外还可控制多个 AI 智能体。"
   },
   {
+    "id": "n-2eee181d72",
+    "title": "Prime Day 限时优惠：Samsung Galaxy Watch 8 Classic 降价 33%",
+    "date": "2026-10-08",
+    "source": "PC Guide",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjBSVmNHR2ZfYUYyWC11eG84SDFjZmhqcWlzY2pIcnVlODlNY1RPUWxYN3o2MDYyUHpWYTlzNFBLNGtCaVZmbnp6OE5rNk1ESl9ZeW5LaEhGVUZ1cTJucFNoMEVDd0FBYWNzdXk5NzFUNmdJQ21LaDNlNTNfNjhCelo3enVUQ2dWb0h1NnFwc096WndKTGdKQmVqV3k3R2VDRmU2NlFRcDZrZw?oc=5",
+    "product": "samsung-galaxy-watch8-classic",
+    "type": "舆论",
+    "summary": "PC Guide 报道 Prime Day 尾声阶段 Samsung Galaxy Watch 8 Classic 直降 33%。"
+  },
+  {
     "id": "n-ff099ca16d",
     "title": "RingConn Air 超薄智能戒指 2 借 Prime Day 降价，价格优势超过三星 Galaxy Ring",
     "date": "2026-10-07",
@@ -8450,6 +8610,16 @@
     "summary": "Garmin Venu X1 智能手表在亚马逊降至一年来最低价，该产品主打超薄表壳与出色屏幕。"
   },
   {
+    "id": "n-bca58ef230",
+    "title": "Polar 手表用户获 OS6 免费升级",
+    "date": "2026-10-01",
+    "source": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWS1HYkp4R3NpaHVGanRkdWEwLTREZExfcG9kQU1ud1o4MWFXTnhxcXc3dV81M2ZZQW92ZzFXZ2dEam5FWWRnZmJwVnc3RjBMNXc0QXNCOGI3NHdzNThqVnl4UElKUUdoZTA2cndSUUFUWjRkYnhHUW1Va0dHUEtJdEVxNFVwMklDTEVmcXl6NFdISkc0RWd6VVBVN0lKNU9kcVBoOEp4NHdYVTQ?oc=5",
+    "product": "polar-vantage-m3",
+    "type": "更新",
+    "summary": "Polar 为旗下手表推送 OS6 系统更新，用户可免费获得新功能升级。"
+  },
+  {
     "id": "n-8c5b991484",
     "title": "Soundcore Anker Liberty 4 NC 评测：高性价比之选",
     "date": "2026-09-30",
@@ -8548,6 +8718,16 @@
     "product": "amazfit-cheetah-2",
     "type": "更新",
     "summary": "Amazfit Cheetah 2 Ultra 通过更新新增七种坐标格式，提升户外导航与定位显示能力。"
+  },
+  {
+    "id": "n-ec72ed6cd8",
+    "title": "华为 Watch GT 6 Pro 产品页面",
+    "date": "2026-09-25",
+    "source": "GSMArena.com",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NNDZOR05LUU5WZnVPZkF5akR1eC1QdkRLY1A5a21Nc1pHVWVGOHFBRmZIZFhDMThnMlcyQ24wWjM4WW1Gc0hNUFZLbzNHZ1RpUjJWSFZEWmdqc3hCNEJTd1Q1WjgyUS1fS3hJZTZSWXBoNGwzMUE?oc=5",
+    "product": "huawei-watch-gt-6",
+    "type": "发布",
+    "summary": "GSMArena 上线华为 Watch GT 6 Pro 的产品页面，汇总该智能手表的规格与相关信息。"
   },
   {
     "id": "n-2b26378d6f",
@@ -9590,6 +9770,16 @@
     "summary": "乐奇Rokid作为唯一消费案例登上《人民日报》头版，引发对其消费级AR眼镜产品与品牌影响力的讨论。"
   },
   {
+    "id": "n-efcfea5ea3",
+    "title": "SourceNext 因开发面向企业需求的网络隔离版 Pocketalk Z 股价大涨",
+    "date": "2026-08-23",
+    "source": "finance.biggo.com",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ga1o5aEdXeGFkVV9wcXlEQjU1M2JHbkJUVFBSa1NuTlFqX2FtMzZ2ckJDeUNtOXhDNkhQOVVOR2IyaE5FcmRiMWR6MEpKVjdKR25neDFOZ1M4SzlmMEt1NjNQWHVCZFFqSTZLM0ZVLTFTVGVPMHc?oc=5",
+    "product": "pocketalk-z",
+    "type": "发布",
+    "summary": "SourceNext 开发面向企业需求的网络隔离版 Pocketalk Z，消息带动其股价大涨。"
+  },
+  {
     "id": "n-31d899b7d1",
     "title": "Galaxy Buds 3 Pro 翻译功能完整设置指南",
     "date": "2026-08-21",
@@ -9828,6 +10018,16 @@
     "product": "timekettle-x1",
     "type": "评测",
     "summary": "Android Authority 分享 Timekettle X1 会议翻译中枢的长期使用体验，称出国旅行离不开它。"
+  },
+  {
+    "id": "n-219f773fe5",
+    "title": "我戴着 Garmin Forerunner 570 跑完超级马拉松——它比我更扛得住",
+    "date": "2026-08-06",
+    "source": "Yahoo Tech",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTEZYdVRQeHhhSE5jOHZLbGg3MER0WjRrSm5ZSFZuR01kM2xYaFFlTzVSU0dEZ0FiSm5Ua1B1UWc1NUhubjRoakduYzE3X3pNbmNPVmdycmZCU0o0NkxxeXVhdE5rVHBxNnVBSS1CVTM1aHREM1dSMFF0TXJuMUo4REJkSUVzZVBhSHNyam93Zl9JbEk1MGZsRHI5bjIzTHpTM3ZmT1B6TE13Z1pNNVBsQkR5dXZQanJyOHVNU3NEWldCck4xMTdSNTBJeWlPakd1NE1XYg?oc=5",
+    "product": "garmin-forerunner-570",
+    "type": "评测",
+    "summary": "作者佩戴 Garmin Forerunner 570 完成超级马拉松，实测其续航与耐用性表现优于自身状态。"
   },
   {
     "id": "n-db6d600186",

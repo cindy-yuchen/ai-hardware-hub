@@ -10577,27 +10577,6 @@
     "lastTracked": "2026-12-27"
   },
   {
-    "slug": "rokid-ai",
-    "name": "乐奇 Rokid AI 眼镜",
-    "developer": "Rokid（乐奇）",
-    "developerType": "venture",
-    "productType": "glasses",
-    "status": "released",
-    "releaseDate": "",
-    "price": "¥4999起",
-    "cover": "https://img2.baidu.com/it/u=3704342290,3647303135&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=500",
-    "website": "https://www.rokid.com",
-    "crowdfunding": "",
-    "summary": "Rokid 推出的全彩显示 AI 眼镜，主打 AI 语音交互与全彩 AR 显示，被视为 AI 眼镜的里程碑产品。",
-    "description": "Rokid（乐奇）是国内专注 AR 与 AI 眼镜的创业公司，此次发布的新品被媒体称为 AI 眼镜的“初代 iPhone”时刻，定位为面向大众消费者的 AI 智能眼镜，强调 AI 能力与显示体验的结合。\n\n产品采用眼镜形态，核心卖点是首发全彩显示方案，在轻量化镜架上实现彩色信息呈现，兼顾日常佩戴的舒适性与科技感，区别于此前仅支持单色显示的同类产品。\n\n功能上，产品接入 AI 大模型能力，支持语音交互、信息提示与多模态识别等场景，全彩显示可承载更丰富的内容呈现，让 AI 助手从“听”延伸到“看”，提升交互效率。\n\n使用场景覆盖日常出行、信息查询、翻译与随身助手等，用户可通过语音唤醒 AI 完成问答与任务，彩色画面则用于导航提示、内容展示等需要视觉反馈的场合。\n\n新闻以“AI 眼镜迎来初代 iPhone 时刻”评价其意义，认为全彩显示是 AI 眼镜走向成熟的关键一步，但具体售价、上市时间与销量数据在报道中未明确提及。",
-    "tags": [],
-    "insight": {
-      "sentiment": "中性",
-      "summary": "乐奇Rokid AI眼镜被纳入上观新闻“上观快问”AI新闻服务，成为三家接入品牌之一，被视为其在内容生态与场景落地上的积极进展。但该消息属于渠道合作类信息，缺乏产品体验、销量或技术突破等实质数据，舆论关注度有限，整体评价偏中性，后续走向取决于实际使用体验与更多应用场景的落地。"
-    },
-    "lastTracked": "2026-12-27"
-  },
-  {
     "slug": "rokid-workbuddy-ai",
     "name": "乐奇Rokid × 腾讯WorkBuddy 联名AI眼镜",
     "developer": "乐奇Rokid（与腾讯WorkBuddy联名）",

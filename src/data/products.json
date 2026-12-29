@@ -1087,27 +1087,6 @@
     "lastTracked": "2026-12-24"
   },
   {
-    "slug": "galaxy-ring",
-    "name": "三星 Galaxy Ring",
-    "developer": "三星",
-    "developerType": "consumer",
-    "productType": "ring",
-    "status": "released",
-    "releaseDate": "2024-07-01",
-    "price": "$399",
-    "cover": "https://img0.baidu.com/it/u=2350170433,1013539164&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=500",
-    "website": "https://www.samsung.com",
-    "crowdfunding": "",
-    "summary": "三星推出的智能戒指，提供睡眠与健康监测及 AI 健康建议，售价 399 美元。",
-    "description": "三星 Galaxy Ring 是三星于 2024 年 7 月发布的智能戒指，是其健康生态向戒指形态的延伸。产品面向使用三星生态、希望以更轻便方式追踪睡眠与健康的用户。\n\n产品为戒指形态，佩戴于手指，外观简洁，适合全天佩戴。它可与三星健康生态联动，用户通过应用查看数据与建议，交互以应用查看为主。\n\n核心功能包括睡眠与健康监测，并提供 AI 健康建议。产品后续新增睡眠呼吸暂停检测功能，并获得 FDA 批准，成为全球首款具备该检测能力的智能戒指，构成其重要差异化卖点。\n\n典型用法是夜间佩戴监测睡眠、日常记录健康数据，用户在三星健康应用中查看分析与建议。戒指形态减少了佩戴负担，适合长期健康追踪。\n\n定价 399 美元，定位高端。产品在美韩等市场持续更新功能，媒体已开始关注 Galaxy Ring 2 的续航与支付等升级方向，整体被视为智能戒指市场的重要参与者。",
-    "tags": [],
-    "insight": {
-      "sentiment": "争议",
-      "summary": "Galaxy Ring 在健康功能上持续领先，成为全球首款获 FDA 批准睡眠呼吸暂停检测的智能戒指，并在美韩上线升级功能，获得正面评价。但三星与 Oura 互诉专利侵权，双方产品均面临禁售风险，成为舆论主要争议点。整体看，产品功能迭代与下一代 NFC 支付、续航提升等爆料维持热度，但专利诉讼带来的不确定性压制了市场信心。"
-    },
-    "lastTracked": "2026-12-24"
-  },
-  {
     "slug": "ringconn-gen-2",
     "name": "RingConn Gen 2",
     "developer": "RingConn",
@@ -1720,7 +1699,7 @@
   },
   {
     "slug": "samsung-galaxy-ring",
-    "name": "Samsung Galaxy Ring",
+    "name": "三星 Galaxy Ring",
     "developer": "Samsung",
     "developerType": "consumer",
     "productType": "ring",
@@ -10007,24 +9986,6 @@
       "summary": "摩托罗拉 Vision Buds Pro 因每只耳塞内置摄像头的设计引发关注，舆论对其隐私影响和实际用途存在明显分歧。支持者认为这是开放式耳机形态的创新尝试，质疑者则担忧佩戴摄像头带来的隐私风险与佩戴舒适度问题。目前产品仍处传闻阶段，尚无官方规格与定价，舆论整体呈观望与争议并存态势。"
     },
     "lastTracked": "2026-12-27"
-  },
-  {
-    "slug": "xiaomi-wall-e-5057e6",
-    "name": "Xiaomi 智能音箱（WALL-E 造型款）",
-    "developer": "小米",
-    "developerType": "consumer",
-    "productType": "other",
-    "status": "released",
-    "releaseDate": "",
-    "price": "未公布",
-    "cover": "",
-    "website": "https://www.mi.com",
-    "crowdfunding": "",
-    "summary": "小米新款智能音箱，外观酷似《机器人总动员》中的瓦力，主打家庭语音助手与音乐播放，对标 HomePod。",
-    "description": "小米推出新款智能音箱，定位为家庭智能中枢与音乐播放设备，被 Android Central 视为苹果 HomePod 的有力竞争者。产品延续小米智能家居生态，主打语音交互与家庭场景联动。\n\n外观是最大亮点：机身造型酷似皮克斯《机器人总动员》中的瓦力（WALL-E），带有拟人化的头部与眼睛设计，走可爱机器人路线，区别于传统圆柱形音箱。\n\n核心能力围绕语音助手展开，支持语音唤醒、音乐播放、智能家居控制等典型智能音箱功能，并接入小米的 AI 语音助手体系，实现自然语言交互。\n\n使用场景以客厅、卧室等家庭环境为主，可作为智能家居控制入口，同时承担日常音乐与信息查询需求，拟人化造型也强化了陪伴感。\n\n目前新闻主要聚焦其外观与 HomePod 竞品定位，具体售价、上市时间与详细规格尚未在报道中披露，市场评价有待后续实测验证。",
-    "tags": [],
-    "insight": null,
-    "lastTracked": "2026-12-20"
   },
   {
     "slug": "nothing-ear-3",

@@ -10,6 +10,36 @@
     "summary": "乐享科技（Zeroth 元点机器人）宣布消费级人形机器人元点M1在苏州下线，成为全球首款量产5000台的消费级人形机器人。"
   },
   {
+    "id": "n-ab30ae3207",
+    "title": "OpenAI押注的1X NEO机器人终于交付，首批用户仅限团队亲友",
+    "date": "2026-12-30",
+    "source": "凤凰网科技",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fQWRrN28tU2VKaGxEbG9LMC0wR29qeWszYTFMU1Z6Yk5jbG1KVjREZGp4NXJvbnlfRENiUk5FU3pPWjNFekdRQUFjLTI?oc=5",
+    "product": "neo",
+    "type": "发布",
+    "summary": "1X公司宣布NEO家用机器人开始交付，但首批用户仅限团队成员亲友。"
+  },
+  {
+    "id": "n-1d89cec489",
+    "title": "1X 开始向亲友交付 NEO 家用机器人 - Unite.AI",
+    "date": "2026-12-30",
+    "source": "Unite.AI",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMXRTVV9UTmVVVWxIVEZWS3Bmdl8zYm5vcHpkVnZqMFhGMU5ESDFNal91NTFtMFBVZUdlOGFneDNIemFzX254M2lzcGx6b084ZFdoa1UteVh1eXVpVU5xR29PUjRtbm04S0xQMGFzU254VnRLUWl6emczaXFESnlMTElFSFhaa2U1a3htdkZn?oc=5",
+    "product": "neo",
+    "type": "舆论",
+    "summary": "1X 开始向亲友交付 NEO 家用机器人  Unite.AI"
+  },
+  {
+    "id": "n-ec3385dcb3",
+    "title": "拒绝月费：适合 iPhone 用户的无订阅智能戒指推荐",
+    "date": "2026-12-30",
+    "source": "Gadget Flow",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXZnSTNMSkd4aU9aLTByQWNDQjNLUHdycEVmNDc1TWY1YVhpbEtiZVVXQ0hYcURISllOd1ZmWEpBOFpxNGM0RTBRMXNXbzJUNXBCSEUwZ0ZvVkZiYVExdHctcEIyVEgxTGxiQWhVRm02MnVFMVRxYXd1b0ZXM21Lei1ud3lIcHIxWEF2OHZ3?oc=5",
+    "product": "ringconn-gen3",
+    "type": "评测",
+    "summary": "Gadget Flow 盘点了无需订阅费的智能戒指，RingConn Gen 3 位列其中。"
+  },
+  {
     "id": "n-3ecd64fadd",
     "title": "三星更新政策：每款 Galaxy 设备及可获得的 Android 更新次数",
     "date": "2026-12-29",
@@ -178,6 +208,16 @@
     "product": "xreal-one-pro",
     "type": "评测",
     "summary": "vr.org发布2027年旅行场景AR眼镜推荐榜单，涵盖飞机、酒店房间及Switch 2使用场景，XREAL One Pro被列入其中。"
+  },
+  {
+    "id": "n-74fea6f4a1",
+    "title": "千问AI硬件新品将亮相CES 2027",
+    "date": "2026-12-29",
+    "source": "动点科技",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqZXhoT09OcWdnbUVZV0F2TF9LXzhDSmlJSUFlZ1pIOWdRcE9JeFN1RXdkSVdzWHZKZElKb2VTS1IyQU9PaGs4UG8yUE80RE85WXhROXZPV3QwbHBBYWdPM1lzY3FUcUZ4eFFGbkJyc0pGMXBFd1E?oc=5",
+    "product": "ai-93f40f",
+    "type": "发布",
+    "summary": "千问宣布其AI硬件新品将在CES 2027上亮相。"
   },
   {
     "id": "n-a083682f66",
@@ -420,6 +460,16 @@
     "summary": "stupidDOPE 报道 Rokid Glasses 2 在 CES 2027 上的双芯片架构、Micro-LED 显示与相机规格，并梳理已确认的信息。"
   },
   {
+    "id": "n-c0d4ce425a",
+    "title": "千问AI硬件新品将亮相CES 2027",
+    "date": "2026-12-28",
+    "source": "智东西",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jSE5xN3BsclhpNHBXdW9XS2QtbWJNV1NYeHRqSHM5cUFrTDBWck5YeGU3T0wtSDh2aU9aUFUtbTBlWjRBQWRSTXFYZw?oc=5",
+    "product": "ai-93f40f",
+    "type": "发布",
+    "summary": "千问宣布其AI硬件新品将在CES 2027上亮相，具体产品形态尚未披露。"
+  },
+  {
     "id": "n-c48b182183",
     "title": "Neaion Ring 将 AI 智能体戴在手指上，自带 eSIM 和显示屏",
     "date": "2026-12-27",
@@ -648,6 +698,26 @@
     "product": "watch-6",
     "type": "舆论",
     "summary": "冬季健康管理不必太费心，华为WATCH 6 系列让健康关怀融入日常  搜狐网"
+  },
+  {
+    "id": "n-95e6ce19e1",
+    "title": "Plaud NotePin S 评测：一款能力不俗的 AI 录音笔，但仍有不足",
+    "date": "2026-12-25",
+    "source": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM2J2SzJOc3BaeUMwZUNKR3JNb1lqZ3k1bktIakRody1Wb1YyZ0VHbmNnN2JScnVjU3M0bm93cXdValVSOU5wdk9zVDloRFZjY2pFb3pOZktNSXA1bG9iM3JrTlFSWWlEakpiNUlFdzJBZlZycnFfVF9sSTFuQUJCTU5OM0c5NUh2WW1jSEtrR1lFYzdUN1hveWNjTmRhTERWTHFrSHVzV25WVVBmVTFNVm9SMXg1X1pYLWNQaWk3WXpFVFRCeFBaUF93VFVrQ1V0VEc4X3lmS09kcV93RTI40gHkAUFVX3lxTE13bjEydzhNRmZOUXM4YV9YNWN6Q1FlUFp5S0k1djJjcW1RU2d0aEh4N0dSS2JHREk4dGFoNXk2WlgwUFNaZkRwQW00N3RITVVwaWhMZFpGVGFHVXJYM0hiUkNwdVJua0RyU0ZtcDRHdXJwSDR1SHB0TnFGMUVnY0RJVDh5aW1GUmZmZVRmd1Ric3JUYWZXMnk3RlRZV3hKN1VaT2x4MWxzakRRX2EyYUsyZVBnR3JUWFRnSUtBY2ttSXBYbms2cXJacTBDUUZnV3JLcnV5aDRuN0dNbUZCT3JXOHdaUw?oc=5",
+    "product": "plaud-notepin",
+    "type": "评测",
+    "summary": "Business Standard 对 Plaud NotePin S 进行评测，认为其作为 AI 笔记工具表现不错，但存在一些缺点。"
+  },
+  {
+    "id": "n-7ba3d503eb",
+    "title": "Rokid Color 新款彩色智能眼镜把取景器放进镜片：拍照前可先取景，配 Rokid Ring 手势操控",
+    "date": "2026-12-25",
+    "source": "搜狐网",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlB0UHVIbHRHWHZURjBNUmpNY1BXZDFqekNHRWc1czFkSHRTeHYzS1o3Z2l2c0ZaMUhNNHc3N3FzdzNDZko1aW1yOUxHSU1UZ0dtc0padTJTVFhvY1A3d3NEci0zRy1wYk9qOHg3OEtPblBaRWxaUGhTMGs3QWgtQnRBbVA4SHV1?oc=5",
+    "product": "rokid-color",
+    "type": "发布",
+    "summary": "Rokid 推出新款 Rokid Color 彩色智能眼镜，镜片内置取景器可在拍照前先取景，并支持 Rokid Ring 手势操控。"
   },
   {
     "id": "n-f1ebe79616",
@@ -1370,6 +1440,26 @@
     "summary": "OPPO AI 心力球获得新浪2026科技风云榜年度创新产品|新浪科技|科技产品|产业|众智|活动_手机新浪网  新浪网"
   },
   {
+    "id": "n-edef9a5b03",
+    "title": "泄露的 Moto AI Pin 配备 1600 万像素摄像头",
+    "date": "2026-12-23",
+    "source": "Gizmodo",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUU5qWFVWV3NDemk5NWtjOGtMQkozc0dHS09zWmc3RU00djlSZ3FnRFMxVGViMWMxdzB4cnhQdG5YdzRRMFRRYjl5MlF2VkFNUmp2VzEzV1AxcWsxNnBtTFFma1k4ajB1cHRTYkh2d24?oc=5",
+    "product": "moto-ai-pin",
+    "type": "舆论",
+    "summary": "Gizmodo 报道称，泄露的 Moto AI Pin 配备 1600 万像素摄像头。"
+  },
+  {
+    "id": "n-5e69c0d1ba",
+    "title": "摩托罗拉 Moto AI Pin 配备巧妙的隐私设计并提供两种配色",
+    "date": "2026-12-23",
+    "source": "PhoneArena",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWVBZDhhUURfaGwzQ0tLd2VCbmNWNVd5bmM0MlM2YVV2VlhBRkNIMTItdDF3U01PUVpmN1hoSUppZXBfSTZoNWx0ODhGQnJsanc3aHlRNVRCanBVcVo0YTlhUFhSb1ZGRU5ZSTJ5Znc1M0psOUF5bndxc1JieERtV19NRmlEc3lzNmQ1dk1FMzlSaDY5TGlLVnJkNUhJZFU2ZkZvMTNUdXdTdENfV0wxcTZBZw?oc=5",
+    "product": "moto-ai-pin",
+    "type": "发布",
+    "summary": "PhoneArena 报道称，摩托罗拉的 Moto AI Pin 具备巧妙的隐私保护设计，并提供两种颜色选择。"
+  },
+  {
     "id": "n-841102e36b",
     "title": "Innovative Eyewear 的 Lucyd Armor AI 智能安全眼镜现已上线 Lowes.com",
     "date": "2026-12-22",
@@ -1728,6 +1818,36 @@
     "product": "aifam",
     "type": "舆论",
     "summary": "AiFam智戒X周同学联名正式预售 首支宣传片温情催泪来袭  中华网"
+  },
+  {
+    "id": "n-9bb43ee6d7",
+    "title": "消息称三星带屏AI眼镜代号Haean或瞄准2027年10月发布，微显示方案仍待定",
+    "date": "2026-12-22",
+    "source": "搜狐网",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDAzUGJRd2tkRjZ5NkNod0M3aW5CeXFVVTkyNmRSczRCeE13cEI5dzA5WXVtcERaMTJhYjJQUHhHOE00RUdhaWc4Z1dBMjc4dHBQSGx4OGVRWlh2WkFDUVhnNWlVVWd2UnlSTUFWOTVSZkc2Y1JZMGRrUVE4WEtrNkd3RUxTWENk?oc=5",
+    "product": "haean-ai",
+    "type": "发布",
+    "summary": "有消息称，三星带屏AI眼镜代号Haean，可能瞄准2027年10月发布，微显示方案仍待定。"
+  },
+  {
+    "id": "n-8e9a09883c",
+    "title": "摩托罗拉 Moto AI Pin 曝光：用物理遮挡盖挡住摄像头",
+    "date": "2026-12-22",
+    "source": "9to5Google",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSm13UUtYUUJobFhNWU8wZVFGa0Q2b0lJRkg4ZVBZTWo4NGhGa19WdGhUN1VtZjhfeHN3Vko5aFlJRW5sdjY3ZjBnVUNRa0FBeXVDb3VoZlFBRndKZXNrYXdpaXR1YjVlRzB4NmN4dWczU25lMnFxOTdoTERyVzcwZS0xdW1JeEJvZnBTdGV5ZVF5aWEyeGJuLXJsV1NocW9XcjFhcUVoNA?oc=5",
+    "product": "moto-ai-pin",
+    "type": "发布",
+    "summary": "泄露信息显示，摩托罗拉 Moto AI Pin 配备物理遮挡盖，用于挡住摄像头以保护隐私。"
+  },
+  {
+    "id": "n-97cd6f850d",
+    "title": "Innovative Eyewear 的 Lucyd Armor AI 智能安全眼镜现已上线 Lowes.com",
+    "date": "2026-12-22",
+    "source": "Morningstar",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPajVyOWt3dm5JZzA0YVAxZHFha09oeHJMbzAzQUdycUE0dG02N2pzQ1BDMGhhUFZ4QTJxXzZJN09QY1FJX2k4MjZwTEhvS3hfamEta2RUUFprcFRLQW03c3kzOUlLakpKVEwxWk9JWnlJMHFNUkF4UWxrdXB3Z3d6Tk1UX21lb3NaMF83azJEMzVUcUZheWdTQUZqcC1leDBQZ3BDeDg1eXo0U3lFQWQ2Q0UxdFJrb1kybzUycXBpNTZiVjFtZXVIN2xYMmNZWXIweTliaVJfVGtLdw?oc=5",
+    "product": "lucyd-armor-ai-smart-safety-glasses",
+    "type": "发布",
+    "summary": "Innovative Eyewear 宣布其 Lucyd Armor AI 智能安全眼镜已在 Lowes.com 上架销售。"
   },
   {
     "id": "n-f915f00f9c",
@@ -5220,6 +5340,16 @@
     "summary": "高通骁龙芯片为小米手机、AI眼镜和手表等多款新品提供算力支持，助力实现多端协同体验。"
   },
   {
+    "id": "n-b91278fc0d",
+    "title": "谷歌Gemini智能眼镜正式开售，兼容iPhone与多款安卓机型",
+    "date": "2026-12-11",
+    "source": "品玩",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HLWduckxQa0ViLUdJM1AzXzR4R045UlR0VkhOQUZxU1d3eDdib1NzNlpUMlI2a21uWG1DY0pUU0x5MGxrUTVRNQ?oc=5",
+    "product": "google-ai-glasses",
+    "type": "发布",
+    "summary": "谷歌Gemini智能眼镜正式开售，支持iPhone及多款安卓机型。"
+  },
+  {
     "id": "n-6a2044e8d6",
     "title": "Google AI 眼镜来了，挑战 Meta，值得买吗？",
     "date": "2026-12-10",
@@ -7250,6 +7380,16 @@
     "summary": "独家｜小米AI眼镜2代支持眼动，或发布临近  维科号"
   },
   {
+    "id": "n-e41feaa830",
+    "title": "Innovative Eyewear 的 Lucyd Armor® 智能安全眼镜获澳大利亚和新西兰认证",
+    "date": "2026-11-19",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWFpQRGhLdkRRVnlzQlRVdEp3aTBQNWIzQWp1QUQ0YVk2bW5SYXp2RjlwLVVsVEE4QjBzRVhPQlJNeHVCLU5fRkVvdVRDZFVKVW1wazRYTUJUcG45Z2pTUnF6TFpuaWRMWnFSbnlheFJXcnhCMFJNaU5LM1hod1pLdUtvbXN3VlRzbV9obXNmOGMwTXF1M1ByMDJlSjBrM3c?oc=5",
+    "product": "lucyd-armor-ai-smart-safety-glasses",
+    "type": "更新",
+    "summary": "Innovative Eyewear 宣布其 Lucyd Armor® 智能安全眼镜已通过澳大利亚和新西兰的认证。"
+  },
+  {
     "id": "n-96c423e23f",
     "title": "JBL Tour Pro 3 真无线耳机降价近五成，跌破去年黑五最低价",
     "date": "2026-11-17",
@@ -8300,6 +8440,16 @@
     "summary": "Tom's Guide 对 Garmin Forerunner 570 与 Coros Pace 4 Pro 进行实测对比，帮助用户判断该购买哪一款。"
   },
   {
+    "id": "n-bc17182137",
+    "title": "全球首款家用机器人NEO开卖，2026年入户接管老人起居",
+    "date": "2026-10-22",
+    "source": "AgeClub",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pV0hyNjFWTk9sS2l1VC1Pa29VTHBqMnd1WERDdjRHV04xZUZLc2pNLVhXVzlpTTgxUVU5WEJVOWk1RllscHZ6VTZDRmZZdDhmWGhqOA?oc=5",
+    "product": "neo",
+    "type": "发布",
+    "summary": "1X的家用机器人NEO正式开卖，计划于2026年进入家庭，承担老人起居照护任务。"
+  },
+  {
     "id": "n-2f7d1fa3bd",
     "title": "Timekettle 为 X1 会议实时翻译新增自定义术语支持，提升翻译准确度",
     "date": "2026-10-21",
@@ -8928,6 +9078,16 @@
     "product": "soxai-ring-x",
     "type": "发布",
     "summary": "SOXAI RING X 在 Kickstarter 上线前72小时筹得超过63.52万美元，获得2868名支持者。"
+  },
+  {
+    "id": "n-4e4016b933",
+    "title": "阿里千问AI耳夹式耳机上架预约：Bose调音，支持89种语言翻译|Qwen|无线充电|蓝牙|纪要|款耳机 - 新浪财经",
+    "date": "2026-10-05",
+    "source": "新浪财经",
+    "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxOd0FacExlNFF4MC1YZ3ZNOHVIWGpWdktGaDVpYnhpVkNfdEdJTGFlX1RUUTdJRllxNVU2b19CeUdMX3FtVC1meFNCeTBiLXJLY0V2VGhrRzg1WDRkMU1nYmM3cmhwT2k4Y21SV1B0dmY5Z0duc3JaYm5ZUl9kdmUxME1wZzNkWGN2eW05OXU2aUJvM05tWll4ek13OXVBX2V1ZHoyWlZCNUtDdkgyRzNCV1NwOXdkOC1wdGNrQXQzakpTdHpHbjlMTk9uMmlMZHBVTTVBdS01RG0zWFdwLVQtTDZ3QmlqeU5RVnRVdHpEcUNBejlQSl9LaFViTE1EVm1fOEt0ck9nVkJfR3o4dm1GWnZZX2pvemhsaDhxZm5abWU2XzhVZjcwZ3N6dTZSajByUF9uVzlHMnlTTDctejRmcWxtYnRqdDVVTHJEdk1jdmN2ZHZ1eVJOVS00WFpPellVa1JrZXVJQ19nLWhYZ25GWjJMZE1LbmJHYmdFSEJlSktSM1d3U0JUbVdITDNBZjIwWWhheHBEa0tBLVFudUhSTDA3R2FZRi1uYW5DUTRGVGphc0diN1k4YmlGZkh5MkF4SVNkZUVkZUdXSkZBWUF6UnFrQjdfWFByR3YwcmdXMkhSblBxSTl3S1J2eG1HcENDeHNJQ2o2RzFLLW9waTBfa0MtYl9YRkg1bDJMai16eTRiQnpoaFlXSzJzNHROMFRoelI2aGpKTk1MSlNwdUZhZlpqWUd3d1NYS3dqbDJ1U3IwZVVtNG1kWTduLXd0NTB6?oc=5",
+    "product": "ai-93f40f",
+    "type": "舆论",
+    "summary": "阿里千问AI耳夹式耳机上架预约：Bose调音，支持89种语言翻译|Qwen|无线充电|蓝牙|纪要|款耳机  新浪财经"
   },
   {
     "id": "n-18f10375e4",
@@ -9738,6 +9898,26 @@
     "product": "anker-soundcore-aerofit-2",
     "type": "舆论",
     "summary": "SoundGuys 报道亚马逊上 Anker Soundcore AeroFit 2 耳机降价 50 美元的优惠活动。"
+  },
+  {
+    "id": "n-782e2aa86d",
+    "title": "我上手体验了爆火的 iKarios AI 吊坠——至今仍不太确定它到底有什么用",
+    "date": "2026-09-08",
+    "source": "Tom's Guide",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUGdGUEN2ZmNBNDJvbXNWbEl3aHN6Q3dVdEZQVk5rN2tZcGpLUzdHUVl2bm9aYXlYWnBuWldkQ0s0cEpZQzVUR2hhNVdPcUpQVzBJQ2NzUlNuMFpUbXU0QzRtQ3pKc2txekZudVJKSGVjbzZpbXFZd3hVV25NbGYwX0w5UmVmdGJ1MlYxSk5xZW5nUEluZ3ltUXpDZ1UxdDZiZ3FKeFpNY0NQOG5OdkJvZWZkZFpCVWZZSGh1Z2FnZTZURXpYVFhwTUpPMko3ckt4RlBwcTc5aEk2VzlNckpHX0JxSTQyNUU?oc=5",
+    "product": "ikarios-ai-pendant",
+    "type": "评测",
+    "summary": "Tom's Guide 记者上手体验了爆火的 iKarios AI 吊坠，但仍不完全清楚它的实际用途。"
+  },
+  {
+    "id": "n-c7c7d178f4",
+    "title": "Yahoo Tech 上手体验爆红的 iKarios AI 吊坠",
+    "date": "2026-09-08",
+    "source": "Yahoo Tech",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1pyZURFREJ0QXh4Tm5xM09xRzRPQlh1dnJ6N3I4UTYtUnBPbTJNaVFES0dZNUpfS2V5U2hmVFhrbmtXOFNjR1FET203dno2cF9mT045UGJsaVVpZlhIQTE4VHdmWFFkUi00aWdyYW9rOW5EaDJQeXJ5UEY2c3JqMmVsUkoyY0ZUU0FaNGR0dw?oc=5",
+    "product": "ikarios-ai-pendant",
+    "type": "评测",
+    "summary": "Yahoo Tech 记者对走红的 iKarios AI 吊坠进行了上手体验。"
   },
   {
     "id": "n-f0213e1188",
@@ -10680,6 +10860,16 @@
     "summary": "Android Authority 作者分享从 Pixel Watch 换用 170 美元 Amazfit 智能手表的体验，并表示不愿再换回。"
   },
   {
+    "id": "n-b53155b2c9",
+    "title": "对话未来智能viaim创始人兼CEO马啸：Agent的“三级火箭”，难在用户“点火”那一步",
+    "date": "2026-07-27",
+    "source": "亿邦动力网",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XZjZsVUxEUW8wT3phQmlWWGFRcGZ0MFBMWHZxV0lZSXBCczZqRXJleGhiQ2pLNlRlMGdIdlRHY3ByRC1qZFItdnVROER2UE5wSnJ1d25n?oc=5",
+    "product": "ai-5dff6d",
+    "type": "采访",
+    "summary": "未来智能viaim创始人兼CEO马啸接受采访，谈Agent产品的“三级火箭”发展路径及用户使用门槛问题。"
+  },
+  {
     "id": "n-2a90a57610",
     "title": "FDA批准！Galaxy Ring成全球首款睡眠呼吸暂停检测戒指",
     "date": "2026-07-24",
@@ -10738,6 +10928,16 @@
     "product": "jibo",
     "type": "发布",
     "summary": "Yahoo Tech 报道称，即将推出的可穿戴设备 iKairos 被视为 2017 年 Jibo 的继任者。"
+  },
+  {
+    "id": "n-d25c55967a",
+    "title": "三星Galaxy AI眼镜正式亮相，联合Gentle Monster、Warby Parker打造Android XR新终端",
+    "date": "2026-07-23",
+    "source": "VR陀螺",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MU3RIckdkc0c3bldwcnhVVEVQeG9JZzFnMTVFMm1feHllR0M4VEU5a0xxdGh5SjROYzdhQzJnWGhOdzBFZWJ1U1RsRQ?oc=5",
+    "product": "haean-ai",
+    "type": "发布",
+    "summary": "三星正式发布Galaxy AI眼镜，与Gentle Monster、Warby Parker合作，定位为Android XR新终端。"
   },
   {
     "id": "n-5383e899f1",

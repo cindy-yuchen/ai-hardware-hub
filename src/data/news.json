@@ -1,5 +1,25 @@
 [
   {
+    "id": "n-e9254a0dee",
+    "title": "用 Relay Q 口述整篇文章后，我决定带它去 CES 2027",
+    "date": "2027-01-01",
+    "source": "Android Headlines",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fVmcxRUZIN0VDZFAzUlFaczdwZVN1UUpuLXNIRFMyUTF5RUxLdWRsbV9mQ2MyUll5OFFYYkkxOTNuZkRuMnJEUEpWZkJKS2RyTmNzbGtpT1dDNTZsWG11ckhQQ2phSHJBcmxNUnYxdw?oc=5",
+    "product": "relay-q",
+    "type": "评测",
+    "summary": "Android Headlines 编辑用 Relay Q 口述完成整篇文章，并表示将带该设备参加 CES 2027。"
+  },
+  {
+    "id": "n-56ced57642",
+    "title": "Relay Q 以 150 美元发布，定位为面向 AI 的按键通话语音遥控器",
+    "date": "2027-01-01",
+    "source": "Android Headlines",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFlxb2V5eFNBMGFKOUR2eTVvcG14NFEwVDNqNHVNb1pNdHFYWlpjbVM3SW1McWY5MnE5ZW5ZTmJQSHNUYUdhZTdJcTlKcFluQ05DSm56OWpBcGxaSkN3cmIyZDZOSS1CSjdqTDRnaW1PaEFZWEhCd1lMMVl2bktPblR2TVMydno0NmRwUVYtWVJSMWxGekdFcGdpbw?oc=5",
+    "product": "relay-q",
+    "type": "发布",
+    "summary": "Relay 推出售价 150 美元的 Relay Q，这是一款面向 AI 的按键通话（Push-to-Talk）语音遥控器。"
+  },
+  {
     "id": "n-79831fa861",
     "title": "649元：努比亚智能手表WATCH GT Pro今日开售，30天长续航 - 凤凰网科技",
     "date": "2026-12-31",
@@ -118,6 +138,16 @@
     "product": "apple-homepod-mini-2",
     "type": "评测",
     "summary": "9to5Mac 发布视频，介绍将 HomePod mini 2 用作 Mac 默认扬声器时的注意事项。"
+  },
+  {
+    "id": "n-9f736df743",
+    "title": "MemoMind 智能眼镜寻求应用商店应用",
+    "date": "2026-12-31",
+    "source": "App Developer Magazine",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xR0ZrSHRlUzBRRldNaVc1TVpHZDlicVItQ2J5VlZCa1ZoOFVhVTltZFpXRlNKUkV0Z05teTVCeWVZZVJfNGlDc0ZBOTdURV91cjZBenpKVWYySjBocWJXLVMzY2ZBSC02Z1diRTByRVRzLXQ1ZUFDTm1uczQ?oc=5",
+    "product": "memomind-smart-glasses",
+    "type": "发布",
+    "summary": "MemoMind 智能眼镜正在寻求应用商店应用，以扩展其应用生态。"
   },
   {
     "id": "n-9755ae1a98",
@@ -618,6 +648,36 @@
     "product": "fitbit-sense-2",
     "type": "舆论",
     "summary": "CNET 报道 Fitbit 新年促销活动，多款产品最高可享 80 美元折扣。"
+  },
+  {
+    "id": "n-0edc087b54",
+    "title": "Ultrahuman因准确性担忧关闭Ring Air和Ring Pro的血氧追踪功能",
+    "date": "2026-12-29",
+    "source": "Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWRBa05Cem52OHA0ak1UNDlWTGFGcXBxdGhwWTFHZ0M4OWtoYm9RRGdVWGNMemo3SlZ5Q0k5YnpaVnllNVpPclpHUmdkeHNLTGpNRHlCNk5UUml3TnNJbUtNT3YyS19LQ0liYTNRMmdSVjlCeW12OWRrLXJTZUlNcUtsTzFKd3BnQ2I3OFBya0hpblRtbUI1cGx6MlE?oc=5",
+    "product": "ultrahuman-ring-air",
+    "type": "更新",
+    "summary": "Ultrahuman因准确性担忧，已在其Ring Air和Ring Pro智能戒指上停用血氧追踪功能。"
+  },
+  {
+    "id": "n-d31a8a1443",
+    "title": "Ultrahuman 关闭智能戒指血氧追踪功能",
+    "date": "2026-12-29",
+    "source": "Gizmodo",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kcHVuY0pVcWUtV3VVRjFxaFBGUjVtWTlLSzFBLWoweGxDVnctTVZOV3ptdlBnZGpTLUxNTmdNbFhXLXpzVlNVbVVkX1JwdWlsTmY4WXZaMWRsbWZscHBCcFhyaWJxVUpaMGFqZm4zcGgzVW5vbUtDODZMUUNjdw?oc=5",
+    "product": "ultrahuman-ring-air",
+    "type": "更新",
+    "summary": "Ultrahuman 已停用其智能戒指的血氧追踪功能。"
+  },
+  {
+    "id": "n-97f1dd393d",
+    "title": "Ultrahuman Ring Air 与 Ring Pro 因准确性担忧取消血氧追踪功能",
+    "date": "2026-12-29",
+    "source": "Android Headlines",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWZPQ0ZzLUkzYlVoYnFhdVRKOEVZaVl2LXRSN0dWNXFsbkxjbHhtaHZXSlZHMUFvZW1yZU1TS3gxRkN5NDNINFNUUHNOQU9tcXVZcDNQM2llT1YtWFgxcjlvMUJobnFVWF9pOVY3RUQ2SkV0WFNVZHpCUmZlZDFEdnJKUEYtWjNtaGFQalU0aGRDZDFHMlY5OFJOS2VnSnNMb212UlJHd1JIZmpDRkRSUFd2aDh3YkhuNzVoYTc3TlNOb2EwbEFJ?oc=5",
+    "product": "ultrahuman-ring-air",
+    "type": "更新",
+    "summary": "Ultrahuman Ring Air 和 Ring Pro 因准确性担忧而移除了血氧追踪功能。"
   },
   {
     "id": "n-a083682f66",
@@ -2498,6 +2558,16 @@
     "product": "wall-e",
     "type": "发布",
     "summary": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权  搜狐网"
+  },
+  {
+    "id": "n-7ac1106e9d",
+    "title": "Relay Q 评测：我测试过的第一款兑现承诺的 AI 录音笔",
+    "date": "2026-12-22",
+    "source": "ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42SGtPRjVOQ1E2TS1raEx4bHR4SC0wamN2QmVYSGRTVWIwY1g4ekZJZm9EOFdpdm10ODhZLUdmSk9aNEdtUm1MV2NUVVBCUWFSRk1NcWFtYk1XVDhQ?oc=5",
+    "product": "relay-q",
+    "type": "评测",
+    "summary": "ZDNET 评测 Relay Q AI 录音笔，称其是首款真正兑现宣传承诺的 AI 录音设备。"
   },
   {
     "id": "n-f915f00f9c",
@@ -5530,6 +5600,16 @@
     "summary": "Dauntless 宣布为 Google 与 XREAL 合作的 Project Aura 头显推出 Space Weather Explorer 应用。"
   },
   {
+    "id": "n-13cfc35265",
+    "title": "WhalesBot 探讨面向下一代的 AI 驱动玩乐未来",
+    "date": "2026-12-14",
+    "source": "Business Insider",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNN0xlSTJxenBISDZidTFSQ0htTDRBTFdQd1ZXZU5icEV3OXN0RVI3cGU3NktCbW1wZDRzQWhJV3R0MVBJWV9sQXpmMGpndThMVi1jNFZjcXFHQlBjaXFCeHJQS0RRVEdzbzRrNkdyNDNtajBvTS1DQzhOcUx4WG9TcDJhSjhjMzl6b1ozd2xMZkdkVXFaU1Y3UGFOUFp3MlhSVjk1UHlNWFNTdXBtSUxzeHI5VjF2UGllemNWREpHMHAyd3YwTUE5cWJPM2pNZW0xSTRxOVNpMGtwQUJOUmJDVkUxYUV0Nk12X2hZb0pkZFhFRUwt?oc=5",
+    "product": "whalesbot-pubbo-ai-robot",
+    "type": "采访",
+    "summary": "WhalesBot 在 Business Insider 上探讨 AI 赋能儿童玩乐与教育机器人的未来方向。"
+  },
+  {
     "id": "n-1d8255399e",
     "title": "Rokid Color全彩AI眼镜即将登陆Kickstarter：双眼全彩显示，配智能戒指手势操控",
     "date": "2026-12-13",
@@ -8560,6 +8640,16 @@
     "summary": "Recoil 网站实测 Oakley Meta Vanguard 智能眼镜在射击场景中的表现，探讨其是否能帮助射手提升成绩。"
   },
   {
+    "id": "n-635f175177",
+    "title": "WhalesBot 推出 Pubbo：面向美国儿童的 AI 陪伴机器人",
+    "date": "2026-11-10",
+    "source": "Webull",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nd1lyRjdQWnJRVmJJTFlONW1Na3JxZDBXMEFVbUxNalZTWmM0QUY4Z0VFWERtMXRrd3FobXN6OVVaZmpvejYweGdZa256VWsyRE1TVE5qWV8?oc=5",
+    "product": "whalesbot-pubbo-ai-robot",
+    "type": "发布",
+    "summary": "WhalesBot 发布面向美国儿童的 AI 陪伴机器人 Pubbo。"
+  },
+  {
     "id": "n-817740d64f",
     "title": "Bose 耳机黑色星期五提前促销：降价 23%",
     "date": "2026-11-09",
@@ -11510,6 +11600,16 @@
     "summary": "闪极loomos AI眼镜在武汉东西湖首发，展现国产AI眼镜的自主创新进展。"
   },
   {
+    "id": "n-3d104d3e45",
+    "title": "从APEC到诊室：KEMI翻译机打通国际化就医的“最后十米”",
+    "date": "2026-08-19",
+    "source": "中华网",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4M3d4MTJnekV1c2ZjajUzMTA2NmV2TDMtckxNN3VOdERXenZfaFkxVGRzcV8ycDNXdC1SSWJYekxuTVl1YnhaR2g2YU5LamdCNmhjT0ZGYVc4THVLWXc?oc=5",
+    "product": "kemi-t1-ai",
+    "type": "舆论",
+    "summary": "KEMI翻译机被用于国际化就医场景，帮助打通医患沟通的“最后十米”。"
+  },
+  {
     "id": "n-732d4ebe2b",
     "title": "闪极第二次做 AI 眼镜，好像有点开窍了",
     "date": "2026-08-18",
@@ -12700,6 +12800,16 @@
     "summary": "据 JCK 报道，Meta 正在测试一款 AI 吊坠设备。"
   },
   {
+    "id": "n-4c4dd96078",
+    "title": "极米 MemoMind One 评测：智能眼镜，令人不安的 AI",
+    "date": "2026-06-18",
+    "source": "Engadget",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAteXRnX0d2MUdzYUd0NUJWZFZBN2stR290TWJ6TFVoYTc2X0J5MUI5dVpReVNreGZ3a2ZhazYydVRBOU5TOV85ZC1RTE83QXRua3JxRERIME1mZkRkTTRjYTVxc3ppcHRwYkY4?oc=5",
+    "product": "memomind-smart-glasses",
+    "type": "评测",
+    "summary": "Engadget 对极米 MemoMind One 智能眼镜进行评测，认为其 AI 功能令人感到不安。"
+  },
+  {
     "id": "n-4baf6a0394",
     "title": "光帆AI耳机体验：体验不完美，但完美呈现了AI硬件的未来",
     "date": "2026-06-15",
@@ -12958,6 +13068,16 @@
     "product": "ai-ecaf08",
     "type": "舆论",
     "summary": "抢先苹果，前小米员工造的摄像头AI耳机，1999元一副先开"
+  },
+  {
+    "id": "n-487179c0a0",
+    "title": "PettiChat：号称94.6%准确率翻译猫狗叫声的中国AI项圈，为何科学界持怀疑态度",
+    "date": "2026-05-24",
+    "source": "Pasquale Pillitteri",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HSUUyYWVsMXpSQjhmc2pIZGZScm11OHJoWmpuTUkwYXFCdjRwZ2ZuLWJrU3RXUFkxdmhmSVMzZGhiR2I2S1hnRDF6ZUlLUGowMkV0X25OQVdnSTc2aERDdm53M2E0ZDMwQm1VWkFLY1oyOGZaQ0xSUzdFVHpCeWc?oc=5",
+    "product": "pettichat-ai",
+    "type": "舆论",
+    "summary": "意大利科技媒体Pasquale Pillitteri报道中国AI宠物项圈PettiChat宣称以94.6%准确率翻译猫狗叫声，并指出科学界对其准确性存疑。"
   },
   {
     "id": "n-6391b60030",
@@ -13360,6 +13480,16 @@
     "summary": "紫牛新闻以第一视角记录华为 AI 眼镜的重磅亮相。"
   },
   {
+    "id": "n-a04e10df64",
+    "title": "PettiChat获百万美元种子投资，打造宠物穿戴AI翻译器",
+    "date": "2026-04-21",
+    "source": "36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3aDlfU05PWTEwa3kwMUprLXhsdl9uSWZaeTRIbk1vS29Ob2I1SjZsZXp0WlhBR3NuaC1NM0FFNlVRNjBTampNLXYtdVU4OVRiLUJv?oc=5",
+    "product": "pettichat-ai",
+    "type": "融资",
+    "summary": "宠物穿戴AI翻译器PettiChat获得百万美元种子轮融资。"
+  },
+  {
     "id": "n-496ef90ad6",
     "title": "小天才的社交王国，还能挺多久",
     "date": "2026-04-20",
@@ -13368,6 +13498,16 @@
     "product": "ai-efad6a",
     "type": "舆论",
     "summary": "新浪财经发文探讨小天才儿童电话手表构建的社交生态及其面临的挑战。"
+  },
+  {
+    "id": "n-c7ce986f46",
+    "title": "AI 赋能宠物科技：PettiChat（萌小译）入局宠语翻译赛道，打造人宠沟通新范式",
+    "date": "2026-04-20",
+    "source": "China Daily",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pa1FYOFZUa0V4bW1CV1hKb0ZtRkxfU1NURlZVd3hSMlppdDQ1eklzTkJKRDBodGZocnppbEpYQnVycnp2aThueXcyc1pMSEc0LXBrOThON214NnlyRlBYVDlhYVdHWVdXeEdINDVGX3dYTWlQNHdSTXR3eHBaRUk?oc=5",
+    "product": "pettichat-ai",
+    "type": "发布",
+    "summary": "PettiChat（萌小译）以 AI 宠物翻译技术切入宠语翻译赛道，探索人宠沟通新范式。"
   },
   {
     "id": "n-0d4c54313d",
@@ -14428,6 +14568,16 @@
     "product": "limitless-pendant",
     "type": "收购",
     "summary": "Meta 收购了 Limitless（Rewind AI 团队）这家 AI 吊坠初创公司，以扩大其 AI 硬件业务布局。"
+  },
+  {
+    "id": "n-7b3098c413",
+    "title": "新智联发布KEMI T1双屏AI翻译机，以“面对面”交互革新跨语言沟通体验",
+    "date": "2025-12-06",
+    "source": "中华网",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IeE1nTFllZ2VHYkhoaWNKaWZ3WDNOeUNMbVZiTEJnNEJwVkJ4bDVMb3pfOXJJUmYzdTE0WW9KR1oxbnhVVmFDd1hoMDRuNUtBYTFONW5yWUJWc3YyX0E?oc=5",
+    "product": "kemi-t1-ai",
+    "type": "发布",
+    "summary": "新智联推出KEMI T1双屏AI翻译机，主打“面对面”双屏交互，革新跨语言沟通体验。"
   },
   {
     "id": "n-427c6df2a3",
@@ -15770,6 +15920,16 @@
     "summary": "Wareable 评测指出 Movano Evie Ring 存在诸多问题，使其难以被推荐。"
   },
   {
+    "id": "n-4dc9545084",
+    "title": "MIT与Movano Health将用Evie Ring研究长新冠和慢性莱姆病",
+    "date": "2024-06-11",
+    "source": "MobiHealthNews",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2JZQTBXM3h6QzdzYzJ4b2h2b2ZNZVdwT0N3VEZaNlZvSk80ajZid05HN0RNbUotMnRZWWZfUUh5S1RTbVVBVEQyYnJ0X1B0VHZ5MVlFdkgtd1hDNUs1Zl9PRU1JdzU2VWl4SFdzT1BJY1BaZHRDY3FHdk5kRWNybE5ZRVl6cE5pUDVCSmVNRU5FMDR2blA4OUl1WXltcFdwdW9WSTFwVlB5QQ?oc=5",
+    "product": "evie-ring",
+    "type": "发布",
+    "summary": "麻省理工学院与Movano Health将利用Evie Ring智能戒指开展长新冠和慢性莱姆病的研究。"
+  },
+  {
     "id": "n-70814fb200",
     "title": "上手体验：Brilliant Labs 的 Frame 令人失望，只是通往更好产品的垫脚石",
     "date": "2024-05-31",
@@ -16460,6 +16620,16 @@
     "summary": "小米CyberDog 2正式发布：售价12999元 更智能"
   },
   {
+    "id": "n-9d9b11776a",
+    "title": "印度智能手表市场迎来新智能戒指",
+    "date": "2023-08-13",
+    "source": "TechCrunch",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xbHQ3TEVhdUtuOVFCMlBDRlZaQ2xxU2drcFA3d21kTVhDWjk0WGh2QWd2dHhiRzQ3bnlyM3Juai1NeFhTOS1KcXRicE9DdHQzVGdRTUtwSVVqd2RRZWVTRDdn?oc=5",
+    "product": "boat-smart-ring",
+    "type": "发布",
+    "summary": "TechCrunch 报道称，全球最大智能手表市场印度正在迎来新的智能戒指产品。"
+  },
+  {
     "id": "n-3e3d8f8d1a",
     "title": "网易“全科AI老师”落地有道词典笔，提供个性化辅导",
     "date": "2023-08-10",
@@ -17128,6 +17298,16 @@
     "product": "sr702",
     "type": "发布",
     "summary": "科大讯飞发布新品，其中包括配备四摄的智能录音笔，涉及讯飞智能录音笔产品线。"
+  },
+  {
+    "id": "n-63d6148b10",
+    "title": "网易有道词典笔：精巧圆润，无所不能",
+    "date": "2020-06-11",
+    "source": "爱范儿",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBYlRyRFNCU3VUTUgwdTJSUFB3UkM2ZmVCYUROVXVUaDBxbWtDN0lMeHZrR2czNndDUm1PRFIxTkZiOXlGVkJuWQ?oc=5",
+    "product": "x6-pro",
+    "type": "评测",
+    "summary": "爱范儿发布网易有道词典笔的产品介绍，称其精巧圆润、功能全面。"
   },
   {
     "id": "n-7e9d8e4a7b",
